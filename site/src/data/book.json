@@ -326,6 +326,11 @@
      "blurb": "Every search made, what it returned, and what it cost, so a null result can be read as evidence rather than silence."
     },
     {
+     "path": "/snapshots/",
+     "title": "Snapshots",
+     "blurb": "The record pages behind the readings, with where each one is."
+    },
+    {
      "path": "/open-questions/",
      "title": "Open Questions",
      "blurb": "Published deliberately: an archive that lists its questions can be helped by strangers."

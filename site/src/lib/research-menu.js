@@ -26,6 +26,7 @@ export const RESEARCH = [
     dek: "What this archive stands on, how it reads a register, and the long studies that sit beside them.",
     items: [
       { href: "/sources/", label: "Sources", asks: "What does this stand on, and where do I check?" },
+      { href: "/snapshots/", label: "Snapshots", asks: "What does the page behind a reading look like?" },
       { href: "/method/", label: "Method", asks: "What would make you believe or not believe this?" },
       { sub: "Deep dives", id: "deep-dives", href: "/research/deep-dives/",
         note: "Long studies, each of one proposition or one set of papers. They are linked from the Sources page too.",

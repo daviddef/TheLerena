@@ -1,0 +1,16 @@
+{
+ "people": [
+  {
+   "file": "site/src/data/people.json",
+   "slug": "slug",
+   "name": "name",
+   "route": "/people/{slug}/",
+   "living": [
+    "living"
+   ]
+  }
+ ],
+ "extra": [
+  "site/src/data/snapshot-rows.json"
+ ]
+}
