@@ -1,0 +1,6 @@
+# Snapshots added by hand, one line per find, eleven fields:
+# id|entry|page|title|film|where|view|says|slugs|captured|note
+# To add a find: save a reduced crop under site/public/snaps/ (or name a picture already under site/public/ by its
+# path), add its line here, then: python3 site/node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .
+# The family papers already published are chosen in tools/snapshot_rows.py, not here. This archive's rule stands:
+# FamilySearch plates, the Cape estate images and TNA downloads are link-only; nothing that names a living person.

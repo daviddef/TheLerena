@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import Snapshots from "@daviddef/archive-kit/components/Snapshots.astro";
+import { u } from "../lib/url.js";
+import S from "../data/snapshots.json";
+---
+<Base title="The Pages Themselves" noAutolink={true}
+  eyebrow={`Research · ${S.count} pictures of records and official papers`}
+  dek="Marriage registers, certificates, a death notice, a headstone and a schoolboy's testimonials, from the papers this archive has already published.">
+  <Snapshots rows={S.rows} u={u}
+    credit="The family holds its own papers, and these pictures are reduced for the web. A register or a headstone belongs to whoever keeps it."
+    note="This is not every record the archive has read: only record pictures already published on The papers in the house are here, and the rest are cited by link or reference."
+    links={[["/family-papers/", "The papers in the house"], ["/sources/", "Sources"], ["/searched/", "What Has Been Read"]]} />
+</Base>
