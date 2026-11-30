@@ -10,6 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import changes_withhold as W
 import livingcheck as L
+import importlib
+I = importlib.import_module("check-initials")
 OUT = ROOT / "site" / "src" / "data"
 SEP, FS = "\x1e", "\x1f"
 
@@ -69,6 +71,7 @@ for chunk in raw.split(SEP):
     subject, body = (_withhold(subject), _withhold(body))
     # Passages that must not be on the site at all (data/changes-withhold.tsv).
     body = W.apply(sha[:7], body.strip())
+    subject, body = I.initials(subject), I.initials(body)
     days.setdefault(date, []).append({"sha": sha[:7], "subject": subject, "body": body.strip()})
 
 data = {"mechanical": mechanical,
