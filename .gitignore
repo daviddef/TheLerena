@@ -12,3 +12,8 @@ site/.standard-merged.json
 data/tree-page/people.ged
 data/tree-page/slugs.json
 *.ged
+
+# Held, not published: these stay outside the repository (see the hold list in data/record-plates.json)
+sources/family-descendant-chart.pdf
+sources/death-notices/nuno-fernando-lerena-1971.jpg
+sources/death-notices/roque-luis-armando-lerena-1973.jpg
