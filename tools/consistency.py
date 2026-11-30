@@ -53,6 +53,20 @@ for p in people:
             hard.append(f"{p['name']} (b.{cy}) is {cy-py} years younger than their {key} "
                         f"{tgt['name']} (b.{py})")
 
+# 1b. A child born after a parent's recorded death. A father may die in the months before a birth; a mother cannot die
+# before it. Added 30 November 2026: sixteen death dates were a relative's, and the pages showed three children born years
+# after their father "died". The check needs only the child's birth, so a child with no death of their own is examined too.
+for p in people:
+    cy = year(p.get("born"))
+    for key, slack in (("father", 1), ("mother", 0)):
+        par = p.get(key)
+        if not par or not cy:
+            continue
+        tgt = by_name.get(par["name"] if isinstance(par, dict) else par)
+        dy = year(tgt.get("died")) if tgt else None
+        if dy and cy > dy + slack:
+            hard.append(f"{p['name']} (b.{cy}) was born after the recorded death of their {key} {tgt['name']} (d.{dy})")
+
 # 2. Full siblings born too close together to both be right.
 kids = collections.defaultdict(list)
 for p in people:

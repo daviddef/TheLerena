@@ -125,8 +125,18 @@ def rows(path):
     return hdr, [dict(zip(hdr, (l.split("\t") + [""] * len(hdr))[:len(hdr)])) for l in lines[1:]]
 
 
+def death_rulings():
+    """data/death-dates.tsv: years in a row's prose that are another person's, and deaths set by hand with their basis."""
+    _, ruled = rows(ROOT / "data" / "death-dates.tsv")
+    return {r["name"]: r for r in ruled}
+
+
 def main():
     hdr, people = rows(REG)
+    ruled = death_rulings()
+    stale = sorted(set(ruled) - {p["name"] for p in people})
+    if stale:
+        sys.exit("last-alive: data/death-dates.tsv names no register row: " + "; ".join(stale))
     out, n_death, n_by, n_birth, n_none = [], 0, 0, 0, 0
     n_alive = 0
     unparsed_death = []
@@ -138,6 +148,9 @@ def main():
         ms = list(DEATH.finditer(hay))
         mc = DEATH_CERT.search(hay)
         mf = FILE_YR.search(hay)
+        rule = ruled.get(name)
+        if rule and rule["not_year"]:
+            ms = [x for x in ms if x.group(3) != rule["not_year"]]
 
         # *** A ROW'S PROSE CAN HOLD SOMEBODY ELSE'S DEATH, AND THIS USED TO TAKE IT. ***
         # Fixed 8 October 2026. This read the FIRST "died <date>" anywhere in the row and
@@ -174,7 +187,13 @@ def main():
         elif len(yrs) > 1:
             ambiguous.append(f"{name}: prose holds {sorted(yrs)} and nothing corroborates any of them")
 
-        if chosen is not None:
+        if rule and rule["died"]:
+            by = rule["died"].startswith("by ")
+            out.append((name, born, rule["died"], "set by hand in data/death-dates.tsv: " + rule["basis"],
+                        "DEATH BY" if by else "DEATH"))
+            n_by += by
+            n_death += not by
+        elif chosen is not None:
             day, mon, yr = chosen.groups()
             date = yr if not mon else (f"{yr}-{mon[:3].title()}" + (f"-{day}" if day else ""))
             out.append((name, born, date, basis, "DEATH"))

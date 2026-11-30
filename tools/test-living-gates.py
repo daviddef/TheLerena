@@ -258,7 +258,7 @@ def main():
 
     def unlinked(t):
         edit(page(t, "people/nuno-fernando-lerena"),
-             lambda s: s.replace('<a class="node', '<div class="node', 1).replace("</a>", "</div>", 1))
+             lambda s: re.sub(r'<a (class="st-person[^"]*") href="[^"]*"([^>]*)>(.*?)</a>', r'<span \1\2>\3</span>', s, count=1, flags=re.S))
     case("f  a name drawn in a chart with no link", STD, "in its chart with no link", unlinked, dist)
 
     def flip(t):

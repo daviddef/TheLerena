@@ -284,7 +284,9 @@ def main():
                     fail("f", f"/people/{q['slug']}/ links {n['slug']}, who is not in people.json")
     for page in sorted((dist / "people").glob("*/index.html")) if (dist / "people").exists() else []:
         doc = read(page)
-        for m in re.finditer(r'<div class="node(?![^"]*\bme\b)[^"]*"[^>]*>\s*(?:<span class="mar">[^<]*</span>\s*)?<span class="nm">([^<]*)', doc):
+        # The chart is the kit's PersonStory: a person is <a class="st-person" href=...>, and one drawn with no page is a
+        # <span class="st-person">. The rule looked for the old <div class="node"> until 30 November 2026 and matched nothing.
+        for m in re.finditer(r'<span class="st-person(?![^"]*\bst-none\b)[^"]*"[^>]*>(?:(?!</a>|class="st-person).){0,300}?<span class="st-name"[^>]*>([^<]*)', doc):
             fail("f", f"/people/{page.parent.name}/ draws {html.unescape(m.group(1)).strip()} in its chart with no link")
     for p in people:
         if not p.held and p.slug and not (dist / "people" / p.slug / "index.html").exists():

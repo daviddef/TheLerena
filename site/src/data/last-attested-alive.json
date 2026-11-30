@@ -16,16 +16,16 @@
  {
   "name": "Roque Luis Armando LERENA",
   "born_est": "1905-11-25",
-  "last_attested_alive": "by 1973",
-  "basis": "an estate or death-notice file numbered /73 dated 1973 - a CEILING, not a date: the file year can trail the death by years",
-  "tier": "DEATH BY"
+  "last_attested_alive": "1973-Jan-29",
+  "basis": "set by hand in data/death-dates.tsv: estate MHG 1518/73 and the 1973 death notice: died Johannesburg 29 January 1973",
+  "tier": "DEATH"
  },
  {
   "name": "Ricardo Juan Carlos LERENA",
   "born_est": "1920-01-06",
-  "last_attested_alive": "1920-01-06",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1994-Dec-21",
+  "basis": "set by hand in data/death-dates.tsv: death notice J193, estate 19962/95: died 21 December 1994 (data/sa-deceased-estates.tsv)",
+  "tier": "DEATH"
  },
  {
   "name": "Nuno Fernando LERENA",
@@ -604,9 +604,9 @@
  {
   "name": "Gabino L. LLERENA",
   "born_est": "-",
-  "last_attested_alive": "1890",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Camilo LLERENA",
@@ -625,9 +625,9 @@
  {
   "name": "Tomas LLERENA",
   "born_est": "-",
-  "last_attested_alive": "1927",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Vicenta LLERENA MORALES",
@@ -639,9 +639,9 @@
  {
   "name": "Pedro LLERENA",
   "born_est": "-",
-  "last_attested_alive": "1917-May-11",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Susana LLERENA",
@@ -933,9 +933,9 @@
  {
   "name": "Vitalino LERENA (of Trinidad)",
   "born_est": "-",
-  "last_attested_alive": "1898-Mar-17",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Dona Andrea ECHEVERRY (wife of Vitalino LERENA)",
@@ -1108,9 +1108,9 @@
  {
   "name": "Juan Bernardo LERENA Pelaez",
   "born_est": "1871-08-20",
-  "last_attested_alive": "1908-Nov-2",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "1871-08-20",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Paula Modesta LERENA Pelaez",
@@ -1192,8 +1192,8 @@
  {
   "name": "Faustino LERENA Barragan",
   "born_est": "1877-03-18",
-  "last_attested_alive": "1913",
-  "basis": "explicit death date on this person's row",
+  "last_attested_alive": "1914-Jun-1",
+  "basis": "set by hand in data/death-dates.tsv: his own death act, no. 26 of 2 June 1914 at Trinidad, read at the plate; the 1913 death is Isabel's",
   "tier": "DEATH"
  },
  {
@@ -2046,8 +2046,8 @@
  {
   "name": "Zelmira Carlota LERENA LARRIERA (m. Adolfo CORDERO)",
   "born_est": "1880-11-04",
-  "last_attested_alive": "1984",
-  "basis": "explicit death date on this person's row",
+  "last_attested_alive": "1945-Jan-4",
+  "basis": "set by hand in data/death-dates.tsv: her own death, Montevideo 4 January 1945, as the row's note states; the 1984 death is a daughter's",
   "tier": "DEATH"
  },
  {
@@ -2900,9 +2900,9 @@
  {
   "name": "Serapio FERNANDEZ (the elder, d. by 1897)",
   "born_est": "-",
-  "last_attested_alive": "1917-Feb-13",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "by 1897",
+  "basis": "set by hand in data/death-dates.tsv: named as dead by the row's own name; the 1917 death is a daughter's",
+  "tier": "DEATH BY"
  },
  {
   "name": "Serapio FERNANDEZ (m. Antonina Lerena 1885)",
@@ -3439,8 +3439,8 @@
  {
   "name": "Manuela LEMOS (m. Pedro A. LERENA)",
   "born_est": "1843c",
-  "last_attested_alive": "1896-Nov-6",
-  "basis": "explicit death date on this person's row",
+  "last_attested_alive": "1918",
+  "basis": "set by hand in data/death-dates.tsv: her own burial entry of 1918 (died about 23 July 1918); the 1896 death is her husband's",
   "tier": "DEATH"
  },
  {
@@ -3635,9 +3635,9 @@
  {
   "name": "Rosaura ALVAREZ (m. Gualberto LERENA)",
   "born_est": "-",
-  "last_attested_alive": "1902-Apr-20",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Juan Francisco ALVAREZ (father of Rosaura Alvarez)",
@@ -5896,9 +5896,9 @@
  {
   "name": "Tomasa Margarita LERENA Montano (b. 1846, San Jose)",
   "born_est": "1846-03-07",
-  "last_attested_alive": "1880",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "1846-03-07",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Florencia Tomasa FERNANDEZ Gonzalez (b. 1845, San Jose)",
@@ -7520,9 +7520,9 @@
  {
   "name": "Julia Felicia PELAEZ (b. 1900, dau. of Malvino and Alejandrina Lerena)",
   "born_est": "1900-02-25",
-  "last_attested_alive": "1923-Jun-18",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "1900-02-25",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Antonina Perpetua PELAEZ (b. 1900, dau. of Isidro and Clara Alvarez)",
@@ -8773,9 +8773,9 @@
  {
   "name": "Sibila LERENA (b. 1894, natural dau. of Isabel Lerena Barragan)",
   "born_est": "1894-01-23",
-  "last_attested_alive": "1913",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "1894-01-23",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "A. PABEN (b. 1890, son of Ramon Paben and Sofia Fernandez; Abelino)",
@@ -9256,8 +9256,8 @@
  {
   "name": "D. D. LERENA (b. 1942, d. 1942; Doroteo Donato, infant)",
   "born_est": "1942-07-03",
-  "last_attested_alive": "1948-Jul-30",
-  "basis": "explicit death date on this person's row",
+  "last_attested_alive": "1942",
+  "basis": "set by hand in data/death-dates.tsv: an infant who died in 1942, as the row's name states; the 1948 death is a namesake's",
   "tier": "DEATH"
  },
  {
@@ -9998,8 +9998,8 @@
  {
   "name": "J. LERENA Cespedes (b. c.1896, d. 1918; Jose, probably the Jose Esteban of 1917)",
   "born_est": "1896c",
-  "last_attested_alive": "1917-Jan-27",
-  "basis": "explicit death date on this person's row",
+  "last_attested_alive": "1918",
+  "basis": "set by hand in data/death-dates.tsv: his own death year as the row's name states; the 1917 death is his father's",
   "tier": "DEATH"
  },
  {
@@ -10054,9 +10054,9 @@
  {
   "name": "M. PALLARES Lerena (b. c.1887; Manuel, fotografo of Sauce del Yi)",
   "born_est": "1887c",
-  "last_attested_alive": "1951",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "1887c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "U. G. PERDOMO Lerena (b. 1914, Florida; d. 1988; Umpiano Guillermo)",
@@ -10383,9 +10383,9 @@
  {
   "name": "Carlos (a man written Lerena, husband of Josefa Lerena; Matriz burial, Montevideo, 15 May 1893)",
   "born_est": "1842",
-  "last_attested_alive": "1947",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "1842",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Felix ILLA (husband of Maria Moratorio Lerena; Metropolitana burial, Montevideo, 21 April 1921)",
@@ -10460,9 +10460,9 @@
  {
   "name": "Margarita LERENA (written 'Lerenas'; wife of Santiago Berrete; Cordon burial act, 24 February 1868)",
   "born_est": "-",
-  "last_attested_alive": "1868-Feb-24",
-  "basis": "explicit death date on this person's row",
-  "tier": "DEATH"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Manuela LERENA (d. 28 October 1871, aged 4)",

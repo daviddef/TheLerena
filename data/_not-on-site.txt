@@ -179,3 +179,5 @@ same-names
 # 19 October 2026. NOT A PAGE: the shared names that have a /same-name/<slug>/ page and the count of their unresolved links when they were picked.
 # Read by tools/run-autolink.py (the index sends those names' unresolved links to the page; --same-data writes site/src/data/same-name.json, which the
 # pages render).
+changes-withhold
+death-dates

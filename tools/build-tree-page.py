@@ -116,7 +116,8 @@ def gdate(v):
 
 def circa(v):
     """the register writes an approximate year as 1875c or c.1812."""
-    v = str(v or ""); return bool(re.search(r"\d{4}", v) and re.search(r"c", v, re.I))
+    # not any "c": the month in 1994-Dec-21 is not "circa" (it marked every December date as an estimate until 30 November 2026)
+    return bool(re.search(r"\d\s*c(?![a-z])|(?<![A-Za-z])c(?:irca|a)?\.?\s*\d{4}", str(v or ""), re.I))
 
 def drawable(people):
     """the people who may be drawn at all: dead on the archive's own reckoning (not living), with a page of their own (not noindex)."""
