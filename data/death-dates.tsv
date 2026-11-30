@@ -1,0 +1,24 @@
+# Death dates that tools/last-alive.py must not read from a row's prose, and deaths it cannot read there.
+# The tool takes the one 'died <date>' in a row; when that phrase is about a relative, the relative's death became the
+# person's. not_year = a year in the row's prose that is somebody else's. died = this person's own death, blank if none.
+name	not_year	died	basis
+Pedro LLERENA	1917		the 1917 death is a daughter's
+Vitalino LERENA (of Trinidad)	1898		the 1898 death is a son's
+Juan Bernardo LERENA Pelaez	1908		the 1908 death is a son's; he declared it, and had children baptised after it
+Faustino LERENA Barragan	1913	1914-Jun-1	his own death act, no. 26 of 2 June 1914 at Trinidad, read at the plate; the 1913 death is Isabel's
+Zelmira Carlota LERENA LARRIERA (m. Adolfo CORDERO)	1984	1945-Jan-4	her own death, Montevideo 4 January 1945, as the row's note states; the 1984 death is a daughter's
+Serapio FERNANDEZ (the elder, d. by 1897)	1917	by 1897	named as dead by the row's own name; the 1917 death is a daughter's
+Rosaura ALVAREZ (m. Gualberto LERENA)	1902		the 1902 death is her husband's; an act of 1912 calls her his widow
+Julia Felicia PELAEZ (b. 1900, dau. of Malvino and Alejandrina Lerena)	1923		the 1923 death is her father's
+D. D. LERENA (b. 1942, d. 1942; Doroteo Donato, infant)	1948	1942	an infant who died in 1942, as the row's name states; the 1948 death is a namesake's
+J. LERENA Cespedes (b. c.1896, d. 1918; Jose, probably the Jose Esteban of 1917)	1917	1918	his own death year as the row's name states; the 1917 death is his father's
+M. PALLARES Lerena (b. c.1887; Manuel, fotografo of Sauce del Yi)	1951		the 1951 death is a probable brother's
+Carlos (a man written Lerena, husband of Josefa Lerena; Matriz burial, Montevideo, 15 May 1893)	1947		the 1947 death is another woman's
+Margarita LERENA (written 'Lerenas'; wife of Santiago Berrete; Cordon burial act, 24 February 1868)	1868		the 1868 death is her husband's
+Sibila LERENA (b. 1894, natural dau. of Isabel Lerena Barragan)	1913		the 1913 death is her mother's
+Manuela LEMOS (m. Pedro A. LERENA)	1896	1918	her own burial entry of 1918 (died about 23 July 1918); the 1896 death is her husband's
+Tomas LLERENA	1927		the 1927 death is a daughter's
+Gabino L. LLERENA	1890		the 1890 death belongs to a Gabino only probably the same man, not merged
+Tomasa Margarita LERENA Montano (b. 1846, San Jose)	1880		the 1880 death belongs to another row, not shown to be her
+Roque Luis Armando LERENA		1973-Jan-29	estate MHG 1518/73 and the 1973 death notice: died Johannesburg 29 January 1973
+Ricardo Juan Carlos LERENA		1994-Dec-21	death notice J193, estate 19962/95: died 21 December 1994 (data/sa-deceased-estates.tsv)

@@ -2223,5 +2223,88 @@
     "Vicenta LERENA Vega (b. c.1838)"
    ]
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "severity": "serious",
+  "what_was_said": "The death dates printed at the head of eighteen person pages, as the end of a life span, labelled as matched by hand.",
+  "what_is_true": "*** Each was read out of a sentence about somebody else *** - a son, daughter, parent, husband, brother or namesake named in the same note - or, in two cases, out of a death belonging to another entry only probably the same person. Faustino Lerena Barragan died 1 June 1914, Zelmira Carlota Lerena Larriera 4 January 1945, Manuela Lemos in 1918, and the two infants or children whose names carry their own year now show it; the others show no death date. Two sons of the generation-2 couple, whose pages showed none, now carry their deaths of 1973 and 1994.",
+  "how_it_was_caught": "An audit of 30 November 2026 read the sentence behind every date. tools/last-alive.py takes the one 'died <date>' in a row, whoever it is about; data/death-dates.tsv now says which are not the person's own, and tools/consistency.py fails on a child born after a parent's death.",
+  "retired": "",
+  "who": "pedro-llerena;vitalino-lerena;juan-bernardo-lerena-pelaez;faustino-lerena-barragan;zelmira-carlota-lerena-larriera;serapio-fernandez;rosaura-alvarez;julia-felicia-pelaez;d-d-lerena;j-lerena-cespedes;m-pallares-lerena;carlos-2;margarita-lerena-3;sibila-lerena;manuela-lemos;tomas-llerena;gabino-l-llerena;tomasa-margarita-lerena-montano",
+  "for": [
+   [
+    "/people/pedro-llerena/",
+    "Pedro LLERENA"
+   ],
+   [
+    "/people/vitalino-lerena/",
+    "Vitalino LERENA (of Trinidad)"
+   ],
+   [
+    "/people/juan-bernardo-lerena-pelaez/",
+    "Juan Bernardo LERENA Pelaez"
+   ],
+   [
+    "/people/faustino-lerena-barragan/",
+    "Faustino LERENA Barragan"
+   ],
+   [
+    "/people/zelmira-carlota-lerena-larriera/",
+    "Zelmira Carlota LERENA LARRIERA (m. Adolfo CORDERO)"
+   ],
+   [
+    "/people/serapio-fernandez/",
+    "Serapio FERNANDEZ (the elder, d. by 1897)"
+   ],
+   [
+    "/people/rosaura-alvarez/",
+    "Rosaura ALVAREZ (m. Gualberto LERENA)"
+   ],
+   [
+    "/people/julia-felicia-pelaez/",
+    "Julia Felicia PELAEZ (b. 1900, dau. of Malvino and Alejandrina Lerena)"
+   ],
+   [
+    "/people/d-d-lerena/",
+    "D. D. LERENA (b. 1942, d. 1942; Doroteo Donato, infant)"
+   ],
+   [
+    "/people/j-lerena-cespedes/",
+    "J. LERENA Cespedes (b. c.1896, d. 1918; Jose, probably the Jose Esteban of 1917)"
+   ],
+   [
+    "/people/m-pallares-lerena/",
+    "M. PALLARES Lerena (b. c.1887; Manuel, fotografo of Sauce del Yi)"
+   ],
+   [
+    "/people/carlos-2/",
+    "Carlos (a man written Lerena, husband of Josefa Lerena; Matriz burial, Montevideo, 15 May 1893)"
+   ],
+   [
+    "/people/margarita-lerena-3/",
+    "Margarita LERENA (written 'Lerenas'; wife of Santiago Berrete; Cordon burial act, 24 February 1868)"
+   ],
+   [
+    "/people/sibila-lerena/",
+    "Sibila LERENA (b. 1894, natural dau. of Isabel Lerena Barragan)"
+   ],
+   [
+    "/people/manuela-lemos/",
+    "Manuela LEMOS (m. Pedro A. LERENA)"
+   ],
+   [
+    "/people/tomas-llerena/",
+    "Tomas LLERENA"
+   ],
+   [
+    "/people/gabino-l-llerena/",
+    "Gabino L. LLERENA"
+   ],
+   [
+    "/people/tomasa-margarita-lerena-montano/",
+    "Tomasa Margarita LERENA Montano (b. 1846, San Jose)"
+   ]
+  ]
  }
 ]

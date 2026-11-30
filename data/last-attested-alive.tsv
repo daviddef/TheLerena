@@ -14,8 +14,8 @@
 name	born_est	last_attested_alive	basis	tier
 Pablo Armando LERENA (Robert Paul; "Bob")	1882-02-22	1950-Mar-19	explicit death date on this person's row, chosen from 2 different death years in the prose because it agrees with the 1950 record - the others are other people's	DEATH
 Mary Septima TAYLOR (LERENA by marriage)	1884-09-17	1935-Nov-15	explicit death date on this person's row	DEATH
-Roque Luis Armando LERENA	1905-11-25	by 1973	an estate or death-notice file numbered /73 dated 1973 - a CEILING, not a date: the file year can trail the death by years	DEATH BY
-Ricardo Juan Carlos LERENA	1920-01-06	1920-01-06	born_est only - a floor, not an attestation	BIRTH ONLY
+Roque Luis Armando LERENA	1905-11-25	1973-Jan-29	set by hand in data/death-dates.tsv: estate MHG 1518/73 and the 1973 death notice: died Johannesburg 29 January 1973	DEATH
+Ricardo Juan Carlos LERENA	1920-01-06	1994-Dec-21	set by hand in data/death-dates.tsv: death notice J193, estate 19962/95: died 21 December 1994 (data/sa-deceased-estates.tsv)	DEATH
 Nuno Fernando LERENA	1924-10-06	1971-Jul-1	explicit death date on this person's row	DEATH
 Gilberto LERENA (Gilberto Justiniano LERENA LENGUAS)	1854	1912-Dec-8	explicit death date on this person's row	DEATH
 Maria E. C. LERENA	1869	1869	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -98,12 +98,12 @@ Geronima LORENA	1854	1854	born_est only - a floor, not an attestation	BIRTH ONLY
 Mercedes LORENA	1860	1860	born_est only - a floor, not an attestation	BIRTH ONLY
 Feliz LORENA	1866	1866	born_est only - a floor, not an attestation	BIRTH ONLY
 Maria LORENA	1868	1868	born_est only - a floor, not an attestation	BIRTH ONLY
-Gabino L. LLERENA	-	1890	explicit death date on this person's row	DEATH
+Gabino L. LLERENA	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Camilo LLERENA	1842	1842	born_est only - a floor, not an attestation	BIRTH ONLY
 Ramon LLERENA	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
-Tomas LLERENA	-	1927	explicit death date on this person's row	DEATH
+Tomas LLERENA	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Vicenta LLERENA MORALES	1861	1927-Feb-22	explicit death date on this person's row	DEATH
-Pedro LLERENA	-	1917-May-11	explicit death date on this person's row	DEATH
+Pedro LLERENA	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Susana LLERENA	1884	1908-Nov-30	explicit death date on this person's row	DEATH
 Maria LLERENA	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Rosa Maria EPPENS	1887	1926-May-27	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
@@ -145,7 +145,7 @@ Jose Julio LERENA Juanico	1879-03-15	1879-03-15	born_est only - a floor, not an 
 Candido Jaime LERENA Juanico	1884-09-13	1884-09-13	born_est only - a floor, not an attestation	BIRTH ONLY
 Bernabe LERENA (of Trinidad)	1836-06-10	1836-06-10	born_est only - a floor, not an attestation	BIRTH ONLY
 Dona Casimira PELAEZ (wife of Bernabe LERENA)	1841-03-19	1841-03-19	born_est only - a floor, not an attestation	BIRTH ONLY
-Vitalino LERENA (of Trinidad)	-	1898-Mar-17	explicit death date on this person's row	DEATH
+Vitalino LERENA (of Trinidad)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Dona Andrea ECHEVERRY (wife of Vitalino LERENA)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Juan ETCHEVERRE (father of Andrea Echeverry)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Marcelina ANIBAL (wife of Juan Etcheverre)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -170,7 +170,7 @@ Florencio LERENA (of Trinidad)	-	-	born_est only - a floor, not an attestation	B
 Dona Juana RECUERO (wife of Florencio LERENA)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Eliseo RECUERO (father of Juana Recuero)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Juana SANTAMARTA (wife of Eliseo Recuero)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
-Juan Bernardo LERENA Pelaez	1871-08-20	1908-Nov-2	explicit death date on this person's row	DEATH
+Juan Bernardo LERENA Pelaez	1871-08-20	1871-08-20	born_est only - a floor, not an attestation	BIRTH ONLY
 Paula Modesta LERENA Pelaez	1875-06-30	1875-06-30	born_est only - a floor, not an attestation	BIRTH ONLY
 Carmen LERENA Pelaez	1877-07-03	1877-07-03	born_est only - a floor, not an attestation	BIRTH ONLY
 Ysidro Gregorio LERENA Pelaez	1885-05-09	1901-Dec-26	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
@@ -182,7 +182,7 @@ Maria Luisa Lina LERENA Gazo	1875-09-23	1875-09-23	born_est only - a floor, not 
 Doroteo Donato LERENA Beloqui	1875-12-12	1875-12-12	born_est only - a floor, not an attestation	BIRTH ONLY
 Maria Leonor LERENA Beloqui	1877-05-03	1877-05-03	born_est only - a floor, not an attestation	BIRTH ONLY
 Lauriana LERENA Beloqui	1891-09-12	1891-09-12	born_est only - a floor, not an attestation	BIRTH ONLY
-Faustino LERENA Barragan	1877-03-18	1913	explicit death date on this person's row	DEATH
+Faustino LERENA Barragan	1877-03-18	1914-Jun-1	set by hand in data/death-dates.tsv: his own death act, no. 26 of 2 June 1914 at Trinidad, read at the plate; the 1913 death is Isabel's	DEATH
 Maria Regina LERENA Barragan	1882-04-09	1882-04-09	born_est only - a floor, not an attestation	BIRTH ONLY
 Natalia Elena LERENA Recuero	1891-07-27	1891-07-27	born_est only - a floor, not an attestation	BIRTH ONLY
 Luis LERENA (son of Cayetana Faustina)	1895-08-19	1895-08-19	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -304,7 +304,7 @@ Juan ZALDUONDO	1817	1817	born_est only - a floor, not an attestation	BIRTH ONLY
 Dolores POU de ZALDUONDO	1839	1839	born_est only - a floor, not an attestation	BIRTH ONLY
 Adolfo LERENA (godfather, Pocitos 1903)	-	1903-Aug-15	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
 Maria Angelica YUBIA	-	1903-Aug-15	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
-Zelmira Carlota LERENA LARRIERA (m. Adolfo CORDERO)	1880-11-04	1984	explicit death date on this person's row	DEATH
+Zelmira Carlota LERENA LARRIERA (m. Adolfo CORDERO)	1880-11-04	1945-Jan-4	set by hand in data/death-dates.tsv: her own death, Montevideo 4 January 1945, as the row's note states; the 1984 death is a daughter's	DEATH
 Justina LERENA (godmother, Trinidad 1891)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Capitan Don Antonio RUIZ [RODRIGUEZ] DE CARVALLO	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Mayor Don Joaquin RUIZ DE CARVALLO	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -426,7 +426,7 @@ Adolfo Maximo CORDERO (m. Zelmira Carlota Lerena 1904)	1875	1904-Feb-28	named on
 Casimira CHAVARRIA (m. Adolfo M. Cordero)	-	1904-Feb-28	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
 Adolfo M. CORDERO (the elder)	-	1904-Feb-28	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
 Socorro LERENA (m. Serapio Fernandez the elder)	1832	1832	born_est only - a floor, not an attestation	BIRTH ONLY
-Serapio FERNANDEZ (the elder, d. by 1897)	-	1917-Feb-13	explicit death date on this person's row	DEATH
+Serapio FERNANDEZ (the elder, d. by 1897)	-	by 1897	set by hand in data/death-dates.tsv: named as dead by the row's own name; the 1917 death is a daughter's	DEATH BY
 Serapio FERNANDEZ (m. Antonina Lerena 1885)	1856	1856	born_est only - a floor, not an attestation	BIRTH ONLY
 Antonina LERENA (b. c.1862, dau. of Bernabe; m. Serapio Fernandez 1885)	1862	1862	born_est only - a floor, not an attestation	BIRTH ONLY
 Antonina LERENA (the elder, m. Juan PELAEZ)	1819	1819	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -503,7 +503,7 @@ Servando GONZALEZ (m. Estefania Lerena)	1827c	1827c	born_est only - a floor, not
 Olegaria LERENA (mother of Juana de las Nieves)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Juana de las Nieves LERENA (dau. of Olegaria)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Felicia Clementina LERENA (m. 1886, Montevideo)	1868	1868	born_est only - a floor, not an attestation	BIRTH ONLY
-Manuela LEMOS (m. Pedro A. LERENA)	1843c	1896-Nov-6	explicit death date on this person's row	DEATH
+Manuela LEMOS (m. Pedro A. LERENA)	1843c	1918	set by hand in data/death-dates.tsv: her own burial entry of 1918 (died about 23 July 1918); the 1896 death is her husband's	DEATH
 Juana FERREIROZ (m. Manuel LERENA)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Felicia LERENA Ferreiroz (b. 6 May 1891)	1891-05-06	1891-05-06	born_est only - a floor, not an attestation	BIRTH ONLY
 Felicia Leoncia LERENA (dau. of Bernabe and Florinda)	1898-09-12	1898-09-12	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -531,7 +531,7 @@ Bernardina HARRISON (m. Pio C. Lerena 1884)	1866c	1866c	born_est only - a floor,
 Sixto Doroteo LERENA (infant, d. 1904, Chamanga)	1904-03-28	1904-03-28	born_est only - a floor, not an attestation	BIRTH ONLY
 Isidora CARDOZO (m. Doroteo LERENA)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Petrona FERNANDEZ (m. Pedro Segundo LERENA)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
-Rosaura ALVAREZ (m. Gualberto LERENA)	-	1902-Apr-20	explicit death date on this person's row	DEATH
+Rosaura ALVAREZ (m. Gualberto LERENA)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Juan Francisco ALVAREZ (father of Rosaura Alvarez)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Clara PELAEZ (wife of Juan Francisco Alvarez)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Gualberto LERENA (m. Rosaura Alvarez)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -854,7 +854,7 @@ Bernabe Concilo LERENA Pelaez (chr.1861)	1861-07-15	1861-07-15	born_est only - a
 Clemencio Lorenzo LERENA Montano (b. 1863, Trinidad)	1863-11-22	1863-Dec-09	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
 Manuel Mauricio LERENA Montano (b. 1838, San Jose)	1838-06-17	1838-06-17	born_est only - a floor, not an attestation	BIRTH ONLY
 Carmelo Belisario LERENA Montano (b. 1842, San Jose)	1842-07-16	1842-07-16	born_est only - a floor, not an attestation	BIRTH ONLY
-Tomasa Margarita LERENA Montano (b. 1846, San Jose)	1846-03-07	1880	explicit death date on this person's row	DEATH
+Tomasa Margarita LERENA Montano (b. 1846, San Jose)	1846-03-07	1846-03-07	born_est only - a floor, not an attestation	BIRTH ONLY
 Florencia Tomasa FERNANDEZ Gonzalez (b. 1845, San Jose)	1845-02-17	1845-Feb-23	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
 Petrona AGUILAR (m. Mauricio Lerena, Trinidad 1866)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Mauricio LERENA (m. Petrona Aguilar, Trinidad 1866)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -1086,7 +1086,7 @@ Ercilia Antonina PELAEZ (b. 1900, dau. of Maximo and Maria Lerena)	1900-05-10	19
 Matilde Feliciana LERENA Harrison (b. 1899, Trinidad)	1899-01-24	1899-01-24	born_est only - a floor, not an attestation	BIRTH ONLY
 Martina del Carmen BIDONDO (b. 1899, Trinidad)	1899-07-04	1899-07-04	born_est only - a floor, not an attestation	BIRTH ONLY
 Delmiro CARDOZO (b. 1899, son of Juan Basilio and Casimira Lerena)	1899-11-24	1899-11-24	born_est only - a floor, not an attestation	BIRTH ONLY
-Julia Felicia PELAEZ (b. 1900, dau. of Malvino and Alejandrina Lerena)	1900-02-25	1923-Jun-18	explicit death date on this person's row	DEATH
+Julia Felicia PELAEZ (b. 1900, dau. of Malvino and Alejandrina Lerena)	1900-02-25	1900-02-25	born_est only - a floor, not an attestation	BIRTH ONLY
 Antonina Perpetua PELAEZ (b. 1900, dau. of Isidro and Clara Alvarez)	1900-04-08	1900-04-08	born_est only - a floor, not an attestation	BIRTH ONLY
 Dolores Deolinda LERENA Casavalle (b. 1900, Trinidad)	1900-05-04	1900-05-04	born_est only - a floor, not an attestation	BIRTH ONLY
 Sofia Catalina LERENA Cardozo (b. 1900, Trinidad)	1900-04-30	1900-04-30	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -1265,7 +1265,7 @@ Evaristo T. FERNANDEZ (b. 1904, son of Segundo and Matilde Cespedes; Evaristo To
 Americo F. FERNANDEZ (b. 1907, son of Segundo and Matilde Cespedes; Americo Fructuoso)	1907-01-21	1907-01-21	born_est only - a floor, not an attestation	BIRTH ONLY
 E. PABEN (b. 1904, son of Ramon Paben and Sofia Fernandez; Elio)	1904-08-03	1904-08-03	born_est only - a floor, not an attestation	BIRTH ONLY
 Sofia PABEN (b. 1909, dau. of Ramon Paben and Sofia Fernandez)	1909-10-14	1909-10-14	born_est only - a floor, not an attestation	BIRTH ONLY
-Sibila LERENA (b. 1894, natural dau. of Isabel Lerena Barragan)	1894-01-23	1913	explicit death date on this person's row	DEATH
+Sibila LERENA (b. 1894, natural dau. of Isabel Lerena Barragan)	1894-01-23	1894-01-23	born_est only - a floor, not an attestation	BIRTH ONLY
 A. PABEN (b. 1890, son of Ramon Paben and Sofia Fernandez; Abelino)	1890-10-22	1890-10-22	born_est only - a floor, not an attestation	BIRTH ONLY
 Jacinta L. LERENA Harrison (b. 1891; Jacinta Lara)	1891-08-16	1891-08-16	born_est only - a floor, not an attestation	BIRTH ONLY
 Matilde CARDOZO (b. 1891, dau. of Eliseo and Maria Lerena)	1891-12-10	1891-12-10	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -1334,7 +1334,7 @@ E. A. PELAEZ Lerena (named 1952; Enrique Antonio)	-	-	born_est only - a floor, n
 L. B. LERENA Cardozo (b. 1937, d. 1937; Lis Blanca)	1937-06-06	1937-06-06	born_est only - a floor, not an attestation	BIRTH ONLY
 L. B. LERENA Cardozo (b. c.1930, d. 1938; Lita Blanca)	1930c	1930c	born_est only - a floor, not an attestation	BIRTH ONLY
 B. RODRIGUEZ (m. Angel Custodio Lerena; Blanca)	1900c	1900c	born_est only - a floor, not an attestation	BIRTH ONLY
-D. D. LERENA (b. 1942, d. 1942; Doroteo Donato, infant)	1942-07-03	1948-Jul-30	explicit death date on this person's row	DEATH
+D. D. LERENA (b. 1942, d. 1942; Doroteo Donato, infant)	1942-07-03	1942	set by hand in data/death-dates.tsv: an infant who died in 1942, as the row's name states; the 1948 death is a namesake's	DEATH
 O. REQUIO (mother of Doroteo Donato Lerena 1942; Olga)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 D. B. LERENA (b. 1946, d. 1946; Delia Beatriz)	1946c	1946-Jun-5	explicit death date on this person's row	DEATH
 E. E. LERENA (b. c.1951, d. 1953; Elsa Estela)	1951c	1953-Jul-28	explicit death date on this person's row	DEATH
@@ -1440,7 +1440,7 @@ P. A. LERENA (witness at Trinidad 1900; Pedro A.)	1878c	1900-Oct-03	named on an 
 G. LERENA (witness at Trinidad 1902; Gustavo, tipografo)	1881c	1902-Apr-18	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
 E. LERENA Cespedes (b. c.1880, Flores; d. 1897; Eustaquia)	1880c	1880c	born_est only - a floor, not an attestation	BIRTH ONLY
 I. LERENA Cespedes (b. c.1890, d. 1893; Ireneo)	1890c	1890c	born_est only - a floor, not an attestation	BIRTH ONLY
-J. LERENA Cespedes (b. c.1896, d. 1918; Jose, probably the Jose Esteban of 1917)	1896c	1917-Jan-27	explicit death date on this person's row	DEATH
+J. LERENA Cespedes (b. c.1896, d. 1918; Jose, probably the Jose Esteban of 1917)	1896c	1918	set by hand in data/death-dates.tsv: his own death year as the row's name states; the 1917 death is his father's	DEATH
 C. LERENA Cespedes (named 1917; Casimira)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 I. LERENA Cespedes (named 1917; Irene)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 L. FERNANDEZ Lerena (b. c.1896, d. 1928; Luis)	1896c	1896c	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -1448,7 +1448,7 @@ E. P. LERENA Rodriguez (b. 1905, d. 1992; Eldevira Petrona)	1905-04-14	1905-04-1
 E. LERENA (b. c.1892, Durazno; d. 1922; Eustaquio)	1892c	1892c	born_est only - a floor, not an attestation	BIRTH ONLY
 Fructuoso LERENA (father of Eustaquio, dead by 1922)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Catalina ARRIA (wife of Fructuoso Lerena, dead by 1922)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
-M. PALLARES Lerena (b. c.1887; Manuel, fotografo of Sauce del Yi)	1887c	1951	explicit death date on this person's row	DEATH
+M. PALLARES Lerena (b. c.1887; Manuel, fotografo of Sauce del Yi)	1887c	1887c	born_est only - a floor, not an attestation	BIRTH ONLY
 U. G. PERDOMO Lerena (b. 1914, Florida; d. 1988; Umpiano Guillermo)	1914-01-10	1914-01-10	born_est only - a floor, not an attestation	BIRTH ONLY
 L. S. LERENA Dominguez (b. 1923, Florida; d. 1995; Luis Socorro)	1923-06-27	1923-06-27	born_est only - a floor, not an attestation	BIRTH ONLY
 Luis LERENA (father of Luis Socorro Lerena Dominguez, dead by 1995)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -1495,7 +1495,7 @@ Atanacia (an enslaved woman of the household of Dona Maria Llerena; Montevideo, 
 Juana (a godmother written Llerena; Matriz, Montevideo, 1 April 1839)	-	1839-Apr-01	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
 Clorinda (a wife written Lerena; Matriz burial, Montevideo, 2 September 1886)	1851	1851	born_est only - a floor, not an attestation	BIRTH ONLY
 Carlos (a child of Carlos Alberto Fein and Adela Lerena; Matriz burial, Montevideo, 30 January 1891)	1886	1886	born_est only - a floor, not an attestation	BIRTH ONLY
-Carlos (a man written Lerena, husband of Josefa Lerena; Matriz burial, Montevideo, 15 May 1893)	1842	1947	explicit death date on this person's row	DEATH
+Carlos (a man written Lerena, husband of Josefa Lerena; Matriz burial, Montevideo, 15 May 1893)	1842	1842	born_est only - a floor, not an attestation	BIRTH ONLY
 Felix ILLA (husband of Maria Moratorio Lerena; Metropolitana burial, Montevideo, 21 April 1921)	1869	1869	born_est only - a floor, not an attestation	BIRTH ONLY
 Eugenio LERENA (a child of Ramon Lerena and Maria Gonzalez; Cordon burial, Montevideo, 11 July 1816)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Pedro Antonio LLERENA (a Comandante named in the Canelones burial of a soldier, 2 April 1820)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -1506,7 +1506,7 @@ Dona Dominga LERENA (widow of Don Antonio Carballo; Montevideo burial, 26 April 
 Marilia LERENA Vega (b. c.1839)	1839c	1839c	born_est only - a floor, not an attestation	BIRTH ONLY
 Joaquin LLERENA Vega (b. c.1839)	1839c	1839c	born_est only - a floor, not an attestation	BIRTH ONLY
 Mariano LERENA (moreno, widower, aged 66; Cordon burial, 13 September 1861)	1795c	1795c	born_est only - a floor, not an attestation	BIRTH ONLY
-Margarita LERENA (written 'Lerenas'; wife of Santiago Berrete; Cordon burial act, 24 February 1868)	-	1868-Feb-24	explicit death date on this person's row	DEATH
+Margarita LERENA (written 'Lerenas'; wife of Santiago Berrete; Cordon burial act, 24 February 1868)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Manuela LERENA (d. 28 October 1871, aged 4)	1867c	1867c	born_est only - a floor, not an attestation	BIRTH ONLY
 Cosme LERENA (d. 30 October 1871, aged 7 months)	1871	1871	born_est only - a floor, not an attestation	BIRTH ONLY
 Ercilia LERENA (d. 14 March 1874, aged 1)	1873c	1873c	born_est only - a floor, not an attestation	BIRTH ONLY
