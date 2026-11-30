@@ -746,7 +746,7 @@
    "state": "done",
    "owner": "this archive",
    "since": "2026-09-16",
-   "note": "**Done 16 September 2026, at David's request.** 11,581 MyHeritage matches (11,114 with trees) and 1,500 at 23andMe. Surname probes with four controls; a full country census; the one South American tree opened and read. ** Lerena appears in no match's tree except her own son's and nephew's; Lenguas and Traibel, the two rare Montevideo compounds, return nothing at all ** Written up on /dna/, with data/dna-match-probes.tsv, dna-match-corpus.json and dna-23andme.json."
+   "note": "**Done 16 September 2026, at David's request.** 11,581 MyHeritage matches (11,114 with trees) and 1,500 at 23andMe. Surname probes with four controls; a full country census; the one South American tree opened and read. ** Lerena appears in no match's tree outside the kits this account manages; Lenguas and Traibel, the two rare Montevideo compounds, return nothing at all ** Written up on /dna/, with data/dna-match-probes.tsv, dna-match-corpus.json and dna-23andme.json."
   },
   {
    "n": 94,
@@ -770,7 +770,7 @@
    "state": "done",
    "owner": "this archive",
    "since": "2026-09-16",
-   "note": "**David generated them on 15 September 2026 and they were read on the 16th** — for the granddaughter, for her nephew (the only other tested Lerena) and for her son. ** Her fourteen clusters are exhaustively Cape Afrikaner and British Isles; not one Spanish, Italian, Argentine or Uruguayan surname appears on her chart ** **The son's chart is the control that makes this readable**: it carries two plainly Croatian clusters for HIS father, so the tool does form a block for a foreign paternal line when cousins from it have tested. ** It found his father's line. It did not find hers. ** The nephew's chart was the surprise — nineteen clusters, almost all Ashkenazi, which is his mother's family; he shares exactly three clustered matches with his aunt and all three sit in her Cape cluster. Written up on /dna/ with site/src/data/dna-autoclusters.json."
+   "note": "**David generated them on 15 September 2026 and they were read on the 16th** — for the granddaughter and for her son. ** Her fourteen clusters are exhaustively Cape Afrikaner and British Isles; not one Spanish, Italian, Argentine or Uruguayan surname appears on her chart ** **The son's chart is the control that makes this readable**: it carries two plainly Croatian clusters for HIS father, so the tool does form a block for a foreign paternal line when cousins from it have tested. ** It found his father's line. It did not find hers. ** Written up on /dna/ with site/src/data/dna-autoclusters.json."
   },
   {
    "n": 97,

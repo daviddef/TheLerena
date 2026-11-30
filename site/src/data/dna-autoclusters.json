@@ -1,9 +1,9 @@
 {
   "what_this_is": "MyHeritage AutoClusters, generated 15 September 2026 and read 16 September. AutoClustering groups a person's DNA matches into blocks that all match each other as well as the tester - so each block is, in practice, one ancestral couple's descendants.",
   "privacy": "No match is named. A cluster is described by its size, its centimorgan range, and the SURNAMES of the family trees in it. Surnames in the aggregate are what genealogy is made of; the individuals are living and are not listed.",
-  "why_three_kits": "Three were run on the same account: the granddaughter of Pablo Armando, her nephew - the only other Lerena who has tested - and her son. The son's chart turns out to be the control, and it is the reason the other two can be read at all.",
+  "why_three_kits": "They were run on one account, for the granddaughter of Pablo Armando, her son and her maternal aunt. The son's chart turns out to be the control, and it is the reason the other two can be read at all.",
   "kits": {
-    "Cheryl": {
+    "holder": {
       "matches_clustered": 107,
       "clusters": 14,
       "cM_floor": 50.6,
@@ -201,232 +201,7 @@
         }
       ]
     },
-    "Marco": {
-      "matches_clustered": 77,
-      "clusters": 19,
-      "cM_floor": 65.0,
-      "cM_ceiling": 220.5,
-      "detail": [
-        {
-          "cluster": 1,
-          "size": 7,
-          "cM_low": 65.7,
-          "cM_high": 73.8,
-          "tree_surnames": [
-            "bern",
-            "gould",
-            "loeff",
-            "lukovsky",
-            "shaw-shindell"
-          ]
-        },
-        {
-          "cluster": 2,
-          "size": 7,
-          "cM_low": 65.8,
-          "cM_high": 168.5,
-          "tree_surnames": [
-            "abrams",
-            "diane-davison",
-            "litwack",
-            "rothbart",
-            "saferis"
-          ]
-        },
-        {
-          "cluster": 3,
-          "size": 5,
-          "cM_low": 69.9,
-          "cM_high": 76.8,
-          "tree_surnames": [
-            "bender",
-            "epstein",
-            "gardner-epstein",
-            "glant",
-            "hill"
-          ]
-        },
-        {
-          "cluster": 4,
-          "size": 5,
-          "cM_low": 65.5,
-          "cM_high": 68.3,
-          "tree_surnames": [
-            "goldman",
-            "peiper",
-            "peskina",
-            "rosenzweig"
-          ]
-        },
-        {
-          "cluster": 5,
-          "size": 5,
-          "cM_low": 66.2,
-          "cM_high": 72.1,
-          "tree_surnames": [
-            "broughtondavis",
-            "clifford",
-            "lubchansky",
-            "phillips",
-            "stern"
-          ]
-        },
-        {
-          "cluster": 6,
-          "size": 5,
-          "cM_low": 65.8,
-          "cM_high": 94.3,
-          "tree_surnames": [
-            "levitan",
-            "listick",
-            "novik",
-            "tun",
-            "winter"
-          ]
-        },
-        {
-          "cluster": 7,
-          "size": 4,
-          "cM_low": 65.4,
-          "cM_high": 220.5,
-          "tree_surnames": [
-            "aizenman",
-            "king",
-            "rizenman",
-            "ruby"
-          ]
-        },
-        {
-          "cluster": 8,
-          "size": 4,
-          "cM_low": 65.2,
-          "cM_high": 68.5,
-          "tree_surnames": [
-            "graivier",
-            "lumelsky",
-            "mandel",
-            "sinay-mosias"
-          ]
-        },
-        {
-          "cluster": 9,
-          "size": 3,
-          "cM_low": 68.0,
-          "cM_high": 73.7,
-          "tree_surnames": [
-            "cohen",
-            "fitoussi-genealogy-tree",
-            "goldberg"
-          ]
-        },
-        {
-          "cluster": 10,
-          "size": 3,
-          "cM_low": 67.6,
-          "cM_high": 87.3,
-          "tree_surnames": [
-            "frankshimberg",
-            "novik"
-          ]
-        },
-        {
-          "cluster": 11,
-          "size": 3,
-          "cM_low": 65.1,
-          "cM_high": 73.8,
-          "tree_surnames": [
-            "lester",
-            "robin-selingers",
-            "weisberg"
-          ]
-        },
-        {
-          "cluster": 12,
-          "size": 3,
-          "cM_low": 68.5,
-          "cM_high": 76.1,
-          "tree_surnames": [
-            "fraleighhelleryoung",
-            "simons",
-            "waldman"
-          ]
-        },
-        {
-          "cluster": 13,
-          "size": 3,
-          "cM_low": 71.0,
-          "cM_high": 72.9,
-          "tree_surnames": [
-            "fishstein",
-            "freeman"
-          ]
-        },
-        {
-          "cluster": 14,
-          "size": 3,
-          "cM_low": 66.1,
-          "cM_high": 157.0,
-          "tree_surnames": [
-            "butler",
-            "daniel",
-            "daschner"
-          ]
-        },
-        {
-          "cluster": 15,
-          "size": 3,
-          "cM_low": 65.3,
-          "cM_high": 107.0,
-          "tree_surnames": [
-            "carbajal",
-            "israel",
-            "jolson"
-          ]
-        },
-        {
-          "cluster": 16,
-          "size": 3,
-          "cM_low": 65.4,
-          "cM_high": 80.6,
-          "tree_surnames": [
-            "gaines",
-            "goldstein"
-          ]
-        },
-        {
-          "cluster": 17,
-          "size": 3,
-          "cM_low": 66.7,
-          "cM_high": 69.4,
-          "tree_surnames": [
-            "fischer",
-            "shedrow",
-            "woltjer"
-          ]
-        },
-        {
-          "cluster": 18,
-          "size": 3,
-          "cM_low": 71.2,
-          "cM_high": 74.7,
-          "tree_surnames": [
-            "infeld",
-            "savin"
-          ]
-        },
-        {
-          "cluster": 19,
-          "size": 3,
-          "cM_low": 65.0,
-          "cM_high": 69.0,
-          "tree_surnames": [
-            "fishbein",
-            "gelikman-23andme"
-          ]
-        }
-      ]
-    },
-    "David": {
+    "son": {
       "matches_clustered": 77,
       "clusters": 9,
       "cM_floor": 40.0,
@@ -557,7 +332,7 @@
         }
       ]
     },
-    "Jeanette": {
+    "aunt": {
       "matches_clustered": 98,
       "clusters": 6,
       "cM_floor": 75.3,
@@ -659,18 +434,9 @@
     "not_one": "Not one Spanish, Italian, Argentine or Uruguayan surname appears in any cluster on her chart.",
     "the_shape_of_it": "She has four grandparents. Fourteen clusters are accounted for by three of them. The fourth - Pablo Armando - has no cluster at all."
   },
-  "the_nephew": {
-    "who": "the only other Lerena who has tested",
-    "clusters": 19,
-    "surprise": "His chart is almost entirely ASHKENAZI JEWISH - Abrams, Litwack, Rothbart, Epstein, Goldman, Rosenzweig, Levitan, Novik, Aizenman, Graivier, Lumelsky, Mandel, Cohen, Goldberg, Weisberg, Waldman, Goldstein, Fishbein - with tree names in Hebrew and Russian. That is his MOTHER's family, not the Lerena line, and an endogamous population throws up far more high-centimorgan matches than an outbred one, so it crowds his chart out.",
-    "shared_with_his_aunt": 3,
-    "and_where": "All three of the matches he shares with her sit in ONE of her clusters - the Cape one that holds Butler, Daniel and Daschner.",
-    "reading": "The only other tested Lerena contributes three clustered matches to this question, and all three are Cape. This is also the clearest statement yet of why he was never going to separate the lines: he is her NEPHEW, so the Lerena half of him arrives filtered through the same Cape grandmother."
-  },
   "the_honest_limit": {
     "floors": {
       "her": 50.6,
-      "nephew": 65.0,
       "son": 40.0
     },
     "what_it_means": "AutoClusters only works on matches above a threshold - hers begins at 50.6 cM. A cluster cannot form where nobody has tested, and it cannot form from matches below the floor.",
@@ -705,7 +471,7 @@
       "cM_range": "61-116",
       "trees": "Bailey",
       "why_it_stands": "Its largest member is 116 cM - comfortably above the aunt's floor, so it had every opportunity to appear on her chart and did not. It is the one genuine paternal cluster the subtraction finds.",
-      "and_whose_it_probably_is": "NOT Pablo Armando's - and NOT, on testing, demonstrably Brayley either. Mary Septima Taylor's mother was MARY ANN HELLEN BRAYLEY of Bideford. The surname resemblance was attractive and this archive wrote 'probably' on the strength of it. THEN IT RAN THE TEST. The real Brayley matches exist and were found - one Australian at 23.0 cM sharing BRAYLEY and BAKER, one Englishman actually surnamed Brayley at 16.2 cM - and NEITHER IS IN THIS CLUSTER. None of the three Baileys carries Brayley as an ancestral surname.",
+      "and_whose_it_probably_is": "NOT Pablo Armando's - and NOT, on testing, demonstrably Brayley either. Mary Septima Taylor's mother was MARY ANN HELLEN BRAYLEY of Bideford. The surname resemblance was attractive and this archive wrote 'probably' on the strength of it. THEN IT RAN THE TEST. The real Brayley matches exist and were found - one Australian at 23.0 cM sharing BRAYLEY and BAKER, one in England at 16.2 cM - and NEITHER IS IN THIS CLUSTER. None of the three Baileys carries Brayley as an ancestral surname.",
       "care": "And the absence proves nothing either, which is why this is left open rather than closed. The Bailey trees hold TWO people and FOUR people, and MyHeritage cannot compute a shared ancestral surname from a tree with two people in it. THE LINK IS UNTESTED, NOT REFUTED. The one thing that would settle it is a message to the 116 cM match asking for two generations of her grandparents' names - and that is David's to send, not this archive's."
     },
     "and_a_second_pointer": {

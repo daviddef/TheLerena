@@ -9,7 +9,7 @@
 # session, before any null was believed. All four returned, and returned matches for whom the
 # surname appears only inside their family tree. The search reaches trees. The nulls are real.
 probe	kind	hits	what_came_back	reading
-Lerena	probe	2	Her own son and her own nephew, and nobody else. Both are kits this account manages.	*** No Lerena outside this family appears in any of 11,114 trees *** The surname the whole archive turns on is absent from the match corpus.
+Lerena	probe	2	Two kits that this account manages, and nobody else.	*** No Lerena outside this family appears in any of 11,114 trees *** The surname the whole archive turns on is absent from the match corpus.
 Llerena	probe	0	Nothing.	The Uruguayan spelling - the one Sancho's 1791 marriage act uses. Absent.
 Lerina	probe	0	Nothing.	The spelling his 1950 death was registered under, and the one CEMLA records as Italian. Absent.
 Larena	probe	1	One Chilean, 9.37 cM on a single segment.	A single segment at 9 cM is below the threshold at which this archive would call anything. Recorded, not counted.

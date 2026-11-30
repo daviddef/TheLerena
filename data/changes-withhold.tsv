@@ -1,0 +1,13 @@
+# Passages of the public change log (/changes/) that are not printed, or are printed with a name taken out.
+# A commit message cannot be rewritten without rewriting history, so tools/build-changes.py replaces these lines.
+# Lines are counted in the commit body as the builder prints it (blank and Co-Authored-By lines dropped), from 1.
+# Nothing withheld is repeated here. check: python3 tools/changes_withhold.py --check
+sha	first	last	replacement	reason
+b642e01	2	13	He is LYNN DERRICK LUWINSKI. [A passage about a living person is withheld here.]	living person
+8f1846f	21	30	[A passage about a living relative's DNA is withheld here.]	living relative's DNA
+ab7a5ca	21	22	trees. Then the probes: no Lerena in any of them outside the kits this account¶manages. No Llerena. No Lerina. And - sharper than either - no LENGUAS and no	living relative's DNA
+3ce5ac6	3	4	  Booyzen has two kits and no ethnicity estimate at all — it is a cousinhood.¶  D'Arcy has no test to	living relative's DNA
+3ce5ac6	9	9	  [A sentence about another archive's DNA reading is withheld here.]	living person
+ce69bf0	1	1	The aunt's AutoClusters arrived, which is the instrument this page has been	a DNA tester is not named
+bbbbca7	21	21	archive's own DNA page reasons that the kit holder's 11.1% Italian, with three	a DNA tester is not named
+ebf0b4d	41	41	DNA match shares TEMPLE AND WALKER with the kit holder. The tree and the chromosome	a DNA tester is not named

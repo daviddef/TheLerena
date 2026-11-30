@@ -354,7 +354,7 @@ const em = (t) => t.replace(/\*\*\* (.+?) \*\*\*/g, "<strong>$1</strong>");
 
 <section class="blk">
   <h2>And then the clusters came back</h2>
-  <p class="dek">David generated <strong>MyHeritage AutoClusters</strong> on three kits the same evening.
+  <p class="dek">David generated <strong>MyHeritage AutoClusters</strong> on the family&rsquo;s kits the same evening.
     The tool groups a person&rsquo;s matches into blocks that all match <em>each other</em> as well as the
     tester &mdash; so each block is, in practice, <strong>one ancestral couple&rsquo;s descendants</strong>.
     It is the sharpest instrument either company offers, and it needs no interpretation from this archive
@@ -373,7 +373,7 @@ const em = (t) => t.replace(/\*\*\* (.+?) \*\*\*/g, "<strong>$1</strong>");
       <thead><tr><th class="m">Cluster</th><th class="m">Size</th><th class="m">cM</th>
         <th>The families in it</th></tr></thead>
       <tbody>
-        {ac.kits.Cheryl.detail.map((c) => (
+        {ac.kits.holder.detail.map((c) => (
           <tr><td class="m">{c.cluster}</td><td class="m">{c.size}</td>
             <td class="m">{c.cM_low}&ndash;{c.cM_high}</td>
             <td>{c.tree_surnames.join(", ")}</td></tr>
@@ -385,15 +385,6 @@ const em = (t) => t.replace(/\*\*\* (.+?) \*\*\*/g, "<strong>$1</strong>");
   <div class="panel" style="border-left:3px solid var(--ochre,#8a7f5c);margin:24px 0">
     <p class="lede" style="margin:0">{ac.the_finding.not_one}</p>
     <p style="margin-top:12px"><strong>{ac.the_finding.the_shape_of_it}</strong></p>
-  </div>
-
-  <h3 style="margin-top:26px">The nephew&rsquo;s chart, which nobody expected</h3>
-  <div class="prose">
-    <p>The only other Lerena who has tested produced <strong>{ac.the_nephew.clusters} clusters</strong>
-      &mdash; and {ac.the_nephew.surprise}</p>
-    <p><strong>He shares exactly {ac.the_nephew.shared_with_his_aunt} clustered matches with his
-      aunt.</strong> {ac.the_nephew.and_where}</p>
-    <p>{ac.the_nephew.reading}</p>
   </div>
 
   <div class="note" style="margin-top:22px"><strong>The limit, stated before anyone else states it.</strong>
@@ -440,9 +431,9 @@ const em = (t) => t.replace(/\*\*\* (.+?) \*\*\*/g, "<strong>$1</strong>");
     <p><strong>And a second pointer the same way.</strong> {ac.the_subtraction.and_a_second_pointer.note}</p>
     <div class="note" style="margin-top:18px"><strong>The Taylor maternal line <em>is</em> in the DNA
       &mdash; just not in this cluster.</strong> Probing the match list on the surnames the family tree
-      supplies returns <strong>Brayley at 4 matches</strong> (one of them surnamed Brayley, at 16.2 cM)
+      supplies returns <strong>Brayley at 4 matches</strong> (one of them in the United Kingdom, at 16.2 cM)
       and <strong>Temple at 22</strong>, including a South African who shares
-      <strong>Temple <em>and</em> Walker</strong> with Cheryl. All of them sit at
+      <strong>Temple <em>and</em> Walker</strong> with the kit holder. All of them sit at
       <strong>14&ndash;25 cM</strong>, in Britain, Australia and South Africa &mdash; a different signal
       at a different distance from this 61&ndash;116 cM American cluster.
       <a href={u("/family-papers/")}>How that was tested &rarr;</a></div>
