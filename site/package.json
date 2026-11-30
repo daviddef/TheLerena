@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev --port 4323",
     "atlas": "python3 ../tools/atlas.py",
-    "build": "npm run check:pin && npm run check:directline && npm run atlas && npm run publish:index && npm run same:data && npm run lines:data && npm run households:data && npm run family:data && npm run flags:data && npm run corrlinks:data && npm run check:snapshots && astro build && npm run autolink && npm run build:records && npm run linkrecords && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:row-pages && npm run check:story && npm run check:familyribbon && npm run check:ribbonflags && npm run check:lines && npm run check:living && npm run check:kin && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:evidence && npm run check:corrections && npm run check:corrlinks && npm run check:tree && npm run check:spines && npm run check:sources && npm run check:named && npm run check:superseded && npm run check:onsite && npm run check:duplicates && npm run check:places && npm run check:living-standard && npm run check:living-years && npm run check:pages && npm run check:inline && npm run check:rows && npm run check:arity && npm run check:nav && npm run check:namesakes && npm run check:families && npm run check:households && npm run check:forenames && npm run check:names && npm run build:given && npm run check:standard && npm run check:era-ground && npm run check:era && npm run check:era-expect && npm run check:era:selftest",
+    "build": "npm run check:pin && npm run check:directline && npm run atlas && npm run publish:index && npm run same:data && npm run lines:data && npm run households:data && npm run family:data && npm run flags:data && npm run corrlinks:data && npm run check:snapshots && astro build && npm run autolink && npm run build:records && npm run linkrecords && npm run sourcelink && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:row-pages && npm run check:story && npm run check:familyribbon && npm run check:ribbonflags && npm run check:lines && npm run check:living && npm run check:kin && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:evidence && npm run check:corrections && npm run check:corrlinks && npm run check:tree && npm run check:spines && npm run check:sources && npm run check:named && npm run check:superseded && npm run check:onsite && npm run check:duplicates && npm run check:places && npm run check:living-standard && npm run check:living-years && npm run check:pages && npm run check:inline && npm run check:rows && npm run check:arity && npm run check:nav && npm run check:namesakes && npm run check:families && npm run check:households && npm run check:forenames && npm run check:names && npm run build:given && npm run check:standard && npm run check:era-ground && npm run check:era && npm run check:era-expect && npm run check:era:selftest",
     "same:data": "python3 ../tools/run-autolink.py --same-data",
     "lines:data": "python3 ../tools/build-lines.py",
     "given:atlas": "python3 ../tools/build-given-forms-seen.py && python3 node_modules/@daviddef/archive-kit/kit/tools/atlas_given_names.py src/data/given-names.json --seen src/data/given-forms-seen.json --strict",
@@ -26,6 +26,7 @@
     "check:names": "python3 ../tools/run-autolink.py --gate",
     "build:records": "python3 ../tools/build-records.py",
     "linkrecords": "python3 ../tools/link-records.py",
+    "sourcelink": "python3 node_modules/@daviddef/archive-kit/kit/tools/sourcelink.py --dist dist --root ..",
     "build:given": "python3 ../tools/build-given-names.py",
     "check:standard": "python3 ../tools/run-autolink.py --standard",
     "check:era-ground": "python3 ../tools/build-era.py --check",
@@ -72,7 +73,7 @@
     "check:snapshots": "python3 ../tools/snapshot_rows.py --check && python3 node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .. --check"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#76d69565a3a2280370ffac06bbf0ec0ec6e37233",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#3103f88d02a0131ca952cccfa575f139544b743e",
     "astro": "^5.18.2"
   },
   "devDependencies": {
