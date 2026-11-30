@@ -21,6 +21,6 @@
   "source": "*** WHAT THIS DOES NOT UNDO ***",
   "the trap": "-",
   "how it was proved": "The central null on *** 'Juan Carlos Lerena' *** used the full string *** 'Juan Carlos' *** as the exact given name, which is the correct shape.",
-  "what to do": "*** It stands *** - but its stated limit is now sharper than when it was written: it would still miss a man indexed as *** 'Juan Carlos Maria Lerena' *** or as *** 'Juan C.' ***, because the match is whole-string. *** The caveat on /direct-line/ said 'exact string'; this is what that costs. ***"
+  "what to do": "*** It stands *** - but its stated limit is now sharper than when it was written: it would still miss a man indexed as *** 'Juan Carlos Maria Lerena' *** or as *** 'Juan C.' ***, because the match is whole-string. *** The caveat on the direct line page said 'exact string'; this is what that costs. ***"
  }
 ]
