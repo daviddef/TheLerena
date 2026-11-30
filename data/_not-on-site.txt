@@ -180,3 +180,4 @@ same-names
 # Read by tools/run-autolink.py (the index sends those names' unresolved links to the page; --same-data writes site/src/data/same-name.json, which the
 # pages render).
 changes-withhold
+death-dates
