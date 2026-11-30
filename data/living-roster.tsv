@@ -13,6 +13,9 @@
 # if a death is recorded.
 #
 # town is the town or city, never a street or an institution; country is the country.
-name	slug	town	country	basis
-Cheryl Anne LERENA	cheryl-anne-lerena	Johannesburg	South Africa	Named among the children in her father's death notice; living, as the author confirms
-Lynn Derrick LUWINSKI	lynn-derrick-luwinski			First husband of a living woman on this roster. Living: this archive's own change history gave his birth date, so he is under the eighty-year line. His line is worked in the Luwinski archive; no town or country is held here
+#
+# shown: `initials` means that on every page open to search engines this person is written by initials and their page
+# is not linked (tools/search-initials.py, the last step of the build). Their own page, which is noindex, is unchanged.
+name	slug	town	country	basis	shown
+Cheryl Anne LERENA	cheryl-anne-lerena	Johannesburg	South Africa	Named among the children in her father's death notice; living, as the author confirms	
+Lynn Derrick LUWINSKI	lynn-derrick-luwinski			First husband of a living woman on this roster. Living: this archive's own change history gave his birth date, so he is under the eighty-year line. His line is worked in the Luwinski archive; no town or country is held here	initials
