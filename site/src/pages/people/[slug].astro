@@ -351,7 +351,7 @@ const CHART = STORYMODE ? "the family section above" : "the chart above";
       <PersonSection kind="more" title="Where they were found">
         <a class="cardlink" href={u(`/places/${place.slug}/`)} style="max-width:560px">
           <div class="nm">{place.name}</div>
-          <div class="txt">{place.count} {place.count === 1 ? "person" : "people"} of this surname recorded here</div>
+          <div class="txt">{`${place.count} ${place.count === 1 ? "person" : "people"}`} of this surname recorded here</div>
         </a>
         {others.length > 0 && <p class="dek" style="margin-top:18px">Others recorded in the same place:
           {others.slice(0, 12).map((o, i) => (<>{i ? " · " : " "}<a href={u(`/people/${o.slug}/`)}>{o.name}</a></>))}
