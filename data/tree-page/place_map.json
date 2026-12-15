@@ -1025,5 +1025,32 @@
   "atlas_id": null,
   "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
   "suggest": []
+ },
+ "7 Forth Road, Newlands, Wynberg district, Cape Town": {
+  "name": "Cape Town",
+  "lat": -33.92,
+  "lon": 18.42,
+  "country": "South Africa",
+  "iso": "ZA",
+  "atlas_id": "cape-town",
+  "how": "a place of death as data/direct-line.tsv writes it: 7 Forth Road, Newlands is in Cape Town, and is drawn at the town (the same point as the archive's own «Cape Town»)"
+ },
+ "34 Florence Rd, Observatory, Cape Town": {
+  "name": "Cape Town",
+  "lat": -33.92,
+  "lon": 18.42,
+  "country": "South Africa",
+  "iso": "ZA",
+  "atlas_id": "cape-town",
+  "how": "a place of death as data/direct-line.tsv writes it: 34 Florence Road, Observatory is in Cape Town, and is drawn at the town (the same point as the archive's own «Cape Town»)"
+ },
+ "Germiston, Transvaal": {
+  "name": "Germiston",
+  "lat": -26.215,
+  "lon": 28.164,
+  "country": "South Africa",
+  "iso": "ZA",
+  "atlas_id": null,
+  "how": "a place of death as data/direct-line.tsv writes it; the point is the Record Atlas gazetteer's own for Germiston, South Africa (the Atlas has no place record for the town)"
  }
 }
