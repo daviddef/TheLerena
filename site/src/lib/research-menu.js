@@ -28,6 +28,8 @@ export const RESEARCH = [
       { href: "/sources/", label: "Sources", asks: "What does this stand on, and where do I check?" },
       { href: "/method/", label: "Method", asks: "What would make you believe or not believe this?" },
       { href: "/snapshots/", label: "Snapshots", asks: "What does the page behind a reading look like?" },
+      { href: "/documents/", label: "Documents", asks: "What is reproduced whole, and what does it say?" },
+      { href: "/gallery/", label: "Gallery", asks: "What do the pages themselves look like?" },
       { sub: "Deep dives", id: "deep-dives", href: "/research/deep-dives/",
         note: "Long studies, each of one proposition or one set of papers. They are linked from the Sources page too.",
         items: [
