@@ -1,0 +1,29 @@
+---
+/* The Gallery: every image this archive publishes, in one contact sheet. Twenty, all of them from the family's own papers
+   (src/data/papers-plates.json, the same file the papers page reads), and every person named on any of them is dead.
+   Register images from FamilySearch are not here: this archive keeps those private and shows only the cropped snapshots on
+   /snapshots/. */
+import Base from "../layouts/Base.astro";
+import { u } from "../lib/url.js";
+import Gallery from "@daviddef/archive-kit/components/Gallery.astro";
+import plates from "../data/papers-plates.json";
+const sheet = plates.map((p) => ({
+  src: u("/docs/" + p.f + ".jpg"), w: p.w, h: p.h,
+  title: p.title, what: p.what, kind: p.kind, when: p.when,
+  holder: "The family's papers",
+  href: "/family-papers/", hrefLabel: "Read it in the papers",
+}));
+---
+<Base title="Gallery"
+      eyebrow={`${plates.length} images, every person named on them dead`}
+      dek="Every image this archive publishes, in one sheet. Click any plate to open it full size; the arrow keys move along.">
+  <div class="card" style="margin-bottom:1.2rem">
+    <p><strong>These are the family's own papers and photographs.</strong>
+    <a href={u("/family-papers/")}>The papers in the house</a> reads them one at a time and says what each does
+    and does not prove; this page is for finding the one you want.</p>
+    <p class="small" style="margin-top:.6rem"><strong>No image of a living person is published.</strong>
+    Two death notices, from 1971 and 1973, are left out because they list living children with their birth dates.
+    The register pages behind the readings are shown, cropped, on <a href={u("/snapshots/")}>Snapshots</a>.</p>
+  </div>
+  <Gallery rows={sheet} u={u} unit="images" />
+</Base>

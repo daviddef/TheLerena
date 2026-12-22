@@ -331,6 +331,16 @@
      "blurb": "The record pages behind the readings, with where each one is."
     },
     {
+     "path": "/documents/",
+     "title": "Documents",
+     "blurb": "The twenty papers this archive can publish, shown whole and oldest first, each with its full-size scan."
+    },
+    {
+     "path": "/gallery/",
+     "title": "Gallery",
+     "blurb": "Every image this archive publishes, in one sheet: certificates, register entries, a headstone and two photographs."
+    },
+    {
      "path": "/open-questions/",
      "title": "Open Questions",
      "blurb": "Published deliberately: an archive that lists its questions can be helped by strangers."

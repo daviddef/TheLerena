@@ -1,0 +1,19 @@
+---
+/* Documents: the papers this archive reproduces whole, oldest first, with the full-size scan one click away. The same twenty
+   as the Gallery, read here as a list (src/data/papers-plates.json). The reading of each one is on /family-papers/. */
+import Base from "../layouts/Base.astro";
+import { u } from "../lib/url.js";
+import Documents from "@daviddef/archive-kit/components/Documents.astro";
+import plates from "../data/papers-plates.json";
+const yearOf = (s) => { const m = String(s || "").match(/\d{4}/); return m ? +m[0] : 9999; };
+const rows = plates.filter((p) => p.kind !== "Photograph")
+  .sort((a, b) => yearOf(a.when) - yearOf(b.when))
+  .map((p) => ({ year: p.when || "", title: p.title, what: p.what, href: "/docs/" + p.f + ".jpg", source: "The family's papers" }));
+---
+<Base title="Documents"
+      eyebrow={`${rows.length} papers reproduced whole`}
+      dek="An archive that only summarises its documents is asking to be trusted. These are shown whole, so you can disagree with what has been made of them.">
+  <p>Each title opens the full-size scan. <a href={u("/family-papers/")}>The papers in the house</a> reads them, one at a time,
+  and says what each one adds and what it does not. The photographs are on <a href={u("/gallery/")}>the Gallery</a>.</p>
+  <Documents rows={rows} u={u} />
+</Base>
