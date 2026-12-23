@@ -1334,6 +1334,27 @@
   "count": 15
  },
  {
+  "slug": "northam-devon",
+  "name": "Northam, Devon",
+  "people": [
+   "william-taylor",
+   "mary-ann-hellen-brayley",
+   "kathleen-georgina-taylor",
+   "william-john-taylor",
+   "horace-archibald-taylor",
+   "isabella-temple-taylor",
+   "margaret-hellen-walker-taylor",
+   "irene-taylor",
+   "lucy-elizabeth-taylor",
+   "agnes-walker-taylor",
+   "georgina-temple",
+   "agnes-harrison",
+   "mary-jane-marshall",
+   "mary-jane-bridges"
+  ],
+  "count": 14
+ },
+ {
   "slug": "colla",
   "name": "Colla",
   "people": [
@@ -1392,26 +1413,6 @@
    "esteban-indarte",
    "n-t-lopez-lerena",
    "e-a-pelaez-lerena"
-  ],
-  "count": 13
- },
- {
-  "slug": "northam-devon",
-  "name": "Northam, Devon",
-  "people": [
-   "william-taylor",
-   "mary-ann-hellen-brayley",
-   "kathleen-georgina-taylor",
-   "william-john-taylor",
-   "horace-archibald-taylor",
-   "isabella-temple-taylor",
-   "margaret-hellen-walker-taylor",
-   "irene-taylor",
-   "lucy-elizabeth-taylor",
-   "agnes-walker-taylor",
-   "georgina-temple",
-   "agnes-harrison",
-   "mary-jane-marshall"
   ],
   "count": 13
  },
@@ -1525,6 +1526,19 @@
   "count": 6
  },
  {
+  "slug": "devon",
+  "name": "Devon",
+  "people": [
+   "john-brailey",
+   "isabella-brailey",
+   "georgina-margaret-brailey",
+   "william-norrish-sweet",
+   "william-brayley",
+   "margaret-reed"
+  ],
+  "count": 6
+ },
+ {
   "slug": "colonia-uruguay",
   "name": "Colonia, Uruguay",
   "people": [
@@ -1601,17 +1615,6 @@
    "domingo-razzetti-2",
    "josefina-bertoglio-2",
    "fr-jose-serrano-lopez"
-  ],
-  "count": 4
- },
- {
-  "slug": "devon",
-  "name": "Devon",
-  "people": [
-   "john-brailey",
-   "isabella-brailey",
-   "georgina-margaret-brailey",
-   "william-norrish-sweet"
   ],
   "count": 4
  },

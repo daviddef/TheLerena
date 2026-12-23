@@ -18,5 +18,30 @@
   "tool": "*** FreeBMD *** - freebmd.org.uk",
   "verdict": "*** NOT TESTED - the form would not submit. ***",
   "detail": "Free and no account, and the search page loads. But the only submit controls exposed are *** \"Find Additional\" and \"View Saved\" *** , which is the state the form takes when it expects a prior search in session. *** Two attempts returned the search page rather than results. *** Recorded as UNTESTED rather than as a failure of the source: FreeBMD covers England and Wales from 1837 and is exactly right for the four nineteenth-century links in this ascent."
+ },
+ {
+  "tool": "*** Findmypast, search by URL (newspapers) ***",
+  "verdict": "*** WORKS, with narrow windows. ***",
+  "detail": "Base: /search-newspapers/results with keywords, county (devon%2C%20england; also glamorgan%2C%20wales and suffolk%2C%20england), startdate/enddate and exactdate=true. exactkeywords=true switches off fuzzy matching but does NOT make a multi-word keyword a phrase: use one distinctive word, a 1-3 day window (9 days for a funeral, reported the week after) and the county. The weekly papers: North Devon Gazette (Bideford, Tuesdays), North Devon Journal and Herald (Barnstaple, Thursdays), Exeter Flying Post (Saturdays). A result snippet is the OCR around the hit; to read the whole article open it, press the Articles button, and read the page text."
+ },
+ {
+  "tool": "*** Findmypast, the structured notice sets ***",
+  "verdict": "*** THEY NAME PEOPLE THE CENSUS AND BMD SEARCHES MISS. ***",
+  "detail": "datasetname=british newspaper marriage notices (columns: first, last, marriage year, SPOUSE, place, county, paper; the transcript has the marriage date and the father's name) and datasetname=british newspaper death & in memoriam notices (the transcript has the DEATH DATE and age). Filters lastname, firstname (wildcards), eventyear with an offset, keywords for the place. The 'age at death' may be computed, and an 'other country' field is not in the notice text: read the plate or OCR, not the fields. In a result list the date and title line comes AFTER its snippet: confirm the paper from the viewer's tab title."
+ },
+ {
+  "tool": "*** Findmypast, Suffolk and Devon parish sets ***",
+  "verdict": "*** WORK, but are INDEXES AND TRANSCRIPTS. ***",
+  "detail": "datasetname=suffolk baptism index, national burial index, suffolk marriage index, england marriages 1538-1973, devon baptisms, devon burials, devon marriages and banns, england & wales government probate death index; filters lastname (variants on), firstname with a wildcard, eventyear +- n, keywords for the parish. A birth-year filter drops marriage rows. The Devon banns sets carry no fathers' names; the fathers of the 1870 Bideford marriage are in the transcript of the act itself. Control every nil with a row the same set is known to return. The surname trap is the spelling: Brayley, Brailey, Braily, Brelay; and Waybourne for Wybourn."
+ },
+ {
+  "tool": "*** Findmypast, electoral registers and the 1939 Register ***",
+  "verdict": "*** PAGE IMAGES: no name index. ***",
+  "detail": "The electoral-register sets are page images, so 'search by name' fails; find the street and year and read the page. A census search with keywords '<house number> <street> <town>' lists a household and its neighbours: use the schedule number from the transcript to separate them. The 1939 Register carries the exact birth date."
+ },
+ {
+  "tool": "*** FamilySearch, Devon and Suffolk, from home ***",
+  "verdict": "*** INDEX ONLY. ***",
+  "detail": "The Devon Record Office parish registers (collection 2345213) show the record page but the image is restricted to a FamilySearch centre or a partner site; the Devon Bishop's Transcripts (collection 2515875) are openable but did not reach 1870; FamilySearch holds no image for Worlingworth 1801-1870. Say 'index' and 'record page', never 'register read'."
  }
 ]
