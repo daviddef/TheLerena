@@ -32,6 +32,6 @@ Yours faithfully,
 
 ---
 
-Why this matters (not part of the letter): the archive says St Mark's; a newspaper says St Mary's; neither has been seen on the
+Why this matters (not part of the letter): the archive said St Mark's; two newspapers (February 1870) say St Mary's; neither has been seen on the
 register. The entry may also name witnesses (a sibling of either family) and give an occupation for both fathers, which would
 be the first document describing John Brayley's trade after his 1851 asylum entry.

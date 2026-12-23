@@ -1312,6 +1312,31 @@
   "count": 19
  },
  {
+  "slug": "northam-devon",
+  "name": "Northam, Devon",
+  "people": [
+   "william-taylor",
+   "mary-ann-hellen-brayley",
+   "kathleen-georgina-taylor",
+   "william-john-taylor",
+   "horace-archibald-taylor",
+   "isabella-temple-taylor",
+   "margaret-hellen-walker-taylor",
+   "irene-taylor",
+   "lucy-elizabeth-taylor",
+   "agnes-walker-taylor",
+   "georgina-temple",
+   "agnes-harrison",
+   "mary-jane-marshall",
+   "mary-jane-bridges",
+   "henry-dalling",
+   "horace-henry-charles-dalling",
+   "george-temple",
+   "helen-walker"
+  ],
+  "count": 18
+ },
+ {
   "slug": "rosario-santa-fe",
   "name": "Rosario, Santa Fe",
   "people": [
@@ -1332,27 +1357,6 @@
    "don-luis-lerena-probably-luis-lerena-y-fernandez"
   ],
   "count": 15
- },
- {
-  "slug": "northam-devon",
-  "name": "Northam, Devon",
-  "people": [
-   "william-taylor",
-   "mary-ann-hellen-brayley",
-   "kathleen-georgina-taylor",
-   "william-john-taylor",
-   "horace-archibald-taylor",
-   "isabella-temple-taylor",
-   "margaret-hellen-walker-taylor",
-   "irene-taylor",
-   "lucy-elizabeth-taylor",
-   "agnes-walker-taylor",
-   "georgina-temple",
-   "agnes-harrison",
-   "mary-jane-marshall",
-   "mary-jane-bridges"
-  ],
-  "count": 14
  },
  {
   "slug": "colla",
@@ -1469,6 +1473,22 @@
   "count": 9
  },
  {
+  "slug": "devon",
+  "name": "Devon",
+  "people": [
+   "john-brailey",
+   "isabella-brailey",
+   "georgina-margaret-brailey",
+   "william-norrish-sweet",
+   "william-brayley",
+   "margaret-reed",
+   "henry-albert-burton",
+   "samuel-baglow",
+   "george-brayley"
+  ],
+  "count": 9
+ },
+ {
   "slug": "cordoba-argentina",
   "name": "Cordoba, Argentina",
   "people": [
@@ -1522,19 +1542,6 @@
    "domingo-simois",
    "lucia-lemos-de-simois",
    "juan-jordan"
-  ],
-  "count": 6
- },
- {
-  "slug": "devon",
-  "name": "Devon",
-  "people": [
-   "john-brailey",
-   "isabella-brailey",
-   "georgina-margaret-brailey",
-   "william-norrish-sweet",
-   "william-brayley",
-   "margaret-reed"
   ],
   "count": 6
  },

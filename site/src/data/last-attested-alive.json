@@ -10715,5 +10715,54 @@
   "last_attested_alive": "1893c",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Henry Albert BURTON (m. Irene Taylor 1900)",
+  "born_est": "1876",
+  "last_attested_alive": "1947-May-12",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
+ },
+ {
+  "name": "Henry DALLING (m. Isabella Temple Taylor 1900)",
+  "born_est": "1880-10-09",
+  "last_attested_alive": "1880-10-09",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Horace Henry Charles DALLING (1901-1916)",
+  "born_est": "1901-02-02",
+  "last_attested_alive": "1916-Dec-24",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
+ },
+ {
+  "name": "Samuel BAGLOW (m. Georgina Margaret Brailey)",
+  "born_est": "1849c",
+  "last_attested_alive": "1932",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
+ },
+ {
+  "name": "George BRAYLEY (b. 1804, mason; probable)",
+  "born_est": "1804-10-07",
+  "last_attested_alive": "1804-10-07",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "George TEMPLE (m. Helen Walker)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Helen WALKER (m. George Temple)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  }
 ]

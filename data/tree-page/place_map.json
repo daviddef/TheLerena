@@ -1036,14 +1036,13 @@
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  },
  "Parkham, Devon": {
-  "name": null,
-  "lat": null,
-  "lon": null,
-  "country": null,
-  "iso": null,
+  "name": "Parkham",
+  "lat": 50.99,
+  "lon": -4.38,
+  "country": "United Kingdom",
+  "iso": "GB",
   "atlas_id": null,
-  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
-  "suggest": []
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  },
  "Bermondsey, London": {
   "name": null,
@@ -1102,5 +1101,14 @@
   "atlas_id": null,
   "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
   "suggest": []
+ },
+ "Bermondsey, Surrey": {
+  "name": "Bermondsey",
+  "lat": 51.5,
+  "lon": -0.06,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }

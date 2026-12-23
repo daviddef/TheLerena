@@ -2467,5 +2467,44 @@
   "how_it_was_caught": "The Devon marriage index entry, opened (Findmypast, December 2026).",
   "retired": "Braunton 12 May 1743",
   "who": ""
+ },
+ {
+  "date": "2026-12-23",
+  "severity": "minor",
+  "what_was_said": "That there was one Mary Jane Brayley in the Bideford and Cardiff records, the daughter of George Brayley (a working reading in the December 2026 ledgers, before it reached a page).",
+  "what_is_true": "*** THERE WERE TWO. *** One was baptised at Bideford in 1830, a daughter of George Brayley and his wife Mary, and is a dressmaker of 20 on the same Cardiff schedule as a widower mason of his name and age in 1851. The other was baptised at Bideford on 9 June 1833, the daughter of John, a labourer, and Elizabeth; a woman of that name, age and birthplace keeps a lodging house at Exmouth in 1871, with her mother, and in 1881. Which of the two is the seamstress of 27 lodging at Cardiff in 1861 is NOT decided (by age the 1833 girl fits better).",
+  "how_it_was_caught": "The Devon baptism index (Findmypast GBPRS/B/501037304/1) and the 1861, 1871 and 1881 census transcripts, each opened (Findmypast, December 2026).",
+  "retired": "",
+  "who": ""
+ },
+ {
+  "date": "2026-12-23",
+  "severity": "minor",
+  "what_was_said": "That William Taylor and Mary Ann Hellen Brayley were married on 26 January 1870 at St Mark's Parish Church, Bideford (the family tree).",
+  "what_is_true": "*** THE CHURCH IS NOT SETTLED, AND TWO NEWSPAPERS SAY ST MARY'S. *** The North Devon Journal of 3 February 1870 and the North Devon Gazette of 1 February 1870 (read from its machine-made text) both print 'St. Mary's Church, Bideford, by the Rev. F. L. Bazeley, Rector', and both give the bride as Ellen. The register page (799A/PR/1/16) has not been seen and is the deciding source; this archive says St Mark's on the tree's word and St Mary's on the newspapers' word, and neither on the register's.",
+  "how_it_was_caught": "A second newspaper notice, read from the page's machine-made text (Findmypast, December 2026).",
+  "retired": "",
+  "who": "mary-ann-hellen-brayley",
+  "for": [
+   [
+    "/people/mary-ann-hellen-brayley/",
+    "Mary Ann Hellen BRAYLEY"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "severity": "minor",
+  "what_was_said": "That no Mary Taylor of her age left Britain for South Africa at all, in the whole range 1890-1960 (the outward passenger lists, read in September 2026).",
+  "what_is_true": "*** THE INDEX HOLDS ONLY THE INITIAL 'M' FOR ONE OF THEM. *** A Miss M Taylor, aged 20 and single, sailed from Southampton for the Cape on 11 February 1905 in the Armadale Castle (BT 27; the transcript opened). She is a CANDIDATE for Mary Septima, not an identification, and a search on the forename Mary does not find her. A second Miss M Taylor bound for the Cape in October 1904, aged 22 and a domestic, is not her on age and occupation.",
+  "how_it_was_caught": "A search on the initial M with the Cape as destination, the transcripts opened (Findmypast, December 2026).",
+  "retired": "",
+  "who": "mary-septima-taylor",
+  "for": [
+   [
+    "/people/mary-septima-taylor/",
+    "Mary Septima TAYLOR (LERENA by marriage)"
+   ]
+  ]
  }
 ]

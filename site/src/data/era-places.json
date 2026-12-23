@@ -16,6 +16,11 @@
    "region": "england"
   },
   "Asturias, Spain": null,
+  "Bermondsey, Surrey": {
+   "lat": 51.5,
+   "lon": -0.06,
+   "region": "england"
+  },
   "Bideford, Devon": {
    "lat": 51.02,
    "lon": -4.21,
@@ -210,6 +215,11 @@
    "region": "england"
   },
   "Paraguay": null,
+  "Parkham, Devon": {
+   "lat": 50.99,
+   "lon": -4.38,
+   "region": "england"
+  },
   "Pernambuco, Brazil": null,
   "Piedras Coloradas, Florida, Uruguay": {
    "lat": -34.1,

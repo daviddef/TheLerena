@@ -1,11 +1,11 @@
 {
- "individuals": 1537,
- "kept": 1102,
- "living": 339,
+ "individuals": 1544,
+ "kept": 1107,
+ "living": 341,
  "living_policy": "omit",
- "undated_dropped": 266,
+ "undated_dropped": 268,
  "birth_year_estimated": 283,
- "death_year_estimated": 1159,
+ "death_year_estimated": 1161,
  "placed_from_relative": 115,
  "dropped_unplaced": 93,
  "unresolved_places": {
@@ -37,27 +37,27 @@
  },
  "focus": "mauricio-lerena",
  "adapter": {
-  "people_in_register": 1540,
+  "people_in_register": 1547,
   "living_not_drawn": 2,
   "noindex_not_drawn": 1,
-  "offered_to_converter": 1537,
-  "drawn": 1102,
-  "not_drawn_possibly_living_or_undated_without_a_death": 339,
+  "offered_to_converter": 1544,
+  "drawn": 1107,
+  "not_drawn_possibly_living_or_undated_without_a_death": 341,
   "not_drawn_no_birth_year_even_from_kin": 3,
   "not_drawn_no_place_of_their_own_or_a_relatives": 93,
   "drawn_at_a_relatives_birth_place": 115,
   "bpe_flagged": 115,
   "drawn_at_a_country_only": 286,
   "sex_from_the_register": 462,
-  "sex_unknown_total": 1075,
-  "sex_unknown_drawn": 686,
+  "sex_unknown_total": 1082,
+  "sex_unknown_drawn": 691,
   "sex_how": {
    "named as a father in the register": 217,
    "named as a mother in the register": 221,
    "the title Don in the register's name": 11,
    "the title Dona in the register's name": 13
   },
-  "people_with_a_circa_birth_year": 443,
+  "people_with_a_circa_birth_year": 444,
   "place_strings_standing_in_for_a_department_or_section": [
    "Artigas, Uruguay",
    "Canelones",
@@ -90,9 +90,9 @@
    "Sexta Seccion, Flores, Uruguay"
   ],
   "conflicts_not_drawn": 0,
-  "undrawn_cards": 438,
-  "undrawn_dead_unplaced": 358,
+  "undrawn_cards": 440,
+  "undrawn_dead_unplaced": 360,
   "undrawn_living_style": 80,
-  "in_tree_json_total": 1540
+  "in_tree_json_total": 1547
  }
 }
