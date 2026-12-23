@@ -609,11 +609,27 @@ header.site nav.topnav{display:flex;align-items:center;gap:1px;flex-wrap:nowrap}
 header.site nav a.findbtn{padding:8px 15px;border-bottom:0;flex:0 0 auto}
 /* THE TREE CANVAS BUTTON (16 November 2026): the estate's one icon, identical in all eight archives. 34px round, orange #D9822B, white glyph; hover and
    focus #C4721F; the focus ring stays visible. Its colours are fixed on purpose (not --accent): it must look the same on every archive and in dark mode. */
-a.treecanvas{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:34px;height:34px;box-sizing:border-box;border-radius:50%;
-  background:#D9822B;border:1px solid #D9822B;color:#fff!important;text-decoration:none;margin-left:10px}
-a.treecanvas:hover,a.treecanvas:focus-visible{background:#C4721F;border-color:#C4721F;color:#fff!important}
-a.treecanvas:focus-visible{outline:2px solid #C4721F;outline-offset:2px}
-a.treecanvas svg{display:block}
+.treecanvas{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:34px;height:34px;box-sizing:border-box;border-radius:50%;
+  background:#D9822B;border:1px solid #D9822B;color:#fff!important;text-decoration:none;margin-left:10px;padding:0;line-height:1;cursor:pointer;list-style:none}
+.treecanvas:hover,.treecanvas:focus-visible,.toolsmenu[open]>.treecanvas{background:#C4721F;border-color:#C4721F;color:#fff!important}
+.treecanvas:focus-visible{outline:2px solid #C4721F;outline-offset:2px}
+.treecanvas svg{display:block}
+/* the tree tools menu (19 Dec 2026): the orange button opens a small panel with the four places a tree can be opened, each a direct same-tab link into the Atlas.
+   It is a details.menu outside .topnav (the button shows on a phone too), so the .topnav menu rules do not reach it and it carries its own; the header script opens and closes it with the others. */
+.toolsmenu{position:relative;flex:0 0 auto}
+.toolsmenu>summary::-webkit-details-marker{display:none}
+.toolsmenu>summary::marker{content:""}
+.toolsmenu>summary::before,.toolsmenu[open]>summary::before{content:none}
+.toolsmenu .panel.tools{position:absolute;top:calc(100% + 8px);left:auto;right:0;min-width:250px;max-width:calc(100vw - 24px);z-index:70;
+  background:var(--panel);border:1px solid var(--rule-strong);border-radius:12px;
+  box-shadow:0 18px 44px rgba(10,20,26,.16);padding:8px;display:flex;flex-direction:column}
+.toolsmenu .panel.tools a{display:grid;gap:1px;position:relative;font-family:var(--sans);font-size:13.5px;color:var(--ink-2);text-decoration:none;
+  padding:8px 11px 8px 26px;border-radius:8px;white-space:normal}
+.toolsmenu .panel.tools a:hover{background:var(--accent-wash);color:var(--accent)}
+.toolsmenu .panel.tools a b{font-weight:600;color:var(--ink)}
+.toolsmenu .panel.tools a small{font-size:12px;color:var(--ink-3)}
+.toolsmenu .panel.tools a::before{content:"";position:absolute;left:10px;top:14px;width:9px;height:9px;border-radius:50%;background:#C4721F}
+.toolsmenu .panel.tools a.t-compass::before{background:#2E62B0} .toolsmenu .panel.tools a.t-orbit::before{background:#6B4FC8} .toolsmenu .panel.tools a.t-atlas::before{background:#3F8A33}
 .topnav details.menu{position:relative}
 .topnav summary{list-style:none;cursor:pointer;font-family:var(--sans);font-size:12.5px;
   color:var(--ink-2);padding:6px 9px;border-radius:999px;white-space:nowrap;
