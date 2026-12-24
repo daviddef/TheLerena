@@ -33,5 +33,5 @@ Yours faithfully,
 ---
 
 Why this matters (not part of the letter): the archive said St Mark's; two newspapers (February 1870) say St Mary's; neither has been seen on the
-register. The entry may also name witnesses (a sibling of either family) and give an occupation for both fathers, which would
+register. (The Western Times of 4 February 1870 was read on 24 December 2026 and did not print the marriage; the two papers that did are the only newspaper reports found, and neither names a father.) The entry may also name witnesses (a sibling of either family) and give an occupation for both fathers, which would
 be the first document describing John Brayley's trade after his 1851 asylum entry.
