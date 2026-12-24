@@ -2549,8 +2549,8 @@
   "date": "2026-12-24",
   "severity": "minor",
   "what_was_said": "That Georgina Temple's trail in 1841-61 might be sought in the Scottish censuses (the plan left at the foot of a December 2026 ledger).",
-  "what_is_true": "She was in London in 1841 (the Bailey household above) and in Devon from 1851, so the censuses of Scotland do not apply to her. Her whereabouts in 1861 are not found under Brayley, Brailey, Temple or Bailey, in Bideford or elsewhere in Devon.",
-  "how_it_was_caught": "The 1841 household found under Bailey, and four searches for her in 1861, each with a control (Findmypast, 24 December 2026).",
+  "what_is_true": "She was in London in 1841 (the Bailey household above) and in Devon from 1851, so the censuses of Scotland do not apply to her. (This row first added that her whereabouts in 1861 were not found under Brayley, Brailey, Temple or Bailey; that was wrong, and is corrected in the row below it: she is at Lower Gunstone, Bideford, indexed as Brasley.)",
+  "how_it_was_caught": "The 1841 household found under Bailey (Findmypast, 24 December 2026); the 1861 statement was corrected the same day.",
   "retired": "",
   "who": "georgina-temple",
   "for": [
@@ -2572,6 +2572,48 @@
    [
     "/people/mary-septima-taylor/",
     "Mary Septima TAYLOR (LERENA by marriage)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "severity": "minor",
+  "what_was_said": "That Georgina Temple is not in the 1861 census under any spelling: ‘not found under Brayley, Brailey, Temple or Bailey, in Bideford or elsewhere’ (the eighth-round ledger, this archive’s notes on her, the page and a row of the list of what was searched, 24 December 2026).",
+  "what_is_true": "*** SHE IS, UNDER A FIFTH SURNAME. *** Findmypast indexes the household at Lower Gunstone, Bideford (RG 9 piece 1502 folio 81 page 4 schedule 27) as BRASLEY: Georgina, head, widow, 45, ‘mangles clothes’, born in Scotland; Isabella, 20, needlewoman; John, 16, assistant porter. It is the household this archive already held from FreeCEN, so the new index confirms the old reading, and the nil was an index misreading, not an absence. Brasley is the index’s reading of Brayley, not a spelling of the family, and is not in the Atlas catalogue. The four searches had controls, but none could reach a surname the index had misread; the household came from a search on her daughter’s forename and age with the surname wildcarded.",
+  "how_it_was_caught": "The next round’s search by forename, age and place with the surname wildcarded; the three transcripts opened (Findmypast, 24 December 2026).",
+  "retired": "",
+  "who": "georgina-temple;isabella-brailey;john-walker-brailey",
+  "for": [
+   [
+    "/people/georgina-temple/",
+    "Georgina TEMPLE"
+   ],
+   [
+    "/people/isabella-brailey/",
+    "Isabella BRAILEY"
+   ],
+   [
+    "/people/john-walker-brailey/",
+    "John Walker BRAILEY"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "severity": "minor",
+  "what_was_said": "That the 1841 schedule of Peggy Brayley’s house at Lower Gunstone holds, besides her, a girl named Lott and a man named Reed, with William Brayley’s own entry still to be looked for further down it (the page and the ledger of 24 December 2026).",
+  "what_is_true": "The schedule was read to its end and holds six people: Peggy, the girl Lott, the man Reed, and a woman of 25 named Prince with two small children (4 years and 3 months), an unrelated family sharing the house. William is not on it, and the first names of the houses either side are not his. The William Brayley of 60 at Cooks Cross, South Molton, whom the same ledger listed as a possible, has a wife Ann and is another man. William the mason is not found in 1841 at Bideford under Brayley, Brailey, Braley, Bailey or Bray*; he was away on census night or is indexed under a misreading (Brasley is the form to try next).",
+  "how_it_was_caught": "The remaining names of the schedule and the South Molton transcripts opened (Findmypast, 24 December 2026).",
+  "retired": "",
+  "who": "william-brayley;margaret-reed",
+  "for": [
+   [
+    "/people/william-brayley/",
+    "William BRAYLEY (1778-1876, mason)"
+   ],
+   [
+    "/people/margaret-reed/",
+    "Margaret (Peggy) REED (wife of William Brayley)"
    ]
   ]
  }
