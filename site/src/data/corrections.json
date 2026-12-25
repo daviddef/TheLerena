@@ -2745,5 +2745,41 @@
   "how_it_was_caught": "Opening the Fremington banns, marriage, baptism and burial transcripts and re-reading the Westleigh register page (Findmypast, twenty-sixth round, 26 December 2026).",
   "retired": "",
   "who": ""
+ },
+ {
+  "date": "2026-12-26",
+  "severity": "serious",
+  "what_was_said": "That the girl baptised at Fremington on 13 December 1744 (the surname written Oateaway, her father Thomas) was ‘probably the bride’ of the Davey wedding of 18 December 1769, and so the mother of the Fremington girl of 1776; that she ‘would have been 24 at the wedding’ and was ‘the only baptism at Fremington in 1725–65’ under any form of the surname; and that a woman baptised then would be 65 in May 1810 and 85 in December 1829 (the Taylor page, twenty-sixth round, and the Brayley ascent).",
+  "what_is_true": "She was probably buried at Fremington on 14 July 1745, seven months after the baptism (the same forename and father, no age: tier B−), and the bride is probably a second girl of the same forename and father, baptised there on 15 January 1746 (the index of England births and baptisms; the index of Devon baptisms does not hold her, which is why the first search found one girl). She would have been 23 at the wedding, 64 in May 1810 and 83 in December 1829, so the Westleigh woman of 84 fits better than before and the Landkey woman of 68 is four years out; both stay candidates for the widow at tier B−. The three records are tier A; the tie of the bride to the girl of 1746 is tier B, since no record joins them and neither index names the mother.",
+  "how_it_was_caught": "Opening the burial transcript of the girl of 1745 and running the forename and surname as wildcards in the wider index of births and baptisms (Findmypast, twenty-seventh round, 26 December 2026).",
+  "retired": "",
+  "who": ""
+ },
+ {
+  "date": "2026-12-26",
+  "severity": "minor",
+  "what_was_said": "That a baptism of the Sibton bride of 1775 (about 1754) was ‘not in the index’ of Suffolk baptisms, ‘though the index holds 52 Sibton baptisms of those years (the control)’ (the Taylor page and the Taylor line, twenty-sixth round).",
+  "what_is_true": "The index of Suffolk baptisms holds no Worlingworth baptism before 1754 and no Suffolk John Taylor before 1754, and the control rows were all of 1754 or later, so the nil proved nothing for a baptism of 1750–53. A girl of the forename and surname baptised at Thorington on 15 September 1750 (the index of England births and baptisms) is a candidate for the bride, tier A for the record and a candidate only for the tie (the licence says 21, the baptism makes her 24). The thatcher’s own baptism cannot be found or excluded at Worlingworth on Findmypast.",
+  "how_it_was_caught": "Running the Suffolk index with no name, for the parish Worlingworth and the years 1745 and 1750 (Findmypast, twenty-seventh round, 26 December 2026).",
+  "retired": "",
+  "who": ""
+ },
+ {
+  "date": "2026-12-26",
+  "severity": "minor",
+  "what_was_said": "That ‘no James Taylor is buried’ at Worlingworth ‘after 1769’, that the burial of 23 October 1769 was ‘the only one of the name in 1765–1805’, that the Worlingworth couple of 5 November 1784 baptised ‘five children’ in 1776–94, and that the first of them came ‘eleven months’ after the marriage of 1775 (the Taylor page, twenty-fourth and twenty-sixth rounds, and the Taylor line).",
+  "what_is_true": "A boy of that forename, written Tayler, was baptised at Worlingworth on 5 January 1781 to the same couple and buried there on 23 March 1781 as an infant, so the exact-spelling searches missed him: the couple baptised six children, the boy of 5 November 1784 is the second of the forename, and the burial of 1769 is the only one under the spelling Taylor. The first child was baptised on 7 January 1776, ten months and a week after the wedding, not eleven months. The reading of the boy of 1768 as the infant buried in 1769 is not disturbed: the infant of 1781 has his own baptism.",
+  "how_it_was_caught": "Opening the baptism and burial transcripts of 1781 and reading the family list (Findmypast, twenty-seventh round, 26 December 2026).",
+  "retired": "",
+  "who": ""
+ },
+ {
+  "date": "2026-12-26",
+  "severity": "minor",
+  "what_was_said": "That the girl of 1764 at Pulham was ‘probably the Browes girl buried at Pulham in 1782 (by elimination)’, and that one ‘couple named Browes of Pulham’ baptised a daughter of her forename in 1764, a son in 1777 and another daughter of her forename in 1788 (the Taylor page and the Taylor line, twenty-sixth round).",
+  "what_is_true": "A second Browes household at Pulham, a man who married a woman of the surname Watson on 25 April 1757, has a Lydia who could be the woman buried on 25 December 1782, so the burial is not the girl of 1764 by elimination. And the man of the first household was a widower who married again on 18 October 1774: the girl of 1764 is of his first marriage and the girl of 1788 of his second, so they were two marriages and not one couple. Neither girl fits the bride of 1801, as before.",
+  "how_it_was_caught": "Opening the banns and marriage transcripts of 1756, 1757 and 1774 (Findmypast, twenty-seventh round, 26 December 2026).",
+  "retired": "",
+  "who": ""
  }
 ]
