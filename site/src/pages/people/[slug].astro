@@ -17,7 +17,12 @@ import PS from "@daviddef/archive-kit/data/public-sources.json";
 import { isLiving as isLivingKit, lifespan as kitLifespan } from "@daviddef/archive-kit/lib/person.js";
 import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
-import { chaptersOf, familyOf, ancestryOf, famNode, storyOf, hasStory, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
+import { chaptersOf, familyOf, ancestryOf, famNode, storyOf, hasStory, eventsAroundStops, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
+import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
+import atlasSlice from "../../../../data/tree-page/atlas-data.json";
+import atlasEvents from "../../data/atlas-events.json";
+import snapshots from "../../data/snapshots.json";
 import rootsLinks from "../../../public/roots-links.json";
 import { byId } from "../../lib/storyfam.js";
 import directLine from "../../data/direct-line.json";
@@ -114,6 +119,29 @@ const rawBorn = said(p.born), rawDied = said(p.died);
 const kitDates = { born: canonDate(rawBorn), died: canonDate(rawDied) };
 const KLIVE = !living && isLivingKit({ id: p.slug, ...kitDates, birthYear: gedYear(rawBorn) ?? undefined, deathRecorded: !!rawDied || undefined, citations: [] }, { now: new Date().getFullYear(), sources: PS });
 if (KLIVE) throw new Error(`people/${p.slug}: the kit's living rule says this person is living but people.json does not (born ${rawBorn}, died ${rawDied}); decide it in tools/build-people.py, not here`);
+
+/* WHAT WAS HAPPENING AROUND THEM (kit #world, standard step 7). The Record Atlas's dated mass-death events that touched the place this register
+   gives as the birthplace, in the years between a plain birth year and a plain death year, never an estimate («c. 1815»). The register holds no
+   other dated place for a person, so a second, unnamed stop stands for the rest of the life: its arrival is unrecorded, which is how the Kit
+   marks every event that began after the birth year «may overlap: the year they left is not recorded». Nothing is said about where they were
+   in between. A living or noindex page gets nothing (noNotes), and the Kit never draws a slot for a living person either.
+   The place is the part before the first comma; it must be a place the Roots & Routes slice (data/tree-page/atlas-data.json) holds, which is
+   the table the events are keyed by. site/src/data/atlas-events.json is built by the Kit's build_atlas_events.py and checked by check:atlas-events. */
+const plainYear4 = (d) => (d && !/^c\./.test(d) ? gedYear(d) : null);
+const WORLD = (() => {
+  if (noNotes) return [];
+  const b = plainYear4(kitDates.born), d = plainYear4(kitDates.died);
+  const at = said(p.birthplace).split(",")[0].trim();
+  if (!b || !d || !at) return [];
+  return eventsAroundStops([{ name: at, from: null }, { name: "later life, place not recorded", from: null }], b, d, atlasSlice, atlasEvents);
+})();
+
+/* THE REGISTER PAGES THEMSELVES (snapshots.json, the same rows /snapshots/ draws): a cropped picture of the record, with the film and where on it.
+   Only a picture that is not already on this page: the papers gallery below (person-documents.json) shows the same published /docs/ images, so
+   a snapshot of one of those is not drawn a second time. */
+const shownDocs = new Set(docs.map((d) => "docs/" + d.file + ".jpg"));
+const SNAPS = noNotes ? [] : (snapshots.bySlug[p.slug] || []).map((id) => snapshots.rows.find((s) => s.id === id)).filter(Boolean)
+  .filter((s) => !shownDocs.has(String(s.page || s.entry || "").replace(/^\/+/, "")));
 
 /* THE CHART'S ROWS. This archive marks the LINK: «register» is a record this archive has read, «tree» a family chart or user tree, unverified
    (edgeLevel, the kit's default). The direct line is the kit's tint, from src/data/direct-line.json. */
@@ -212,6 +240,7 @@ const CHART = STORYMODE ? "the family section above" : "the chart above";
 
     {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${emph(pairEmph(x))}</p>`} gradeSay={GRADE_SAY} u={u} /></Fragment>}
     {STORYMODE && inRoots && <Fragment slot="where"><PersonRootsViews pid={p.slug} u={u} /></Fragment>}
+    {STORYMODE && WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={p.name.split(" ")[0]} /></Fragment>}
 
     {/* WHAT THE RECORD SAYS */}
     <Fragment slot="record">
@@ -302,18 +331,28 @@ const CHART = STORYMODE ? "the family section above" : "the chart above";
       <Fragment slot="namesakes"><div id={SECTION_ID} style="scroll-margin-top:8.5rem"><OthersOfThisName others={namesakes} /></div></Fragment>
     )}
 
-    {docs.length > 0 && (
+    {(docs.length > 0 || SNAPS.length > 0) && (
       <Fragment slot="media">
-        <div class="pdocs">
-          {docs.map((d) => (
-            <figure class="doc">
-              <a href={u("/docs/" + d.file + ".jpg")}><img src={u("/docs/" + d.file + ".jpg")} alt={d.title} loading="lazy" /></a>
-              <figcaption><strong>{d.title}</strong><br /><span class="cap">{d.caption}</span></figcaption>
-            </figure>
-          ))}
-        </div>
-        <p class="cap">Click the image for the full scan. Every person named on a published document is dead; the
-          others are on <a href={u("/family-papers/")}>the papers page</a>.</p>
+        {docs.length > 0 && (
+          <>
+            <div class="pdocs">
+              {docs.map((d) => (
+                <figure class="doc">
+                  <a href={u("/docs/" + d.file + ".jpg")}><img src={u("/docs/" + d.file + ".jpg")} alt={d.title} loading="lazy" /></a>
+                  <figcaption><strong>{d.title}</strong><br /><span class="cap">{d.caption}</span></figcaption>
+                </figure>
+              ))}
+            </div>
+            <p class="cap">Click the image for the full scan. Every person named on a published document is dead; the
+              others are on <a href={u("/family-papers/")}>the papers page</a>.</p>
+          </>
+        )}
+        {SNAPS.length > 0 && (
+          <>
+            <p class="cap">{SNAPS.length === 1 ? "The page" : "The pages"} as read, with the film and where on it. <a href={u("/snapshots/")}>What a snapshot is and is not →</a></p>
+            {SNAPS.map((s) => <Snapshot s={s} compact u={u} />)}
+          </>
+        )}
       </Fragment>
     )}
 
