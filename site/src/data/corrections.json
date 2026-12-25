@@ -2727,5 +2727,14 @@
   "how_it_was_caught": "Reading the whole Brayley baptism list and the wildcard searches for the forename John (Findmypast, twenty-fourth round, 25 December 2026).",
   "retired": "",
   "who": ""
+ },
+ {
+  "date": "2026-12-25",
+  "severity": "serious",
+  "what_was_said": "That Devon Baptisms holds no baptism of a Davey girl of the forename of the Davey wife of the Westleigh sailor at Fremington, so that her baptism was open between Pilton in 1774 and Ilfracombe in 1793 (the Taylor page’s paragraphs on the widow of 1851 and on her baptism, as printed from the twenty-first round: ‘Devon Baptisms holds no Davey girl of her forename there in 1753–93’, ‘the twenty-first round found no Fremington baptism’); and, from the twenty-fourth round, that the Davie girl baptised at Westleigh in 1769 was the nearest candidate in place for the bride of 1809 (that round’s paragraph, the ‘still open’ list and the search-log rows).",
+  "what_is_true": "*** THERE IS A FREMINGTON BAPTISM, AND IT FITS BETTER. *** The nil of the twenty-first round was an exact-spelling nil: it searched the surname Davey with the forename Catherine, and the index has the surname DAVE and the forename KATHERINE. A wildcard on both (dav*, kath*) over 1765–85 with no place returns exactly one row: Katherine Dave, baptised at Fremington on 18 January 1776, daughter of William and Agnes (the transcript opened, and the register page read at the image and zoomed: ‘Katherine ye Daughter of William Dave and Agnes his wife’). She would have been 33 at the wedding of 1809, 38 at the birth of 1814, 75 at the census of 1851 (which says 78, born at Fremington) and 81 at the burial of 1857 (which says 80); the Westleigh girl of 1769 would have been 40, 45, 82 and 88, and was born at Westleigh, not Fremington. The first daughter of the couple, baptised in 1810, was Agnes, the forename of the Fremington girl’s mother (a custom, not evidence), and the Westleigh girl’s mother was Mary. TIER B for the tie: no record calls Katherine Dave the wife of John Brayley; the Pilton, Ilfracombe, Northam and Westleigh girls are not excluded by any record, only less likely. The Westleigh girl of 1769 had a twin brother baptised the same day. The page now says so wherever it called the Westleigh girl the nearest candidate or said that Fremington had no baptism of the name.",
+  "how_it_was_caught": "Re-running the Fremington baptisms with wildcards on the surname and the forename and no place (Findmypast, twenty-fifth round, 25 December 2026), then reading the register page.",
+  "retired": "",
+  "who": ""
  }
 ]
