@@ -2673,5 +2673,32 @@
   "how_it_was_caught": "Opening the banns transcript and reading its archive reference, not the list row (Findmypast, twenty-second round, 25 December 2026).",
   "retired": "",
   "who": ""
+ },
+ {
+  "date": "2026-12-25",
+  "severity": "serious",
+  "what_was_said": "That a Davey infant of four days was buried at Westleigh on 18 December 1829, and (in the twenty-second round) that whether that Westleigh was the one by Bideford was not settled, so that the only sign of the surname at the Westleigh of the Brayleys was one old burial of 1764 (the Taylor page’s paragraphs on the Davey wife of the Westleigh sailor in the twenty-first and twenty-second rounds, the search-log rows for the Daveys at Westleigh, and the earlier correction of the 1830 banns, all 25 December 2026).",
+  "what_is_true": "*** SHE WAS NOT AN INFANT, AND THE BURIAL IS AT WESTLEIGH BY BIDEFORD. *** The Devon FHS transcript reads the age as ‘4 Days’, but the register page itself (entry 123, read at zoom) has AGNES DAVEY, of Westleigh Town, buried 18 December 1829, age ‘84’, with no word ‘days’ (the entry above it, Sarah Parish, is written ‘24’ and ‘days’). The page is the printed title page ‘Burials in the Parish of Westleigh in the County of Devon’, its residences are Appledore, Eastleigh, Bideford and Southcott, and ‘Rector of Bideford’ signs for the burials of 1814, so it is the Westleigh by Bideford (control: a search for a Davey burial of 1829 with the keyword Burlescombe returns nothing). A woman of 84 was born about 1745, the generation of the parents of Catherine Davey (born about 1773), who married at Westleigh in 1809: she could be Catherine’s mother or an aunt, a lead only (tier B). The surname is therefore found at the Westleigh of the Brayleys twice (James in 1764, Agnes in 1829), and the inference of a young Davey family was wrong. The marriage of 1830 stays at Burlescombe. The search-log rows of the twenty-first and twenty-second rounds, which cannot be edited, keep the old wording and are corrected here.",
+  "how_it_was_caught": "Reading the register page and not the transcript’s age (Findmypast, twenty-third round, 25 December 2026).",
+  "retired": "",
+  "who": ""
+ },
+ {
+  "date": "2026-12-25",
+  "severity": "minor",
+  "what_was_said": "That the family tree’s Ann Snow, ‘baptised 4 December 1740 at Holsworthy’, had no Holsworthy baptism ‘found’ or that none ‘exists’ (the open-questions row on William Brayley’s mother and the note on the tree’s ascent, as printed from 24 December 2026).",
+  "what_is_true": "The statement was only an index nil, and it had no control. In the twenty-third round the Devon Baptisms index was shown to hold Holsworthy for 1740 and 1741 (39 rows) and no Snow at Holsworthy in any year, so the baptism is not in the index; that is all it shows, since the index is not the register. The tree’s Holsworthy baptism has no record behind it. The other Anne Snow near the date, baptised at Littleham by Bideford on 11 July 1739, would have been 52 to 60 at the four children baptised at Westleigh in 1791-99 and cannot be their mother; the girl baptised at Tawstock in 1755 fits every child. Neither is tied to John Brayley. The open-questions row and the ascent now say so.",
+  "how_it_was_caught": "Running the search with a control (Holsworthy 1740-41 with no name) and then by surname (Findmypast, twenty-third round, 25 December 2026).",
+  "retired": "",
+  "who": ""
+ },
+ {
+  "date": "2026-12-25",
+  "severity": "minor",
+  "what_was_said": "That the Worlingworth baptism of 5 November 1784 (a James, son of John and Susanna) was a candidate for James Taylor senior ‘whose ages do not fit’ (the note on the Taylor line’s first row).",
+  "what_is_true": "That was too strong. The censuses of 1841 and 1851 give him ages of 55 and 65, a birth about 1786, which fits 1784 better than the others; what is against it is only a groom of 17 at the marriage of 1801. Three more baptisms of a James Taylor in 1766-86 were found in the twenty-third round (South Elmham St James, 15 April 1781, son of James and Elizabeth; Mendham, 22 May 1779, son of James and Susan; Worlingworth, 27 February 1768, son of John and Elizabeth), so his baptism is open among four, and nothing decides. The note now says so.",
+  "how_it_was_caught": "Searching the Suffolk baptism index one parish at a time for the forename and surname in 1766-86 (Findmypast, twenty-third round, 25 December 2026).",
+  "retired": "",
+  "who": ""
  }
 ]
