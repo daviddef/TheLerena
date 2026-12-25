@@ -2655,5 +2655,14 @@
   "how_it_was_caught": "Opening one of the hint cards and reading the death transcript’s own fields, instead of the hints (Findmypast, nineteenth round, 25 December 2026).",
   "retired": "",
   "who": ""
+ },
+ {
+  "date": "2026-12-25",
+  "severity": "minor",
+  "what_was_said": "That no burial of the name was found at Tawstock between 1762 and 1772, in the paragraph of this archive’s Taylor page on the Snow family of Tawstock (the note of the eleventh round, as printed on the Taylor page on 25 December 2026).",
+  "what_is_true": "The sentence meant Anne Snow, the girl baptised in 1755, as the search-log row for that round says (no Anne Snow buried at Tawstock 1762–72), but as printed it read as no burial of the surname, and that is wrong: the Tawstock burials in the death and burial index include an Elizabeth Snow on 10 October 1767, a John Snow in 1768 and a George Snow in 1769. None is tied to Anne, and none is her father: no burial of any Thomas Snow at Tawstock is indexed for 1750–1830. The page now says that no burial of the girl was found and that other Snows were buried there in those years.",
+  "how_it_was_caught": "Reading the Tawstock Snow burial list opened for the twenty-first round, which returned the Snow burials of those years (Findmypast, twenty-first round, 25 December 2026).",
+  "retired": "",
+  "who": ""
  }
 ]
