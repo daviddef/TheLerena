@@ -1192,5 +1192,77 @@
   "iso": "GB",
   "atlas_id": null,
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Saxtead, Suffolk": {
+  "name": "Saxtead",
+  "lat": 52.25,
+  "lon": 1.31,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Monk Soham, Suffolk": {
+  "name": "Monk Soham",
+  "lat": 52.24,
+  "lon": 1.25,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Halberton, Devon": {
+  "name": "Halberton",
+  "lat": 50.92,
+  "lon": -3.42,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Knowstone, Devon": {
+  "name": "Knowstone",
+  "lat": 51.0,
+  "lon": -3.6,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Crediton, Devon": {
+  "name": "Crediton",
+  "lat": 50.79,
+  "lon": -3.65,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Cadeleigh, Devon": {
+  "name": "Cadeleigh",
+  "lat": 50.88,
+  "lon": -3.52,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Tiverton, Devon": {
+  "name": "Tiverton",
+  "lat": 50.9,
+  "lon": -3.49,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Instow, Devon": {
+  "name": "Instow",
+  "lat": 51.05,
+  "lon": -4.18,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }

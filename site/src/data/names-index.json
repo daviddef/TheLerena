@@ -48,6 +48,11 @@
    "url": "/people/agnes-brayley/"
   },
   {
+   "name": "Agnes Cutland",
+   "aliases": [],
+   "url": "/people/agnes-cutland/"
+  },
+  {
    "name": "Agnes Harrison",
    "aliases": [],
    "url": "/people/agnes-harrison/"
@@ -1247,10 +1252,13 @@
   },
   {
    "name": "Catharine Brayley",
-   "aliases": [
-    "Catharine Cutland"
-   ],
+   "aliases": [],
    "url": "/people/catharine-brayley/"
+  },
+  {
+   "name": "Catharine Cutland",
+   "aliases": [],
+   "url": "/people/catharine-cutland/"
   },
   {
    "name": "Catherine Davey",
@@ -2406,6 +2414,11 @@
    "url": "/people/emma-maria-cardozo/"
   },
   {
+   "name": "Emma Taylor",
+   "aliases": [],
+   "url": "/people/emma-taylor/"
+  },
+  {
    "name": "Enrique Carlos Lerena",
    "aliases": [],
    "url": "/people/enrique-carlos-lerena/"
@@ -2821,6 +2834,13 @@
    "url": "/people/fr-jose-serrano-lopez/"
   },
   {
+   "name": "Frances Burrows",
+   "aliases": [
+    "Frances Taylor"
+   ],
+   "url": "/people/frances-burrows/"
+  },
+  {
    "name": "Francisca Fernandez",
    "aliases": [
     "Francisca Fernández"
@@ -2961,6 +2981,11 @@
    "name": "George Reed",
    "aliases": [],
    "url": "/people/george-reed/"
+  },
+  {
+   "name": "George Taylor",
+   "aliases": [],
+   "url": "/people/george-taylor/"
   },
   {
    "name": "George Temple Brayley",
@@ -3496,11 +3521,6 @@
    "url": "/people/jacinta-telma-lerena-marin/"
   },
   {
-   "name": "James Cutland",
-   "aliases": [],
-   "url": "/people/james-cutland/"
-  },
-  {
    "name": "James Tayler",
    "aliases": [],
    "url": "/people/james-taylor-3/"
@@ -3509,6 +3529,11 @@
    "name": "Jane Brayley",
    "aliases": [],
    "url": "/people/jane-brayley/"
+  },
+  {
+   "name": "Jane Sweet",
+   "aliases": [],
+   "url": "/people/jane-sweet/"
   },
   {
    "name": "Javier Lavina",
@@ -3569,6 +3594,16 @@
    "name": "John Dowdle",
    "aliases": [],
    "url": "/people/john-dowdle/"
+  },
+  {
+   "name": "John Sweet",
+   "aliases": [],
+   "url": "/people/john-sweet/"
+  },
+  {
+   "name": "John Temple",
+   "aliases": [],
+   "url": "/people/john-temple/"
   },
   {
    "name": "John Walker Brailey",
@@ -4769,10 +4804,13 @@
   },
   {
    "name": "Lydia Brows",
-   "aliases": [
-    "Lydia Taylor"
-   ],
+   "aliases": [],
    "url": "/people/lydia-brows/"
+  },
+  {
+   "name": "Lydia Taylor",
+   "aliases": [],
+   "url": "/people/lydia-taylor/"
   },
   {
    "name": "Mabel Isabella Brayley",
@@ -5720,9 +5758,19 @@
    "url": "/people/mary-ann-hellen-brayley/"
   },
   {
+   "name": "Mary Anne Cutland",
+   "aliases": [],
+   "url": "/people/mary-anne-cutland/"
+  },
+  {
    "name": "Mary Anne Duddy",
    "aliases": [],
    "url": "/people/mary-anne-duddy/"
+  },
+  {
+   "name": "Mary Anne Taylor",
+   "aliases": [],
+   "url": "/people/mary-anne-taylor/"
   },
   {
    "name": "Mary Brayley",
@@ -5745,6 +5793,11 @@
    "url": "/people/mary-jane-marshall/"
   },
   {
+   "name": "Mary Morrish",
+   "aliases": [],
+   "url": "/people/mary-morrish/"
+  },
+  {
    "name": "Mary Reed",
    "aliases": [],
    "url": "/people/mary-reed/"
@@ -5762,11 +5815,6 @@
     "Mateo Magariños Veira"
    ],
    "url": "/people/mateo-magarinos-veira/"
-  },
-  {
-   "name": "Matilda Taylor",
-   "aliases": [],
-   "url": "/people/matilda-taylor/"
   },
   {
    "name": "Matilde Cardozo",
@@ -6492,6 +6540,16 @@
    "url": "/people/ricardo-juan-carlos-lerena/"
   },
   {
+   "name": "Richard Baker",
+   "aliases": [],
+   "url": "/people/richard-baker/"
+  },
+  {
+   "name": "Richard Cutland",
+   "aliases": [],
+   "url": "/people/richard-cutland/"
+  },
+  {
    "name": "Richard Davey",
    "aliases": [],
    "url": "/people/richard-davey/"
@@ -6521,6 +6579,11 @@
    "name": "Robert Brayley",
    "aliases": [],
    "url": "/people/robert-brayley/"
+  },
+  {
+   "name": "Robert Temple",
+   "aliases": [],
+   "url": "/people/robert-temple/"
   },
   {
    "name": "Roberto Ambrosio Lerena Regules",
@@ -6728,6 +6791,11 @@
    "url": "/people/samuel-jewell/"
   },
   {
+   "name": "Samuel White",
+   "aliases": [],
+   "url": "/people/samuel-white/"
+  },
+  {
    "name": "Sancho Llerena Aguilar",
    "aliases": [],
    "url": "/people/sancho-llerena-aguilar/"
@@ -6753,6 +6821,11 @@
     "Sara Juanicó Lenguas"
    ],
    "url": "/people/sara-juanico-lenguas/"
+  },
+  {
+   "name": "Sarah Jane Cutland",
+   "aliases": [],
+   "url": "/people/sarah-jane-cutland/"
   },
   {
    "name": "Sebastiana Alvarez",
@@ -6871,6 +6944,11 @@
     "Sofia Taben"
    ],
    "url": "/people/sofia-paben-fernandez/"
+  },
+  {
+   "name": "Susan Anderson",
+   "aliases": [],
+   "url": "/people/susan-anderson/"
   },
   {
    "name": "Susana Avelina Canale Lerena",
@@ -7194,6 +7272,11 @@
     "Ysidro Gregorio Lerena"
    ],
    "url": "/people/ysidro-gregorio-lerena-pelaez/"
+  },
+  {
+   "name": "Zacharias Baker",
+   "aliases": [],
+   "url": "/people/zacharias-baker/"
   },
   {
    "name": "Zara Sista Emirena Juanico Lenguas",
@@ -7740,6 +7823,14 @@
    ]
   },
   {
+   "name": "Elizabeth Cutland",
+   "url": "/people/?q=Elizabeth%20Cutland",
+   "bearers": [
+    "/people/elizabeth-cutland-2/",
+    "/people/elizabeth-cutland/"
+   ]
+  },
+  {
    "name": "Eloy Lerena",
    "url": "/people/?q=Eloy%20Lerena",
    "bearers": [
@@ -8139,6 +8230,7 @@
    "url": "/people/?q=Henry%20Taylor",
    "bearers": [
     "/people/henry-taylor-2/",
+    "/people/henry-taylor-3/",
     "/people/henry-taylor/"
    ]
   },
@@ -8177,10 +8269,20 @@
    ]
   },
   {
+   "name": "James Cutland",
+   "url": "/people/?q=James%20Cutland",
+   "bearers": [
+    "/people/james-cutland-2/",
+    "/people/james-cutland-3/",
+    "/people/james-cutland/"
+   ]
+  },
+  {
    "name": "James Taylor",
    "url": "/people/?q=James%20Taylor",
    "bearers": [
     "/people/james-taylor-2/",
+    "/people/james-taylor-4/",
     "/people/james-taylor/"
    ]
   },
@@ -8229,6 +8331,7 @@
    "bearers": [
     "/people/john-taylor-2/",
     "/people/john-taylor-3/",
+    "/people/john-taylor-4/",
     "/people/john-taylor/"
    ]
   },
@@ -8274,6 +8377,14 @@
    "url": "/people/?q=Josefina%20Llerena",
    "bearers": [
     "/people/josefina-llerena/"
+   ]
+  },
+  {
+   "name": "Joseph Phillips",
+   "url": "/people/?q=Joseph%20Phillips",
+   "bearers": [
+    "/people/joseph-phillips-2/",
+    "/people/joseph-phillips/"
    ]
   },
   {
@@ -9067,6 +9178,14 @@
    ]
   },
   {
+   "name": "Matilda Taylor",
+   "url": "/people/?q=Matilda%20Taylor",
+   "bearers": [
+    "/people/matilda-taylor-2/",
+    "/people/matilda-taylor/"
+   ]
+  },
+  {
    "name": "Matilde Fernandez",
    "url": "/people/?q=Matilde%20Fernandez",
    "bearers": [
@@ -9649,6 +9768,8 @@
     "/people/william-taylor-2/",
     "/people/william-taylor-3/",
     "/people/william-taylor-4/",
+    "/people/william-taylor-5/",
+    "/people/william-taylor-6/",
     "/people/william-taylor/"
    ]
   },
