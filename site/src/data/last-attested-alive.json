@@ -2725,7 +2725,7 @@
  {
   "name": "Kathleen Georgina TAYLOR",
   "born_est": "1870-11-04",
-  "last_attested_alive": "1940-Feb-29",
+  "last_attested_alive": "1940-Feb-26",
   "basis": "explicit death date on this person's row",
   "tier": "DEATH"
  },
@@ -2760,7 +2760,7 @@
  {
   "name": "Irene TAYLOR (\"Rene\"; m. BURTON)",
   "born_est": "1879-02-01",
-  "last_attested_alive": "1969-Mar-25",
+  "last_attested_alive": "1969-Mar-26",
   "basis": "explicit death date on this person's row",
   "tier": "DEATH"
  },
@@ -2809,9 +2809,9 @@
  {
   "name": "Georgina Margaret BRAILEY",
   "born_est": "1850-07-01",
-  "last_attested_alive": "1851-Mar-30",
-  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
-  "tier": "ALIVE AT"
+  "last_attested_alive": "1850-07-01",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Pierre Frederick LERENA",
@@ -5679,9 +5679,9 @@
  {
   "name": "Charles William BELL",
   "born_est": "-",
-  "last_attested_alive": "1903-Nov-22",
-  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
-  "tier": "ALIVE AT"
+  "last_attested_alive": "1957-Mar-5",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "William Norrish SWEET",
@@ -5693,9 +5693,9 @@
  {
   "name": "Mary Jane MARSHALL",
   "born_est": "-",
-  "last_attested_alive": "1893-Dec-17",
-  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
-  "tier": "ALIVE AT"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Bartolome MUNOZ",
@@ -10694,5 +10694,26 @@
   "last_attested_alive": "1855-Nov-30",
   "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
   "tier": "ALIVE AT"
+ },
+ {
+  "name": "William BRAYLEY (1778-1876, mason)",
+  "born_est": "1778-03-15",
+  "last_attested_alive": "1876-Jan-20",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
+ },
+ {
+  "name": "Margaret (Peggy) REED (wife of William Brayley)",
+  "born_est": "1777-01-12",
+  "last_attested_alive": "1777-01-12",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary Jane BRIDGES (m. Horace Archibald Taylor 1914)",
+  "born_est": "1893c",
+  "last_attested_alive": "1893c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  }
 ]

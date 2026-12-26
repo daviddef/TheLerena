@@ -1786,6 +1786,42 @@
     "err:david-saaf-forum-post"
    ],
    "note": "Drafted and **not posted**: the forum needs an account to post and this archive does not register or sign in. It asks how to find a man in **12 Squadron** and whether anyone has used the squadron operations record books (UK National Archives, AIR 54) to find airmen by name. It names no living person."
+  },
+  {
+   "n": 219,
+   "what": "Ask the Devon archives for the Bideford register page of the 26 January 1870 marriage",
+   "state": "next",
+   "owner": "David",
+   "since": "2026-12-24",
+   "note": "A newspaper notice prints **St Mary's** and this archive has written **St Mark's**; **neither was read on the register**, and FamilySearch holds only the banns of 9 January 1870. The page would settle the church, the witnesses and the two fathers' occupations. The letter is drafted and **not sent**.",
+   "covers": [
+    "err:devon-archives-bideford-ma-a8d209",
+    "letter:devon-archives-bideford-marriage-1870.md"
+   ]
+  },
+  {
+   "n": 220,
+   "what": "Ask Suffolk Archives for the Worlingworth Taylor register entries, 1824-1827",
+   "state": "next",
+   "owner": "David",
+   "since": "2026-12-24",
+   "note": "The marriage of 8 March 1824, the baptism and burial of an infant William in 1825 and the baptism of William in 1826 are known **only from indexes**; no Worlingworth image is open from home. The entries would give marks, ages and witnesses, and may say which James Taylor the groom was. The letter is drafted and **not sent**.",
+   "covers": [
+    "err:suffolk-archives-worlingwo-f7ee37",
+    "letter:suffolk-archives-worlingworth-taylor.md"
+   ]
+  },
+  {
+   "n": 221,
+   "what": "Get the ScotlandsPeople image of the Haddington marriage of George Temple and Helen Walker",
+   "state": "blocked",
+   "owner": "David",
+   "since": "2026-12-24",
+   "note": "Two indexes give two dates, **6 January 1813** and **1 May 1814**, and only the image of the entry can choose between them. It needs David's paid ScotlandsPeople account. The letter is drafted and **not sent**.",
+   "covers": [
+    "err:scotlandspeople-temple-wal-9575e3",
+    "letter:scotlandspeople-temple-walker-haddington.md"
+   ]
   }
  ],
  "accounts": [

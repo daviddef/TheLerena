@@ -10,6 +10,11 @@
    "lon": -56.47,
    "region": "uruguay"
   },
+  "Ashorne, Warwickshire": {
+   "lat": 52.18,
+   "lon": -1.55,
+   "region": "england"
+  },
   "Asturias, Spain": null,
   "Bideford, Devon": {
    "lat": 51.02,
@@ -20,6 +25,11 @@
    "lat": -29.12,
    "lon": 26.21,
    "region": "orange-free-state"
+  },
+  "Braunton, Devon": {
+   "lat": 51.11,
+   "lon": -4.16,
+   "region": "england"
   },
   "Brazil": null,
   "Buenos Aires": {
@@ -350,6 +360,11 @@
   "West Leigh by Coldridge, Devon": {
    "lat": 50.87,
    "lon": -3.95,
+   "region": "england"
+  },
+  "Westleigh, Devon": {
+   "lat": 51.04,
+   "lon": -4.21,
    "region": "england"
   },
   "Worlingworth, Suffolk": {
