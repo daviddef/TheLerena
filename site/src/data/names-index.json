@@ -3131,6 +3131,13 @@
    "url": "/people/guzman-aguilar/"
   },
   {
+   "name": "Hannah Taylor",
+   "aliases": [
+    "Harrot Taylor"
+   ],
+   "url": "/people/hannah-taylor/"
+  },
+  {
    "name": "Hanson Seko Lerena",
    "aliases": [],
    "url": "/people/hanson-seko-lerena/"
@@ -3182,11 +3189,6 @@
    "name": "Henry Dalling",
    "aliases": [],
    "url": "/people/henry-dalling/"
-  },
-  {
-   "name": "Henry Taylor",
-   "aliases": [],
-   "url": "/people/henry-taylor/"
   },
   {
    "name": "Hercilia Pelaez",
@@ -4583,6 +4585,11 @@
    "url": "/people/lorenzo-martinez-de-olalla/"
   },
   {
+   "name": "Louisa Taylor",
+   "aliases": [],
+   "url": "/people/louisa-taylor/"
+  },
+  {
    "name": "Lucia Lemos de Simois",
    "aliases": [
     "Lucia Lemos"
@@ -5655,13 +5662,6 @@
    "url": "/people/maria-socorro-fernandez-lerena/"
   },
   {
-   "name": "Maria Taylor",
-   "aliases": [
-    "María Taylor"
-   ],
-   "url": "/people/maria-taylor/"
-  },
-  {
    "name": "Maria Teresa Lerena Sena",
    "aliases": [
     "Maria Teresa Lerena",
@@ -5762,6 +5762,11 @@
     "Mateo Magariños Veira"
    ],
    "url": "/people/mateo-magarinos-veira/"
+  },
+  {
+   "name": "Matilda Taylor",
+   "aliases": [],
+   "url": "/people/matilda-taylor/"
   },
   {
    "name": "Matilde Cardozo",
@@ -8130,6 +8135,14 @@
    ]
   },
   {
+   "name": "Henry Taylor",
+   "url": "/people/?q=Henry%20Taylor",
+   "bearers": [
+    "/people/henry-taylor-2/",
+    "/people/henry-taylor/"
+   ]
+  },
+  {
    "name": "Ignacia Lerena",
    "url": "/people/?q=Ignacia%20Lerena",
    "bearers": [
@@ -8814,6 +8827,14 @@
    ]
   },
   {
+   "name": "Maria Taylor",
+   "url": "/people/?q=Maria%20Taylor",
+   "bearers": [
+    "/people/maria-taylor-2/",
+    "/people/maria-taylor/"
+   ]
+  },
+  {
    "name": "Mariano Lerena",
    "url": "/people/?q=Mariano%20Lerena",
    "bearers": [
@@ -9035,6 +9056,14 @@
    "bearers": [
     "/people/maria-pelaez-2/",
     "/people/maria-pelaez/"
+   ]
+  },
+  {
+   "name": "María Taylor",
+   "url": "/people/?q=Maria%20Taylor",
+   "bearers": [
+    "/people/maria-taylor-2/",
+    "/people/maria-taylor/"
    ]
   },
   {
@@ -9529,6 +9558,7 @@
    "url": "/people/?q=Susanna%20Taylor",
    "bearers": [
     "/people/susanna-taylor-2/",
+    "/people/susanna-taylor-3/",
     "/people/susanna-taylor/"
    ]
   },
@@ -9618,6 +9648,7 @@
    "bearers": [
     "/people/william-taylor-2/",
     "/people/william-taylor-3/",
+    "/people/william-taylor-4/",
     "/people/william-taylor/"
    ]
   },

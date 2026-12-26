@@ -3,9 +3,9 @@
  "counts": {
   "households": 368,
   "keptBack": 2,
-  "children": 850,
-  "withChildren": 274,
-  "withNone": 94,
+  "children": 857,
+  "withChildren": 275,
+  "withNone": 93,
   "marriage": 281,
   "together": 40,
   "alone": 45,
@@ -2364,7 +2364,44 @@
    "head": "Edmund TAYLOR",
    "headHref": "/people/edmund-taylor/",
    "via": "a marriage in the register",
-   "children": [],
+   "children": [
+    {
+     "name": "Matilda TAYLOR",
+     "href": "/people/matilda-taylor/",
+     "dates": "b. 1829",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-4/",
+     "dates": "b. 1831",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Maria TAYLOR",
+     "href": "/people/maria-taylor-2/",
+     "dates": "b. 1833",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Henry TAYLOR",
+     "href": "/people/henry-taylor-2/",
+     "dates": "b. 1835",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Hannah TAYLOR",
+     "href": "/people/hannah-taylor/",
+     "dates": "b. 1839",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Louisa TAYLOR",
+     "href": "/people/louisa-taylor/",
+     "dates": "b. 1842",
+     "via": "a marriage in the register"
+    }
+   ],
    "spouse": "Harriet LANHAM",
    "spouseHref": "/people/harriet-lanham/",
    "born": "1806"
@@ -4247,6 +4284,12 @@
      "name": "John TAYLOR",
      "href": "/people/john-taylor-3/",
      "dates": "b. 1817",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Susanna TAYLOR",
+     "href": "/people/susanna-taylor-3/",
+     "dates": "b. 1822",
      "via": "a marriage in the register"
     },
     {

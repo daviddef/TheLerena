@@ -109250,6 +109250,12 @@
     "via": "register"
    },
    {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
+    "via": "register"
+   },
+   {
     "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "william-taylor-3",
@@ -114813,6 +114819,13 @@
     "note": ""
    },
    {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
+    "via": "PROBABLE (tier B), WEAK: Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames and place only, and the mother would be about 44 (the entry was not opened)",
+    "note": ""
+   },
+   {
     "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "william-taylor-3",
@@ -114856,7 +114869,7 @@
   "aliasOf": null,
   "godparents": [],
   "godchildren": [],
-  "relTotal": 10,
+  "relTotal": 11,
   "relRegister": 0,
   "relTree": 0,
   "evidence": [
@@ -115135,6 +115148,13 @@
     "note": ""
    },
    {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
+    "via": "PROBABLE (tier B), WEAK: Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames and place only, and the mother would be about 44 (the entry was not opened)",
+    "note": ""
+   },
+   {
     "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "william-taylor-3",
@@ -115147,7 +115167,7 @@
   "aliasOf": null,
   "godparents": [],
   "godchildren": [],
-  "relTotal": 8,
+  "relTotal": 9,
   "relRegister": 0,
   "relTree": 0,
   "evidence": [
@@ -115235,6 +115255,12 @@
     "via": "register"
    },
    {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
+    "via": "register"
+   },
+   {
     "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "william-taylor-3",
@@ -115270,7 +115296,7 @@
   "source": "Worlingworth St Mary baptism of 1806, Suffolk Baptism Index (Findmypast, list row; day and record id not captured) - tier B; marriage to Harriet Lanham at Worlingworth on 13 February 1828 (Findmypast GBPRS/M/215036135/1 and Suffolk Marriage Index, opened, tier A); 1841 census (GBC/1841/0002008739, aged 35) and 1851 census, Green, Worlingworth (GBC/1851/0008263454, aged 46, pauper agricultural labourer, born Worlingworth), tier A; National Burial Index, Worlingworth, 11 June 1853, aged 52 (BMD/NBI/14240251, opened, tier A) - the baptism-to-marriage tie PROBABLE",
   "status": "unplaced",
   "statusRaw": "UNPLACED",
-  "note": "PROBABLE (tier B): that the Edmund Taylor who married Harriet Lanham at Worlingworth on 13 February 1828, was a pauper agricultural labourer there in 1851 (aged 46, born Worlingworth) and was buried on 11 June 1853 aged 52 is the boy baptised at Worlingworth in 1806 to James and Lydia Taylor is a tie by name, parish and year: the only Edmund of the family baptised there, and the census ages (35 in 1841, 46 in 1851) point to 1805-06; the burial age of 52 does not agree and is the clerk's. TIER A for the records read: the marriage (three months after the burial of James's wife Harriet Reynolds in November 1827, so the two Harriets are different women), the returns of 1841 and 1851 (with Harriet, born Bedingfield, and the children Hannah and Louisa in 1851), and the burial row. Their children baptised at Worlingworth are Matilda (1829), William (1831), Maria (1833), Henry (1835), Hannah (1839) and Louisa (1842), from index list rows; they are NOT entered. The widow Harriet is entered separately. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "note": "PROBABLE (tier B): that the Edmund Taylor who married Harriet Lanham at Worlingworth on 13 February 1828, was a pauper agricultural labourer there in 1851 (aged 46, born Worlingworth) and was buried on 11 June 1853 aged 52 is the boy baptised at Worlingworth in 1806 to James and Lydia Taylor is a tie by name, parish and year: the only Edmund of the family baptised there, and the census ages (35 in 1841, 46 in 1851) point to 1805-06; the burial age of 52 does not agree and is the clerk's. TIER A for the records read: the marriage (three months after the burial of James's wife Harriet Reynolds in November 1827, so the two Harriets are different women), the returns of 1841 and 1851 (with Harriet, born Bedingfield, and the children Hannah and Louisa in 1851), and the burial row. Their children baptised at Worlingworth are Matilda (1829), William (1831), Maria (1833), Henry (1835), Hannah (1839) and Louisa (1842), from index list rows; each is entered separately as PROBABLE (26 December 2026), except that a boy John, 3, in the household of 1841 is NOT entered (no baptism is found and the 1841 form states no relationship). The widow Harriet is entered separately. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
   "place": "Northam, Devon",
   "placeSlug": "northam-devon",
   "surname": "TAYLOR",
@@ -115302,7 +115328,50 @@
     "note": ""
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "hannah-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "louisa-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "matilda-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-4",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   }
+  ],
   "siblings": [
    {
     "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
@@ -115335,6 +115404,12 @@
     "via": "register"
    },
    {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
+    "via": "register"
+   },
+   {
     "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "william-taylor-3",
@@ -115345,7 +115420,7 @@
   "aliasOf": null,
   "godparents": [],
   "godchildren": [],
-  "relTotal": 3,
+  "relTotal": 9,
   "relRegister": 0,
   "relTree": 0,
   "evidence": [
@@ -115437,6 +115512,12 @@
     "dates": "",
     "slug": "maria-taylor",
     "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
+    "via": "register"
    }
   ],
   "isLine": false,
@@ -115522,6 +115603,12 @@
     "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
     "via": "register"
    },
    {
@@ -115617,6 +115704,12 @@
     "via": "register"
    },
    {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
+    "via": "register"
+   },
+   {
     "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "william-taylor-3",
@@ -115652,7 +115745,7 @@
   "source": "Worlingworth St Mary baptism of 1817, Suffolk Baptism Index (Findmypast, read from a result list; day and record id not captured) - tier B (list row); the parents' tie to James Taylor and Lydia Brows PROBABLE",
   "status": "unplaced",
   "statusRaw": "UNPLACED",
-  "note": "PROBABLE (tier B): baptised at Worlingworth in 1817, a son of James and Lydia Taylor (index list row; day and record id not captured); the parents are the James Taylor of 1784 and Lydia Brows by forenames and place only. The John Taylor of Worlingworth born about 1818 and buried there in 1883, and the one of about 1821 in the return of 1861, are NOT tied to him (the 1817 boy's age fits neither exactly). The younger Susanna baptised in 1822 to James and Lydia appears in the same list; she is not entered (the mother would have been about 44, so the row is left to be read before it is trusted). Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1817, a son of James and Lydia Taylor (index list row; day and record id not captured); the parents are the James Taylor of 1784 and Lydia Brows by forenames and place only. The John Taylor of Worlingworth born about 1818 and buried there in 1883, and the one of about 1821 in the return of 1861, are NOT tied to him (the 1817 boy's age fits neither exactly). The younger Susanna baptised in 1822 to James and Lydia appears in the same list; she is entered separately as PROBABLE and the weakest row of the chain (the mother would have been about 44). Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
   "place": "Northam, Devon",
   "placeSlug": "northam-devon",
   "surname": "TAYLOR",
@@ -115706,6 +115799,12 @@
     "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
     "dates": "",
     "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-3",
     "via": "register"
    },
    {
@@ -115764,13 +115863,56 @@
     "note": ""
    }
   ],
-  "children": [],
+  "children": [
+   {
+    "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "hannah-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "louisa-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "matilda-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   },
+   {
+    "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-4",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+    "note": ""
+   }
+  ],
   "siblings": [],
   "isLine": false,
   "aliasOf": null,
   "godparents": [],
   "godchildren": [],
-  "relTotal": 1,
+  "relTotal": 7,
   "relRegister": 0,
   "relTree": 0,
   "evidence": [
@@ -115789,6 +115931,644 @@
    {
     "says": "Death registered at Hoxne in the March quarter of 1884, Harriet Taylor, aged 86 (BMD/D/1884/1/AZ/000346/096), and burial at Worlingworth St Mary on 3 March 1884, aged 86 (National Burial Index BMD/NBI/14240533, transcript opened): tier A for the rows; the tie to the widow of Edmund is PROBABLE (tier B).",
     "source": "England and Wales deaths index; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "matilda-taylor",
+  "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+  "born": "1829",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1829, Suffolk Baptism Index (Findmypast, read from a result list of the Worlingworth Taylor baptisms 1829-35; day and record id not captured) - tier B (list row), parents Edmund and Harriet; 1841 census, Worlingworth (GBC/1841/0002008739, HO107 piece 1026 book 13 folio 20 page 4 schedule 1466): Matilda, 12, in the household of Edmund and Harriott (transcript opened, tier A for the return, which states no relationship); National Burial Index, Worlingworth, 1849, a Matilda Taylor of about 21 (list row, record id not captured, tier B) - the ties of the baptism to the girl of 1841 and of her to the burial PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1829, a daughter of Edmund and Harriet Taylor (index list row; day and record id not captured). That she is the Matilda of 12 in Edmund's household in 1841 (tier A for the return, opened; the 1841 form states no relationship) rests on the forename, the parish and the age, which agrees with a baptism of 1829. A Matilda Taylor was buried at Worlingworth in 1849, her age giving a birth about 1828 (a list row of the burial index, not opened): she is PROBABLY this girl, aged about 21, the only Matilda of the surname baptised there in 1824-40 (tier B). A Matilda Taylor of about 49 at Worlingworth in 1871 (born about 1822, a list row of the census, not opened) cannot be this girl if the burial is hers and is NOT tied to her. She is not in the household of her mother in 1851. Edmund and Harriet Taylor are the Edmund who married Harriet Lanham at Worlingworth in 1828 and the widow Harriet, by forenames and parish: the Worlingworth index names no other Edmund-and-Harriet couple of the surname, and the 1841 and 1851 households (tier A, opened) are theirs. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+   "dates": "1806–1853",
+   "slug": "edmund-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+   "dates": "1798c–1884",
+   "slug": "harriet-lanham",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "hannah-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "louisa-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-4",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1829, a daughter of Edmund and Harriet Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1829-35; tier B: a list row, the day and record id not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "The return of 1841 (GBC/1841/0002008739, HO107 piece 1026 book 13 folio 20 page 4 schedule 1466, Worlingworth): Matilda, 12, in the household of Edmund and Harriott, born in the county (tier A for the return, transcript opened; no relationship is stated). A Matilda Taylor of about 21 was buried at Worlingworth in 1849 (National Burial Index list row, record id not captured; tier B for the row, the tie to this girl PROBABLE).",
+    "source": "1841 England census; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "william-taylor-4",
+  "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+  "born": "1831",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1831, Suffolk Baptism Index (Findmypast, read from a result list of the Worlingworth Taylor baptisms 1829-35; day and record id not captured) - tier B (list row), parents Edmund and Harriet",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1831, a son of Edmund and Harriet Taylor (index list row; day and record id not captured). The tie of the parents to the Edmund Taylor who married Harriet Lanham in 1828 is by forenames and parish. No later record is tied to him. The burial index has an infant William Taylor at Worlingworth in 1831, but a William was also baptised there in 1830 to another William and Eliza, so that burial may be either infant and is NOT tied to this one (the list rows were not opened); another infant William of 1845 is a later child. He is not named in the household of 1841 as it is transcribed (Matilda, Maria, John and one member not shown). He is a different boy from William, the sergeant born in 1826, who is a son of James and Harriet Reynolds, and from the William baptised in 1810 to James and Lydia, who would be his uncle. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+   "dates": "1806–1853",
+   "slug": "edmund-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+   "dates": "1798c–1884",
+   "slug": "harriet-lanham",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "hannah-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "louisa-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "matilda-taylor",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1831, a son of Edmund and Harriet Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1829-35; tier B: a list row, the day and record id not captured). An infant William Taylor was buried there in 1831 (burial index list row), but a William was baptised in 1830 to William and Eliza, so the burial is not tied to this boy.",
+    "source": "Suffolk Baptism Index 1538-1911; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "maria-taylor-2",
+  "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+  "born": "1833",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1833, Suffolk Baptism Index (Findmypast, read from a result list of the Worlingworth Taylor baptisms 1829-35; day and record id not captured) - tier B (list row), parents Edmund and Harriet; 1841 census, Worlingworth (GBC/1841/0002008739, HO107 piece 1026 book 13 folio 20 page 4 schedule 1466): Maria, 6, in the household of Edmund and Harriott (transcript opened, tier A for the return, which states no relationship) - the tie of the baptism to the girl of the return PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1833, a daughter of Edmund and Harriet Taylor (index list row; day and record id not captured). That she is the Maria, 6, in Edmund's household in 1841 (tier A for the return, opened) rests on the forename and the household; the age of 6 is a year or two less than a baptism of 1833 gives, and children's ages in 1841 were not rounded, so the difference is stated and not explained. She is not in the household of 1851. She is a different girl from the Maria baptised in 1815 to James and Lydia, who is her aunt, and a Maria Taylor who married a William at Worlingworth in 1834 (an index list row) is not tied to either. A Maria baptised in 1839 to William and Eliza Taylor is another family's child. Edmund and Harriet Taylor are the Edmund who married Harriet Lanham at Worlingworth in 1828 and the widow Harriet, by forenames and parish: the Worlingworth index names no other Edmund-and-Harriet couple of the surname, and the 1841 and 1851 households (tier A, opened) are theirs. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+   "dates": "1806–1853",
+   "slug": "edmund-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+   "dates": "1798c–1884",
+   "slug": "harriet-lanham",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "hannah-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "louisa-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "matilda-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-4",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1833, a daughter of Edmund and Harriet Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1829-35; tier B: a list row, the day and record id not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "The return of 1841 (GBC/1841/0002008739, Worlingworth): Maria, 6, in the household of Edmund and Harriott (tier A for the return, transcript opened; no relationship is stated; the age is a year or two under a baptism of 1833).",
+    "source": "1841 England census (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "henry-taylor-2",
+  "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+  "born": "1835",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1835, Suffolk Baptism Index (Findmypast, read from a result list of the Worlingworth Taylor baptisms 1829-35; day and record id not captured) - tier B (list row), parents Edmund and Harriet; National Burial Index, Worlingworth, 1847, a Henry Taylor aged 11 (list row, record id not captured, tier B) - the tie of the baptism to the burial PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1835, a son of Edmund and Harriet Taylor (index list row; day and record id not captured). A Henry Taylor aged 11 was buried at Worlingworth in 1847, the burial list giving a birth about 1836 (a list row, not opened): he is PROBABLY this boy, by forename, parish and age (tier B). A Henry baptised there in 1832 to William and Eliza would have been 15, and the Henry baptised in 1812 to James and Lydia, his uncle, lived on to 1871, so neither fits the burial. He is not named in the household of 1841 as it is transcribed (a member of the household is not shown on the transcript, so he may be that member; not decided). Edmund and Harriet Taylor are the Edmund who married Harriet Lanham at Worlingworth in 1828 and the widow Harriet, by forenames and parish: the Worlingworth index names no other Edmund-and-Harriet couple of the surname, and the 1841 and 1851 households (tier A, opened) are theirs. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+   "dates": "1806–1853",
+   "slug": "edmund-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+   "dates": "1798c–1884",
+   "slug": "harriet-lanham",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "hannah-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "louisa-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "matilda-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-4",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1835, a son of Edmund and Harriet Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1829-35; tier B: a list row, the day and record id not captured). Burial at Worlingworth in 1847 of a Henry Taylor aged 11 (National Burial Index list row, record id not captured; tier B for the row, the tie to this boy PROBABLE).",
+    "source": "Suffolk Baptism Index; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "hannah-taylor",
+  "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+  "born": "1839",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "Agricultural field worker (1871); housekeeper (1881)",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1839, Suffolk Baptism Index (Findmypast, read from a result list; day and record id not captured) - tier B (list row), parents Edmund and Harriet; 1851 census, Green, Worlingworth (GBC/1851/0008263454, HO107 piece 1796 folio 396 page 21 schedule 85): Hannah, daughter, 12 (transcript opened, tier A); 1861 census, Swan Road, Worlingworth (GBC/1861/0006743127, RG09 piece 1153 folio 87 page 12 schedule 65): Harrot Taylor, daughter, unmarried, 23, born Worlingworth (tier A; the transcript spells the forename Harrot); 1871 census, Worlingworth (GBC/1871/0007448086, RG10 piece 1741 folio 85 page 16 schedule 89): Hannah, daughter, 30, agricultural field work (tier A); 1881 census, Athelington Road, Worlingworth (GBC/1881/0008597833, RG11 piece 1859 folio 95 page 6 schedule 456): Hannah, daughter, single, housekeeper (tier A; the age is transcribed as 52, which the baptism makes 42) - the returns tier A, the tie of the girl of 1851 and of the daughter of the widow to the baptism of 1839 PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the Hannah who was the daughter of Edmund Taylor in 1851 (12, with Louisa) and of the widow Harriet in 1861 (written Harrot, 23), 1871 (30) and 1881 (housekeeper, single) is the girl baptised at Worlingworth in 1839 to Edmund and Harriet rests on the forename, the parish of birth, the household and the ages, which drift (12, 23, 30 and 52 against a baptism of 1839) as the clerks' ages in the widow's household do; the baptism is a list row. TIER A for each return (the transcripts opened). She stayed single and at home with her mother until at least 1881, a field worker in 1871 and her mother's housekeeper in 1881. Her death and burial are not found. Her sister Louisa is entered separately. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+   "dates": "1806–1853",
+   "slug": "edmund-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+   "dates": "1798c–1884",
+   "slug": "harriet-lanham",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "louisa-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "matilda-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-4",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1839, a daughter of Edmund and Harriet Taylor (Suffolk Baptism Index list row, tier B).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "The returns of 1851 (GBC/1851/0008263454, Green, Worlingworth: Hannah, daughter, 12, in Edmund's household), 1861 (GBC/1861/0006743127: Harrot Taylor, daughter, unmarried, 23, with the widow Harriet), 1871 (GBC/1871/0007448086: Hannah, daughter, 30, agricultural field work) and 1881 (GBC/1881/0008597833: Hannah, daughter, single, housekeeper, the age transcribed as 52): tier A for each return, transcripts opened; the tie of the girl of the returns to the baptism of 1839 is PROBABLE (tier B), the ages drifting.",
+    "source": "1851, 1861, 1871 and 1881 England censuses (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "louisa-taylor",
+  "name": "Louisa TAYLOR (bapt. 1842; daughter of Edmund and Harriet, Worlingworth)",
+  "born": "1842",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "Agricultural worker (1871)",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1842, Suffolk Baptism Index (Findmypast, read from a result list; day and record id not captured) - tier B (list row), parents Edmund and Harriet; 1851 census, Green, Worlingworth (GBC/1851/0008263454, HO107 piece 1796 folio 396 page 21 schedule 85): Louisa, daughter, 7 (transcript opened, tier A); 1871 census, Worlingworth (GBC/1871/0007448086, RG10 piece 1741 folio 85 page 16 schedule 89): Louisa, daughter, 28, agricultural work (tier A) - the returns tier A, the tie to the baptism of 1842 PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the Louisa who was Edmund's daughter of 7 in 1851 and the widow Harriet's daughter of 28 in 1871 (born at Worlingworth, at home with her mother and her sister Hannah, in agricultural work) is the girl baptised there in 1842 to Edmund and Harriet rests on the forename, the parish and the household; the ages (7 and 28) are a year or two off a baptism of 1842, within the drift of this household. The baptism is a list row. TIER A for each return (opened). She is not in the household of 1861 (the widow and her daughter Harrot only) or of 1881 (the widow and Hannah only): where she was then, whether married, in service or dead, is not found. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+   "dates": "1806–1853",
+   "slug": "edmund-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+   "dates": "1798c–1884",
+   "slug": "harriet-lanham",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names Edmund and Harriet Taylor; that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames, parish and year (the households of 1841 and 1851 are theirs, tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Hannah TAYLOR (bapt. 1839; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "hannah-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1835; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1833; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Matilda TAYLOR (bapt. 1829; daughter of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "matilda-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-4",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1842, a daughter of Edmund and Harriet Taylor (Suffolk Baptism Index list row, tier B).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "The returns of 1851 (GBC/1851/0008263454, Green, Worlingworth: Louisa, daughter, 7, in Edmund's household) and 1871 (GBC/1871/0007448086: Louisa, daughter, 28, agricultural work, with the widow Harriet and Hannah): tier A for each return, transcripts opened; the tie to the baptism of 1842 is PROBABLE (tier B). She is not in the widow's household in 1861 or 1881.",
+    "source": "1851 and 1871 England censuses (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "susanna-taylor-3",
+  "name": "Susanna TAYLOR (bapt. 1822; daughter of James and Lydia, Worlingworth)",
+  "born": "1822",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1822, Suffolk Baptism Index (Findmypast, read from a result list of the Worlingworth Taylor baptisms; day and record id not captured) - tier B (list row, parents as indexed: James and Lydia); the tie of the parents to James Taylor and Lydia Brows PROBABLE and the weakest of the chain (the mother would be about 44)",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B), and the weakest row of this chain: the Suffolk Baptism Index lists a Susanna Taylor baptised at Worlingworth in 1822 with the parents indexed as James and Lydia (a list row read in the Worlingworth Taylor baptisms; the day, the entry and the record id were not captured and the entry was not opened). James Taylor (baptised 1784) and Lydia Brows are the only James-and-Lydia couple of the surname at Worlingworth in 1841 and 1851, so the row would be theirs; but Lydia was born about 1777-78 (74 in 1851, buried aged 80 in 1858), so she would have been about 44 or 45 at this baptism, and her other children were baptised in 1802-17. A birth to a mother of that age is possible, not usual, and the row could be a granddaughter indexed with her grandparents' forenames or a slip of the index: the entry itself would settle it (a mother's maiden-name note, as on the entry of 1804, or a different father). Nothing else is known of her: no marriage or burial of a Susanna Taylor is tied to her, and the Susanna baptised in 1778 and the Susanna baptised in 1794 (daughters of the thatcher John) are other girls. She is entered at David's word, as probable, with the age problem stated. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B), WEAK: Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames and place only, and the mother would be about 44 (the entry was not opened)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B), WEAK: Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames and place only, and the mother would be about 44 (the entry was not opened)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1822, a daughter of James and Lydia Taylor as indexed (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms; tier B: a list row, the day and record id not captured, the entry not opened). The mother, Lydia Brows, was born about 1777-78 (1851 return, burial of 1858) and would be about 44; the tie is PROBABLE and weak.",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
     "ark": "",
     "readOn": "2026-12-26"
    }
