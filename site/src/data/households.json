@@ -1,12 +1,12 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 381,
+  "households": 383,
   "keptBack": 2,
-  "children": 878,
-  "withChildren": 283,
-  "withNone": 98,
-  "marriage": 292,
+  "children": 884,
+  "withChildren": 284,
+  "withNone": 99,
+  "marriage": 294,
   "together": 40,
   "alone": 47,
   "tree": 2,
@@ -2578,7 +2578,7 @@
    "children": [],
    "spouse": "Joseph PHILLIPS",
    "spouseHref": "/people/joseph-phillips/",
-   "born": "c. 1837",
+   "born": "c. 1836",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Instow marriage of 23 October 1859 (Findmypast GBPRS/DEV2/MAR/374/2, transcript opened, tier A): both of full age, her father James Cutland, his father Joseph Phillips; that her father is the James who married Catharine Brayley is by forename and place"
   },
   {
@@ -4295,15 +4295,23 @@
     {
      "name": "Elizabeth CUTLAND",
      "href": "/people/elizabeth-cutland/",
-     "dates": "b. c. 1837",
+     "dates": "c. 1836–1904",
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (baptism of 8 May 1853, opened, tier A; her marriage act of 1859 names her father James Cutland); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
     },
     {
+     "name": "John CUTLAND",
+     "href": "/people/john-cutland/",
+     "dates": "c. 1840–1893",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1851 at Worlington, Instow (Findmypast GBC/1851/0009258133, opened, tier A) lists John, 11, born Bideford, beside James, 39, and Catharine, 38; that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place"
+    },
+    {
      "name": "Mary Anne CUTLAND",
      "href": "/people/mary-anne-cutland/",
-     "dates": "b. 1842",
+     "dates": "1842–1846",
      "via": "a marriage in the register",
      "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1842); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
     },
@@ -4338,7 +4346,7 @@
     {
      "name": "Agnes CUTLAND",
      "href": "/people/agnes-cutland/",
-     "dates": "b. 1855",
+     "dates": "1855–1873",
      "via": "a marriage in the register",
      "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1855); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
     }
@@ -4364,6 +4372,16 @@
    "spouse": "Elizabeth CUTLAND",
    "spouseHref": "/people/elizabeth-cutland-2/",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): named together as the parents in the baptism of 1812 (tier A); no marriage of the pair is found"
+  },
+  {
+   "head": "James CUTLAND",
+   "headHref": "/people/james-cutland-2/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Elizabeth CUTLAND",
+   "spouseHref": "/people/elizabeth-cutland-3/",
+   "born": "1845",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): head and wife in the households of 1871 at Millrow, Westleigh (Findmypast GBC/1871/0005055764) and of 1881 at Fremington (GBC/1881/0010236727), both opened, tier A; that the head is the son baptised at Instow in 1845 to James and Catharine is by name and the year and place of his birth (tier B); the marriage itself is not found (the Barnstaple marriage of the December quarter of 1866 is one of two brides on a page)"
   },
   {
    "head": "James TAYLOR",
@@ -4429,6 +4447,14 @@
      "href": "/people/john-taylor-3/",
      "dates": "b. 1817",
      "via": "a marriage in the register"
+    },
+    {
+     "name": "John TAYLOR",
+     "href": "/people/john-taylor-4/",
+     "dates": "c. 1821–1883",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B), NOT A MERGE: round 32 (27 December 2026) makes the John Taylor of about 1821, who is 32 in 1851, 50 in 1871 and 63 in 1881 and was buried at Worlingworth on 14 March 1883 aged 65 (Findmypast GBC/1851/0008263759, GBC/1871/0007448203, GBC/1881/0008597651 and BMD/NBI/14240525, all opened, tier A), probably the John baptised there in 1817 to James and Lydia (his stated ages run 1818-1821, no other John of the years is baptised, and his first wife was Lydia); no record states it, so this row is also drawn as their son and the two rows stand"
     },
     {
      "name": "Susanna TAYLOR",
@@ -4726,24 +4752,32 @@
    "via": "a marriage in the register",
    "children": [
     {
+     "name": "Alfred TAYLOR",
+     "href": "/people/alfred-taylor/",
+     "dates": "b. c. 1843",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1851 at Senecal Hall, Worlingworth (Findmypast GBC/1851/0008263759, opened, tier A) lists Alfred, 8, with his brothers George and Henry in the house of John Taylor, widower, 32; the tailor of 1881 at Ipswich (GBC/1881/0008633668, opened, tier A) is the boy by name, age and birthplace; that the mother is Lydia, the first wife, is by her name and the order of the births (tier B)"
+    },
+    {
      "name": "George TAYLOR",
      "href": "/people/george-taylor/",
      "dates": "b. 1845",
      "via": "a marriage in the register",
-     "note": "PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the baptism of a son of John and Lydia Taylor at Worlingworth in 1847; that John is the man of about 1821 is by forename and parish (George is the son, 24, of the household of 1871, tier A)"
+     "note": "PROBABLE (tier B), TIED TO THE SUFFOLK CHAIN ONLY THROUGH JOHN TAYLOR OF ABOUT 1821, WHOSE OWN TIE TO THE BAPTISM OF 1817 IS PROBABLE (round 32): the baptism of a son of John and Lydia Taylor at Worlingworth in 1847; that John is the man of about 1821 is by forename and parish (George is the son, 24, of the household of 1871, tier A)"
     },
     {
      "name": "Henry TAYLOR",
      "href": "/people/henry-taylor-3/",
      "dates": "b. 1847",
      "via": "a marriage in the register",
-     "note": "PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the baptism of a son of John and Lydia Taylor at Worlingworth in 1847; that John is the man of about 1821 is by forename and parish (George is the son, 24, of the household of 1871, tier A)"
+     "note": "PROBABLE (tier B), TIED TO THE SUFFOLK CHAIN ONLY THROUGH JOHN TAYLOR OF ABOUT 1821, WHOSE OWN TIE TO THE BAPTISM OF 1817 IS PROBABLE (round 32): the baptism of a son of John and Lydia Taylor at Worlingworth in 1847; that John is the man of about 1821 is by forename and parish (George is the son, 24, of the household of 1871, tier A)"
     }
    ],
    "spouse": "Lydia TAYLOR",
    "spouseHref": "/people/lydia-taylor/",
    "born": "c. 1821",
-   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the baptism of George (entry 29611, opened, tier A) names John and Lydia; the burial of a Lydia Taylor aged 28 on 18 September 1848 (opened, tier A) fits the mother; no record says she was John's wife"
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B), TIED TO THE SUFFOLK CHAIN ONLY THROUGH JOHN TAYLOR OF ABOUT 1821, WHOSE OWN TIE TO THE BAPTISM OF 1817 IS PROBABLE (round 32): the baptism of George (entry 29611, opened, tier A) names John and Lydia; the burial of a Lydia Taylor aged 28 on 18 September 1848 (opened, tier A) fits the mother; no record says she was John's wife"
   },
   {
    "head": "John TAYLOR",
@@ -4753,7 +4787,7 @@
    "spouse": "Matilda TAYLOR",
    "spouseHref": "/people/matilda-taylor-2/",
    "born": "c. 1821",
-   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the household of 1871 at Worlingworth (GBC/1871/0007448203, opened, tier A): John Taylor, 50, head, and Matilda, 49, wife, born Monk Soham"
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B), TIED TO THE SUFFOLK CHAIN ONLY THROUGH JOHN TAYLOR OF ABOUT 1821, WHOSE OWN TIE TO THE BAPTISM OF 1817 IS PROBABLE (round 32): the household of 1871 at Worlingworth (GBC/1871/0007448203, opened, tier A): John Taylor, 50, head, and Matilda, 49, wife, born Monk Soham"
   },
   {
    "head": "John TAYLOR",
@@ -4987,8 +5021,9 @@
     {
      "name": "Joseph PHILLIPS",
      "href": "/people/joseph-phillips/",
-     "dates": "",
+     "dates": "b. c. 1832",
      "via": "a parent on their own",
+     "short": false,
      "note": "PROBABLE (tier B): the Instow marriage act of 23 October 1859 names the groom's father as Joseph Phillips (tier A, the transcript opened); nothing else is known of him"
     }
    ]
@@ -9779,6 +9814,41 @@
    "spouseHref": "/people/fanny-helen-jefferys/",
    "born": "1870",
    "note": "<span class=\"hh-lk\">the couple</span>Married 13 March 1892 at Swansea (North Devon Journal, 5 May 1892)"
+  },
+  {
+   "head": "William MARSHALL",
+   "headHref": "/people/william-marshall/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "John MARSHALL",
+     "href": "/people/john-marshall/",
+     "dates": "b. c. 1838",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1851 at the Road to Bedfield, Worlingworth (Findmypast GBC/1851/0008263269, opened, tier A) lists William and Maria Marshall with this child; that the wife is the Maria Taylor baptised in 1815 to James and Lydia is by elimination (tier B)"
+    },
+    {
+     "name": "Phoebe MARSHALL",
+     "href": "/people/phoebe-marshall/",
+     "dates": "b. c. 1840",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1851 at the Road to Bedfield, Worlingworth (Findmypast GBC/1851/0008263269, opened, tier A) lists William and Maria Marshall with this child; that the wife is the Maria Taylor baptised in 1815 to James and Lydia is by elimination (tier B)"
+    },
+    {
+     "name": "Sarah MARSHALL",
+     "href": "/people/sarah-marshall/",
+     "dates": "b. c. 1842",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1851 at the Road to Bedfield, Worlingworth (Findmypast GBC/1851/0008263269, opened, tier A) lists William and Maria Marshall with this child; that the wife is the Maria Taylor baptised in 1815 to James and Lydia is by elimination (tier B)"
+    }
+   ],
+   "spouse": "Maria TAYLOR",
+   "spouseHref": "/people/maria-taylor/",
+   "born": "c. 1809",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Worlingworth marriage of 20 May 1834 (Suffolk Marriage Index XAUTO/FHS/SUFFOLK/MAR/00030921/2, transcript opened, tier A; the bride indexed Tayler in England Marriages); that the bride is the Maria baptised in 1815 to James and Lydia is by elimination (she is the only Maria Taylor baptised or married at Worlingworth in 1810-40 under mar* and tayl*), and no record names her father; the household of 1851 (GBC/1851/0008263269, opened, tier A) is theirs"
   },
   {
    "head": "William REED",

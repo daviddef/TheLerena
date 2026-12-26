@@ -2909,5 +2909,39 @@
     "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)"
    ]
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "severity": "minor",
+  "what_was_said": "That the John Taylor of Worlingworth who is 50 in the return of 1871, a labourer with a wife born at Monk Soham, ‘is not the John baptised in 1817 to James Taylor and Lydia Brows’, a boy ‘four years older’, and is ‘not tied to the chain’ (the Taylor page, the register rows of the two Johns and of his wife, his first wife and his sons, the people-added list and the pairs file, thirty-first round).",
+  "what_is_true": "The statement compared one return, that of 1871, with the baptism. The returns of 1851 (32, born about 1819), 1881 (63, about 1818) and the burial of 14 March 1883 (65, about 1818) were read in the thirty-second round (the transcripts opened, tier A): his stated ages run 1818 to 1821, so the boy of 1817 is at the edge of the spread and not four years older than all of them; the baptism is the only one of a John Taylor at Worlingworth c.1817-23; and his first wife was Lydia, the name of the boy’s mother. The tie is now PROBABLE (tier B): no record states it, so the two rows are not merged. The title of the later row still reads ‘not tied to the chain’, the wording of the thirty-first round, because a published address is not moved for a title.",
+  "how_it_was_caught": "Opening the 1851 and 1881 returns and the burial entry of the man of the surname at Worlingworth (Findmypast, thirty-second round, 27 December 2026), after the return of 1871 alone had been read.",
+  "retired": "",
+  "who": "john-taylor-3;john-taylor-4",
+  "for": [
+   [
+    "/people/john-taylor-3/",
+    "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)"
+   ],
+   [
+    "/people/john-taylor-4/",
+    "John TAYLOR (b. c.1821; agricultural labourer; Worlingworth; not tied to the chain)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "severity": "minor",
+  "what_was_said": "That Elizabeth Cutland, baptised at Instow in 1853 and married there in 1859, was born about 1837 (the birth year printed on her page; the title of her row gives ‘c. 1836–38’).",
+  "what_is_true": "She was born about 1836: her burial at Instow on 27 August 1904 and the death notice of 24 August 1904 (the North Devon Gazette of 30 August) both give 68, and the return of 1841 gives 5; the returns of 1851 (13) and 1881 (43) give about 1838. The page now prints 1836, the year two independent records give, and the range of the title stands.",
+  "how_it_was_caught": "Reading the burial entry and the notice of 1904 (Findmypast, thirty-second round, 27 December 2026).",
+  "retired": "",
+  "who": "elizabeth-cutland",
+  "for": [
+   [
+    "/people/elizabeth-cutland/",
+    "Elizabeth CUTLAND (bapt. 1853; b. c.1836-38; m. Joseph Phillips 1859; daughter of James and Catharine)"
+   ]
+  ]
  }
 ]

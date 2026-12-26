@@ -296,6 +296,11 @@
    "url": "/people/alfred-sidney-wood/"
   },
   {
+   "name": "Alfred Taylor",
+   "aliases": [],
+   "url": "/people/alfred-taylor/"
+  },
+  {
    "name": "Alfredo Costa",
    "aliases": [],
    "url": "/people/alfredo-costa/"
@@ -3586,6 +3591,11 @@
    "url": "/people/john-brailey/"
   },
   {
+   "name": "John Cutland",
+   "aliases": [],
+   "url": "/people/john-cutland/"
+  },
+  {
    "name": "John Davey",
    "aliases": [],
    "url": "/people/john-davey/"
@@ -3594,6 +3604,11 @@
    "name": "John Dowdle",
    "aliases": [],
    "url": "/people/john-dowdle/"
+  },
+  {
+   "name": "John Marshall",
+   "aliases": [],
+   "url": "/people/john-marshall/"
   },
   {
    "name": "John Sweet",
@@ -6334,6 +6349,11 @@
    "url": "/people/petronila-escobar/"
   },
   {
+   "name": "Phoebe Marshall",
+   "aliases": [],
+   "url": "/people/phoebe-marshall/"
+  },
+  {
    "name": "Pierre Frederick Lerena",
    "aliases": [],
    "url": "/people/pierre-frederick-lerena/"
@@ -6828,6 +6848,11 @@
    "url": "/people/sarah-jane-cutland/"
   },
   {
+   "name": "Sarah Marshall",
+   "aliases": [],
+   "url": "/people/sarah-marshall/"
+  },
+  {
    "name": "Sebastiana Alvarez",
    "aliases": [],
    "url": "/people/sebastiana-alvarez/"
@@ -7236,6 +7261,11 @@
    "name": "William John Taylor",
    "aliases": [],
    "url": "/people/william-john-taylor/"
+  },
+  {
+   "name": "William Marshall",
+   "aliases": [],
+   "url": "/people/william-marshall/"
   },
   {
    "name": "William Norrish Sweet",
@@ -7827,6 +7857,7 @@
    "url": "/people/?q=Elizabeth%20Cutland",
    "bearers": [
     "/people/elizabeth-cutland-2/",
+    "/people/elizabeth-cutland-3/",
     "/people/elizabeth-cutland/"
    ]
   },
