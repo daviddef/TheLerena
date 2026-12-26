@@ -215,7 +215,7 @@
 "silva": "SILVA",
 "sotura": "SOTURA",
 "suarez": "SUAREZ",
-"taylor": "TAYLOR",
+"taylor": "Taylor",
 "temple": "Temple",
 "traibel": "Traibel",
 "urruti": "URRUTI",
@@ -275,7 +275,8 @@
 "volumes": [],
 "nil": {
 "taylor": [
-"covered"
+"missed",
+"Tayler"
 ]
 }
 },
