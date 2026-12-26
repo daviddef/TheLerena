@@ -6,6 +6,10 @@
  "undated_dropped": 266,
  "birth_year_estimated": 283,
  "death_year_estimated": 1157,
+ "birth_year_approximate": 257,
+ "death_year_approximate": 10,
+ "death_place_not_drawn": 1093,
+ "death_place_words_only": 0,
  "placed_from_relative": 115,
  "dropped_unplaced": 93,
  "unresolved_places": {
@@ -57,7 +61,10 @@
    "the title Don in the register's name": 11,
    "the title Dona in the register's name": 13
   },
-  "people_with_a_circa_birth_year": 442,
+  "people_with_a_circa_birth_year": 563,
+  "people_with_an_approximate_death_year": 10,
+  "death_places_read_from_the_archive_tables": 6,
+  "death_places_stated": 6,
   "place_strings_standing_in_for_a_department_or_section": [
    "Artigas, Uruguay",
    "Canelones",

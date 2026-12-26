@@ -12,8 +12,14 @@ a country in that file and is not drawn, and nobody is drawn who has no page of 
 depend on ~/.claude. The converter then adds its own floor: nobody with no death recorded and a birth year in the last 110 years is drawn.
 
 WHAT IS FOLLOWED. A father, mother, spouse or child link is followed unless it rests only on a family tree (`via: tree`), as tools/build-family-lines.py and
-tools/build-lines.py do not follow one either. A birth year is the register's (a circa year is flagged as an estimate on the page); a person with no
-birth year is dated only from a parent, child or spouse who has one (the converter flags it) and is not drawn when none has.
+tools/build-lines.py do not follow one either. A birth year is the register's; a person with no birth year is dated only from a parent, child or spouse who
+has one (the converter flags it) and is not drawn when none has.
+
+DATES. The converter reads a bare year as exact, and this archive's bare years mostly are not (a census age, an index, a passenger list). So an approximate
+year is written to the GEDCOM as «ABT 1875» and the converter flags it (`bye` for a birth, `dya` for a death): every year the register marks circa, every
+bare year except the ones listed by hand in EXACT_BIRTH_YEAR / EXACT_DEATH_YEAR with the record that states them, and the few fuller dates in APPROX_BIRTH.
+A year not on a list is approximate. `dye` is the converter's alone and means NO year of death is recorded. A day that is only a placeholder (PLACEHOLDER_DAY)
+is not published as a full date.
 
 SEX is not held by this archive, and is never inferred from a given name. It is stated only where the register's own data states or entails it: a person
 named as a father or a mother in a parent link, or a title in the register's name (Don, Dona). Everyone else has no SEX line, the converter says 'u', and the
@@ -23,8 +29,10 @@ COLOUR is the surname of the person's name (the capitalised word of the register
 catalogue (data/surname-families.json, read here, never copied): which spellings are one name is the catalogue's to say (surname-variants skill), and this
 archive keeps no list of them. A surname the catalogue does not hold is its own colour. The seven commonest are coloured; the rest share the last.
 
-PLACES are resolved through data/tree-page/place_map.json, never guessed. The only place the register gives a person is the BIRTHPLACE AS PRINTED (the
-register's `where found` is the search that produced the person, not a residence, and no death place is held), so each person has one place. A string is
+PLACES are resolved through data/tree-page/place_map.json, never guessed. The register gives a person one place, the BIRTHPLACE AS PRINTED (its `where
+found` is the search that produced the person, not a residence). It holds NO death place: those are read from the few tables of this archive that record one
+beside the death (death_places(), which says which row is which person). Nobody else has a place of death on the page (`dpu`): never the birth place, a burial
+place or a residence in its stead, and a death place written only in a note is not read. A birth place string is
 placed where data/era-ground.tsv decided it (the town of that row, at that town's point in data/era-towns.tsv, with the country the Atlas's geo.country_of
 gives for the point); a string era-ground.tsv refused (no town) stays unresolved unless data/tree-page/place-additions.json decides it, with its reason, or
 the Atlas names it once, in the country the string itself names (the converter's). A point that stands for a department or a section is
@@ -42,6 +50,7 @@ HOST = "lerena.defranceski.com"
 ATLAS_CANDIDATES = [os.environ.get("RECORD_ATLAS", ""), os.path.expanduser("~/Projects/Family Projects/Record Atlas"),
                     os.path.join(os.path.dirname(ROOT), "Record Atlas")]
 INPUTS = ["people.json"]
+DEATH_TABLES = ("direct-line.tsv", "descent-spines.tsv", "death-notices-read.tsv", "lerena-juanico-children.tsv")   # the tables death_places() reads
 COUNTRY_ONLY = {"Uruguay", "Argentina", "Italy", "South Africa"}   # drawn at the Atlas's place of that name: a country, not a town
 FULLDATE = re.compile(r"^\d{4}-(?:\d{2}|[A-Z][a-z]{2})-\d{1,2}$")   # 1882-02-22 | 1950-Mar-19 | 1971-Jul-1 : a day is present, no approximation mark
 PARTICLES = {"de", "del", "la", "las", "los", "y", "da", "das", "do", "dos", "van", "von", "di", "le"}
@@ -53,7 +62,7 @@ def run(args):
 def inputs_hash():
     h = hashlib.sha1()
     for n in INPUTS: h.update(io.open(os.path.join(DATA, n), "rb").read())
-    for n in ("era-ground.tsv", "era-towns.tsv"): h.update(io.open(os.path.join(ROOT, "data", n), "rb").read())
+    for n in ("era-ground.tsv", "era-towns.tsv") + DEATH_TABLES: h.update(io.open(os.path.join(ROOT, "data", n), "rb").read())
     for n in ("tree-views.template.html", "painted-lines.ext.html", "gedcom_to_tree.py"): h.update(io.open(os.path.join(TP, n), "rb").read())
     h.update(io.open(os.path.abspath(__file__), "rb").read())
     pa = os.path.join(OUT, "place-additions.json")
@@ -119,6 +128,110 @@ def circa(v):
     # not any "c": the month in 1994-Dec-21 is not "circa" (it marked every December date as an estimate until 30 November 2026)
     return bool(re.search(r"\d\s*c(?![a-z])|(?<![A-Za-z])c(?:irca|a)?\.?\s*\d{4}", str(v or ""), re.I))
 
+# ---------------------------------------------------------------- which years are approximate
+# Each entry is (the value in people.json the judgement was made on, why). A value that changes is judged afresh: an unlisted bare year is approximate.
+EXACT_BIRTH_YEAR = {
+    "anton-lerena": ("1952", "the J193 gives the birth date"),
+    "antoinette-septima-lynette-lerena": ("1943", "born and died January 1943"),
+    "infant-son-lerena": ("1932", "born and died May 1932"),
+    "gilberto-lerena-salvanach": ("1878", "his military record: born 1878"),
+    "enrique-carlos-lerena": ("1899", "military class of 1899"),
+    "maria-adela-lerena-carniglia": ("1899", "baptised January 1900, born on the 15th of the year before"),
+    "victorina-lerena": ("1908", "born 1908 in her marriage act and birth registration"),
+    "s-lerena-rodriguez": ("1893", "born July 1893"),
+    "simona-pereira": ("1883", "born in 1883, the day not known"),
+    "mauricio-isidro-lerena-cespedes": ("1881", "baptised April 1882: born on the fourth of a month of the year before"),
+    "auristela-josefa-cipriana-alvarez-fernandez": ("1826", "the baptism entry states the birth day or the age in days"),
+    "maria-rosalia-gonzalez-fernandez": ("1826", "the baptism entry states the birth day or the age in days"),
+    "juan-francisco-alvarez-fernandez": ("1829", "the baptism entry states the birth day or the age in days"),
+    "juana-benigna-alvarez-fernandez": ("1832", "the baptism entry states the birth day or the age in days"),
+    "francisco-maria-de-los-angeles-alvarez-fernandez": ("1833", "the baptism entry states the birth day or the age in days"),
+    "jose-severino-alvarez-fernandez": ("1834", "the baptism entry states the birth day or the age in days"),
+    "tomas-esteban-de-leon-gonzalez": ("1833", "the baptism entry states the birth day or the age in days"),
+    "maria-claudina-de-la-luz-de-leon-gonzalez": ("1835", "the baptism entry states the birth day or the age in days"),
+    "dolores-carmen-gonzalez": ("1898", "died June 1898 aged 22 days"),
+    "bruno-arsenio-gonzalez": ("1885", "baptism: born in the month of October 1885"),
+    "jesus-modesto-del-carmen-fernandez-lerena": ("1866", "the January 1866 baptism: born on the 14th of that month"),
+    "pedro-avelino-amaro-lerena": ("1842", "baptised October 1842, born on the 24th of the month before"),
+    "infant-lerena": ("1869", "three days old in 1869"),
+    "infant-moratorio-lerena": ("1869", "newborn in 1869"),
+    "infant-moratorio-lerena-2": ("1873", "newborn in 1873"),
+    "idersio-lerena-araujo": ("1896", "born and died 1896"),
+    "l-martina-lerena-casavalle": ("1906", "civil birth act of 4 July 1906"),
+    "abdona-ignacia-lerena": ("1850", "died aged seven days in 1850"),
+    "antonio-etcheberse": ("1873", "the 1906 marriage act: born 30 January 1873"),
+    "margarita-medarda-del-corazon-de-jesus-lerena-pelaez": ("1859", "the June 1859 baptism states the birth day"),
+    "catherine-mary-sophia-booyzen": ("1929", "Government Gazette 1971: born 25 March 1929"),
+}
+EXACT_DEATH_YEAR = {
+    "sara-juanico-lenguas": ("1937", "the register states the year of death"),
+    "john-walker-brailey": ("1900", "died 22 October 1900; death index, December quarter 1900"),
+    "d-d-lerena": ("1942", "civil death act no. 104 of 18 July 1942"),
+    "idersio-lerena-araujo": ("1896", "born and died 1896"),
+    "j-lerena-cespedes": ("1918", "civil death act no. 24 of 25 April 1918"),
+}
+APPROX_BIRTH = {   # fuller than a year, and still not a date of birth
+    "antonia-luisa-lerena-gonzalez": ("1819-05", "the month of the baptism"),
+    "isabella-brailey": ("1841-01-01", "about 1841; the day is a placeholder"),
+    "georgina-margaret-brailey": ("1850-07-01", "about July 1850"),
+}
+PLACEHOLDER_DAY = {   # the first of a month standing for a month, a quarter or a year: never published as a full date
+    "isabella-brailey": "1841-01-01", "georgina-margaret-brailey": "1850-07-01", "margaret-hellen-walker-taylor": "1876-10-01",
+    "irene-taylor": "1879-02-01", "horace-archibald-taylor": "1872-04-01",
+}
+def _listed(table, slug, v): return slug in table and table[slug][0] == v
+def approx_birth(p):
+    v, s = gdate(p.get("born")), p.get("slug")
+    if not v: return False
+    if circa(v) or _listed(APPROX_BIRTH, s, v): return True
+    return bool(re.match(r"^\d{4}$", v)) and not _listed(EXACT_BIRTH_YEAR, s, v)
+def approx_death(p):
+    v, s = gdate(p.get("died")), p.get("slug")
+    if not v: return False
+    if circa(v): return True
+    return bool(re.match(r"^\d{4}$", v)) and not _listed(EXACT_DEATH_YEAR, s, v)
+def ged_date(v, approx):
+    """the date as the GEDCOM carries it: an approximate one is «ABT» and the year."""
+    m = re.search(r"(?<!\d)(1[0-9]{3}|20[0-9]{2})(?!\d)", v)
+    return "ABT %s" % m.group(1) if approx and m else v
+
+# ---------------------------------------------------------------- places of death
+def table(name):
+    rows = read_tsv(os.path.join(ROOT, "data", name))
+    return [dict(zip(rows[0], r)) for r in rows[1:]]
+def death_places(people):
+    """slug -> the place of death as a table of this archive writes it. people.json holds none. WHICH ROW IS WHICH PERSON is said here by hand (the tables name
+    people differently from the register, and the archive does not match names by normalising them); the place itself is read from the table, never typed here.
+    The row's year of death must be the person's, or the build stops. Only a person in `people` (never living, never noindex) with a death recorded gets one."""
+    def one(name, key, val):
+        hit = [r for r in table(name) if r.get(key) == val]
+        if len(hit) != 1: sys.exit("death place: data/%s has %d rows with %s = %r (expected one)" % (name, len(hit), key, val))
+        return hit[0]
+    found = {}
+    for slug, name, key, val, col in (
+            ("pablo-armando-lerena", "direct-line.tsv", "register", 'Pablo Armando LERENA (Robert Paul; "Bob")', "died_place"),
+            ("mary-septima-taylor", "direct-line.tsv", "register", "Mary Septima TAYLOR", "died_place"),
+            ("nuno-fernando-lerena", "direct-line.tsv", "register", "Nuno Fernando LERENA", "died_place"),
+            ("avelino-lerena-fernandez", "descent-spines.tsv", "register", "Avelino LERENA Fernandez (son of Sancho)", "diedPlace")):
+        r = one(name, key, val); found[slug] = (r.get(col), r.get("died"), name)
+    col = "rogue_luis_armando_1518_73"   # the 1973 death notice
+    found["roque-luis-armando-lerena"] = (one("death-notices-read.tsv", "field", "place_of_death").get(col),
+                                          one("death-notices-read.tsv", "field", "date_of_death").get(col), "death-notices-read.tsv")
+    # «1914-05-16, Montevideo, aged 41, ...»: the civil death registration. His brother Luis's row rests on a church burial entry, whose quoted words give no
+    # place of death, so it is not read.
+    r = one("lerena-juanico-children.tsv", "child", "Enrique"); bits = [x.strip() for x in r["died"].split(",")]
+    found["enrique-lerena-juanico"] = (bits[1] if len(bits) > 1 else "", bits[0], "lerena-juanico-children.tsv")
+    by = {p["slug"]: p for p in people}
+    out = {}
+    for slug, (place, when, name) in sorted(found.items()):
+        p = by.get(slug)
+        if not p or not gdate(p.get("died")): continue
+        years = [re.findall(r"(?<!\d)(?:1[0-9]{3}|20[0-9]{2})(?!\d)", str(v or "")) for v in (when, p["died"])]
+        if not place or place.strip() in ("", "-") or not years[0] or years[0][0] != years[1][0]:
+            sys.exit("death place: data/%s does not give %s a place and the year of death people.json holds (%r, %r, %r)" % (name, slug, place, when, p["died"]))
+        out[slug] = place.strip()
+    return out
+
 def drawable(people):
     """the people who may be drawn at all: dead on the archive's own reckoning (not living), with a page of their own (not noindex)."""
     return [p for p in people if not p.get("living") and not p.get("noindex") and p.get("slug")]
@@ -158,7 +271,7 @@ def infer_sex(people, par):
         if nm in ("Dona", "Doña"): sex[s] = "F"; how["the title Dona in the register's name"] += 1; continue
     return sex, how
 
-def write_ged(people, par, spouses, sex, path):
+def write_ged(people, par, spouses, sex, died_at, path):
     ids = {p["slug"] for p in people}
     out = ["0 HEAD", "1 CHAR UTF-8"]
     fams, fam_of_child, fam_of_spouse = {}, {}, collections.defaultdict(list)
@@ -189,10 +302,12 @@ def write_ged(people, par, spouses, sex, path):
         b = gdate(p.get("born"))
         if b or p.get("birthplace") not in (None, "", "-"):
             out.append("1 BIRT")
-            if b: out.append("2 DATE %s" % b)
+            if b: out.append("2 DATE %s" % ged_date(b, approx_birth(p)))
             if p.get("birthplace") not in (None, "", "-"): out.append("2 PLAC %s" % p["birthplace"])
         dd = gdate(p.get("died"))
-        if dd: out += ["1 DEAT", "2 DATE %s" % dd]
+        if dd:
+            out += ["1 DEAT", "2 DATE %s" % ged_date(dd, approx_death(p))]
+            if s in died_at: out.append("2 PLAC %s" % died_at[s])   # a place of death only ever beside a death the register itself records: it never makes one
         if s in fam_of_child: out.append("1 FAMC %s" % fam_of_child[s])
         for fx in fam_of_spouse.get(s, []): out.append("1 FAMS %s" % fx)
     for (h, w), fx in fams.items():
@@ -278,7 +393,8 @@ def build(a):
     ids = {p["slug"] for p in people}
     par, spouses = edges(people, ids)
     sex, sexhow = infer_sex(people, par)
-    ged = os.path.join(OUT, "people.ged"); write_ged(people, par, spouses, sex, ged)
+    died_at = death_places(people)
+    ged = os.path.join(OUT, "people.ged"); write_ged(people, par, spouses, sex, died_at, ged)
     io.open(os.path.join(OUT, "slugs.json"), "w", encoding="utf-8").write(json.dumps({s: s for s in ids}, ensure_ascii=False))
     atlas = atlas_path(); standin = seed_place_map(atlas, {p["birthplace"] for p in people if p.get("birthplace") not in (None, "", "-")})
     tree, pm = os.path.join(OUT, "tree.json"), os.path.join(OUT, "place_map.json")
@@ -308,16 +424,14 @@ def build(a):
         # FULL DATES (bd, dd), for DEAD people only: this loop only ever sees the people drawable() let through (never living, never noindex) and the converter's
         # 110-year floor, so a living person never gets one. The string is people.json's own `born` / `died`, byte for byte, which is what the person page prints:
         # "1882-02-22" (the register's ISO form) or "1950-Mar-19" / "1971-Jul-1" (the death file's Y-Mon-D form). A year alone, a year-month, or an
-        # approximate date ("1875c", "c.1812") is NOT a full date and gets no field: `by` / `dy` and the `bye` / `dye` flags already carry those.
-        if FULLDATE.match(str(src.get("born") or "")): p["bd"] = src["born"]
-        if FULLDATE.match(str(src.get("died") or "")): p["dd"] = src["died"]
+        # approximate date ("1875c", "c.1812") is NOT a full date and gets no field: `by` / `dy` and the `bye` / `dya` flags already carry those.
+        if FULLDATE.match(str(src.get("born") or "")) and not approx_birth(src) and PLACEHOLDER_DAY.get(p["id"]) != src["born"]: p["bd"] = src["born"]
+        if FULLDATE.match(str(src.get("died") or "")) and not approx_death(src): p["dd"] = src["died"]
         # CORRECTIONS COUNT (cx): how many rows of data/corrections.tsv name this person in their hand-written `who` column. A COUNT ONLY, never
         # what a correction says; omitted when 0; only for people this loop draws (never living, never noindex). The person page prints the same number
         # from the same reading (tools/corrections_who.py), and check-corrections.py refuses a tree.json whose cx differs from it.
         if p["id"] in CX: p["cx"] = len(CX[p["id"]])
         if is_placeholder(src["name"]): p["placeholder"] = True
-        if circa(src.get("born")): p["bye"] = True
-        if circa(src.get("died")) and p.get("dy") is not None: p["dye"] = True
     t["lines"] = [{"sur": label[k], "host": HOST} for k in top] + [{"sur": "Other", "host": HOST}]
     t["meta"].update({"rowLabel": "Surname family", "lineLabel": "Surname family"})
     conflicts = drop_conflicts(t, tree)
@@ -335,6 +449,8 @@ def build(a):
         "drawn_at_a_country_only": sum(1 for p in t["people"] if p.get("bp") in COUNTRY_ONLY), "sex_from_the_register": len(sex), "sex_unknown_total": len(people) - len(sex),
         "sex_unknown_drawn": sum(1 for p in t["people"] if sex.get(p["id"]) is None), "sex_how": dict(sexhow),
         "people_with_a_circa_birth_year": sum(1 for p in t["people"] if p.get("bye")),
+        "people_with_an_approximate_death_year": sum(1 for p in t["people"] if p.get("dya")),
+        "death_places_read_from_the_archive_tables": len(died_at), "death_places_stated": sum(1 for p in t["people"] if p.get("dp")),
         "place_strings_standing_in_for_a_department_or_section": sorted(standin), "conflicts_not_drawn": conflicts,
         "undrawn_cards": len(t["undrawn"]), "undrawn_dead_unplaced": _und["dead, unplaced"], "undrawn_living_style": _und["living-style (name and family only)"],
         "in_tree_json_total": len(t["people"]) + len(t["undrawn"])}
@@ -400,9 +516,11 @@ def undrawn_cards(allp, t, key_i, cat):
             kinds["living-style (name and family only)"] += 1
         else:
             c["unplaced"] = True
-            if b is not None: c["by"] = b; c["bye"] = bool(circa(p.get("born")))
+            if b is not None: c["by"] = b; c["bye"] = approx_birth(p)
             dy = yr(dth)
-            if dy is not None: c["dy"] = dy; c["dye"] = bool(circa(dth))
+            if dy is not None:
+                c["dy"] = dy; c["dye"] = bool(re.search(r"(?i)\baft(er)?\b", str(dth)))   # `dye` only for «after»; an approximate year is `dya`
+                if approx_death(p): c["dya"] = True
             c["slug"] = s; c["page"] = "/people/%s/" % s
             # what the page's "Not drawn yet" list reads (name, why): why = year (no birth or death year at all) or place (a year but nothing to put on a map). A living-style card has neither.
             c["name"] = (g + " " + sur).strip() or clean_name(p["name"])
@@ -444,7 +562,7 @@ def main():
     if a.check:
         try: have = jl(os.path.join(OUT, "tree.json"))["meta"]["inputs"]
         except Exception: print("tree page: not built yet. python3 tools/build-tree-page.py"); sys.exit(1)
-        if have != inputs_hash(): print("tree page is STALE: the people, the era-ground files, the place additions or the builder changed since it was built.\n  python3 tools/build-tree-page.py"); sys.exit(1)
+        if have != inputs_hash(): print("tree page is STALE: the people, the era-ground files, the death-place tables, the place additions or the builder changed since it was built.\n  python3 tools/build-tree-page.py"); sys.exit(1)
         print("tree page is current"); return
     build(a)
     tree = os.path.join(OUT, "tree.json"); ad = os.path.join(OUT, "atlas-data.json"); page = os.path.join(OUT, "roots.html"); pm = os.path.join(OUT, "place_map.json")
