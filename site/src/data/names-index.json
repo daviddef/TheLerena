@@ -566,6 +566,11 @@
    "url": "/people/ann-snow/"
   },
   {
+   "name": "Ann Taylor",
+   "aliases": [],
+   "url": "/people/ann-taylor/"
+  },
+  {
    "name": "Anne Hedden",
    "aliases": [
     "Anne Heddon"
@@ -1396,6 +1401,11 @@
    "url": "/people/charles-william-bell/"
   },
   {
+   "name": "Charlotte Taylor",
+   "aliases": [],
+   "url": "/people/charlotte-taylor/"
+  },
+  {
    "name": "Christian Jewell",
    "aliases": [],
    "url": "/people/christian-jewell/"
@@ -2083,6 +2093,11 @@
    "name": "Edith Laramy",
    "aliases": [],
    "url": "/people/edith-laramy/"
+  },
+  {
+   "name": "Edmund Taylor",
+   "aliases": [],
+   "url": "/people/edmund-taylor/"
   },
   {
    "name": "Eduardo Avelino Zalduando Lerena",
@@ -3121,6 +3136,11 @@
    "url": "/people/hanson-seko-lerena/"
   },
   {
+   "name": "Harriet Lanham",
+   "aliases": [],
+   "url": "/people/harriet-lanham/"
+  },
+  {
    "name": "Harriet Reynolds",
    "aliases": [],
    "url": "/people/harriet-reynolds/"
@@ -3162,6 +3182,11 @@
    "name": "Henry Dalling",
    "aliases": [],
    "url": "/people/henry-dalling/"
+  },
+  {
+   "name": "Henry Taylor",
+   "aliases": [],
+   "url": "/people/henry-taylor/"
   },
   {
    "name": "Hercilia Pelaez",
@@ -3474,9 +3499,9 @@
    "url": "/people/james-cutland/"
   },
   {
-   "name": "James Taylor",
+   "name": "James Tayler",
    "aliases": [],
-   "url": "/people/james-taylor/"
+   "url": "/people/james-taylor-3/"
   },
   {
    "name": "Jane Brayley",
@@ -4736,6 +4761,13 @@
    "url": "/people/luisa-meson/"
   },
   {
+   "name": "Lydia Brows",
+   "aliases": [
+    "Lydia Taylor"
+   ],
+   "url": "/people/lydia-brows/"
+  },
+  {
    "name": "Mabel Isabella Brayley",
    "aliases": [],
    "url": "/people/mabel-isabella-brayley/"
@@ -5621,6 +5653,13 @@
     "María Socorro Fernández Lerena"
    ],
    "url": "/people/maria-socorro-fernandez-lerena/"
+  },
+  {
+   "name": "Maria Taylor",
+   "aliases": [
+    "María Taylor"
+   ],
+   "url": "/people/maria-taylor/"
   },
   {
    "name": "Maria Teresa Lerena Sena",
@@ -6834,6 +6873,13 @@
     "Susana Avelina Canale"
    ],
    "url": "/people/susana-avelina-canale-lerena/"
+  },
+  {
+   "name": "Susanna Carver",
+   "aliases": [
+    "Susannah Carver"
+   ],
+   "url": "/people/susanna-carver/"
   },
   {
    "name": "Telesforo Lenguas",
@@ -8118,6 +8164,14 @@
    ]
   },
   {
+   "name": "James Taylor",
+   "url": "/people/?q=James%20Taylor",
+   "bearers": [
+    "/people/james-taylor-2/",
+    "/people/james-taylor/"
+   ]
+  },
+  {
    "name": "Jeffrey Lerena",
    "url": "/people/?q=Jeffrey%20Lerena",
    "bearers": [
@@ -8154,6 +8208,15 @@
    "bearers": [
     "/people/john-reed-2/",
     "/people/john-reed/"
+   ]
+  },
+  {
+   "name": "John Taylor",
+   "url": "/people/?q=John%20Taylor",
+   "bearers": [
+    "/people/john-taylor-2/",
+    "/people/john-taylor-3/",
+    "/people/john-taylor/"
    ]
   },
   {
@@ -9462,6 +9525,14 @@
    ]
   },
   {
+   "name": "Susanna Taylor",
+   "url": "/people/?q=Susanna%20Taylor",
+   "bearers": [
+    "/people/susanna-taylor-2/",
+    "/people/susanna-taylor/"
+   ]
+  },
+  {
    "name": "Sytefano Larena",
    "url": "/people/?q=Sytefano%20Larena",
    "bearers": [
@@ -9546,6 +9617,7 @@
    "url": "/people/?q=William%20Taylor",
    "bearers": [
     "/people/william-taylor-2/",
+    "/people/william-taylor-3/",
     "/people/william-taylor/"
    ]
   },

@@ -1174,5 +1174,23 @@
   "iso": "GB",
   "atlas_id": null,
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Bedingfield, Suffolk": {
+  "name": "Bedingfield",
+  "lat": 52.31,
+  "lon": 1.21,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Pulham, Norfolk": {
+  "name": "Pulham",
+  "lat": 52.42,
+  "lon": 1.23,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }

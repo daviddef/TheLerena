@@ -11233,5 +11233,117 @@
   "last_attested_alive": "1897",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+  "born_est": "1747c",
+  "last_attested_alive": "1747c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+  "born_est": "1754c",
+  "last_attested_alive": "1754c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+  "born_est": "1776-01-07",
+  "last_attested_alive": "1776-01-07",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+  "born_est": "1778-08-30",
+  "last_attested_alive": "1778-08-30",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+  "born_est": "1781-01-05",
+  "last_attested_alive": "1781-01-05",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+  "born_est": "1784-11-05",
+  "last_attested_alive": "1784-11-05",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+  "born_est": "1787-09-20",
+  "last_attested_alive": "1787-09-20",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+  "born_est": "1794-12-05",
+  "last_attested_alive": "1794-12-05",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+  "born_est": "1778c",
+  "last_attested_alive": "1778c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+  "born_est": "1802",
+  "last_attested_alive": "1802",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+  "born_est": "1806",
+  "last_attested_alive": "1806",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+  "born_est": "1810",
+  "last_attested_alive": "1810",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+  "born_est": "1812",
+  "last_attested_alive": "1812",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+  "born_est": "1815",
+  "last_attested_alive": "1815",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+  "born_est": "1817",
+  "last_attested_alive": "1817",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+  "born_est": "1798c",
+  "last_attested_alive": "1798c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  }
 ]

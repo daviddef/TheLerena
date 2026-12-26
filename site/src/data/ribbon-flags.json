@@ -960,6 +960,43 @@
     {
      "kind": "today",
      "line": "from",
+     "place": "Suffolk",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "from Suffolk: the United Kingdom today",
+     "grade": "doc"
+    },
+    {
+     "kind": "today",
+     "line": "spouse",
+     "place": "Suffolk",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "spouse of Suffolk: the United Kingdom today",
+     "grade": "doc"
+    }
+   ],
+   [
+    {
+     "kind": "today",
+     "line": "from",
+     "place": "Worlingworth, Suffolk",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "from Worlingworth, Suffolk: the United Kingdom today",
+     "grade": "doc"
+    }
+   ],
+   [
+    {
+     "kind": "today",
+     "line": "from",
      "place": "Worlingworth, Suffolk",
      "svg": "uk-flags--era-1922.svg",
      "flag": "uk-flags--era-1922",

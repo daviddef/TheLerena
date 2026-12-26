@@ -109170,7 +109170,7 @@
   "source": "Worlingworth marriage 8 March 1824, FamilySearch England Marriages index (names, date and place only); William Taylor's baptism 12 March 1826 (father James, labourer; mother Harriet) and his marriage record of 26 January 1870, which names his parents as James and Harriet (Reynolds) - Findmypast, tier A for the names; Suffolk Baptism Index XAUTO/FHS/SUFFOLK/BAP/00624657 for the CANDIDATE baptism of 27 August 1804 (tier A for the entry, the tie not made)",
   "status": "unplaced",
   "statusRaw": "UNPLACED",
-  "note": "WILLIAM TAYLOR'S FATHER, and until 26 December 2026 he was a line in data/taylor-line.tsv and a paragraph in William's note and no person. Named as father on the baptism of William (Worlingworth, 12 March 1826), on the baptism and burial of the infant William of 1824-25, and on William's marriage record of 26 January 1870 (tier A). Married HARRIET REYNOLDS at Worlingworth on 8 March 1824 (tier A, index). HIS OWN BIRTH IS NOT ESTABLISHED: a James baptised at Worlingworth on 27 August 1804 (born 21 August), son of James and Lydia ('late Brows'), would be 19 at the wedding and is the only James of the right age baptised there, so he is a CANDIDATE only (tier B- at most: no record ties that boy to Harriet or to William); his father's baptism is open among six (see data/taylor-line.tsv and the Taylor page), so this row names no parent and no James Sr, Lydia or Edmund is entered as a person here. A widower of the name at Worlingworth in 1851 and 1861 and at Scole in 1871, and a death of a James Taylor aged 73 at Hoxne in the last quarter of 1873, are candidates for him whose ages (40, 55, 68, 73) do not agree: tier C, not entered. No second marriage is found (the member tree's Laura Collins has no record behind her). Two of the three candidate readings of his life are in no register page; the registers at Suffolk Archives are the road.",
+  "note": "WILLIAM TAYLOR'S FATHER, and until 26 December 2026 he was a line in data/taylor-line.tsv and a paragraph in William's note and no person. Named as father on the baptism of William (Worlingworth, 12 March 1826), on the baptism and burial of the infant William of 1824-25, and on William's marriage record of 26 January 1870 (tier A). Married HARRIET REYNOLDS at Worlingworth on 8 March 1824 (tier A, index). HIS OWN BIRTH IS NOT ESTABLISHED: a James baptised at Worlingworth on 27 August 1804 (born 21 August), son of James and Lydia ('late Brows'), would be 19 at the wedding and is the only James of the right age baptised there, so he is a CANDIDATE only (tier B- at most: no record ties that boy to Harriet or to William); his father's baptism is open among six (see data/taylor-line.tsv and the Taylor page), so this row names no parent and no James Sr, Lydia or Edmund is entered as a person here. A widower of the name at Worlingworth in 1851 and 1861 and at Scole in 1871, and a death of a James Taylor aged 73 at Hoxne in the last quarter of 1873, are candidates for him whose ages (40, 55, 68, 73) do not agree: tier C, not entered. No second marriage is found (the member tree's Laura Collins has no record behind her). Two of the three candidate readings of his life are in no register page; the registers at Suffolk Archives are the road. UPDATE 26 December 2026 (David: \"add and mark them probable\"): the sentence above that this row names no parent and that no James Sr, Lydia or Edmund is entered as a person here NO LONGER HOLDS. He is now linked, PROBABLE (tier B), as the son of James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth) and Lydia BROWS, through the baptism of 27 August 1804, which names James and Lydia ('late BROWS'); the tie of this groom of 1824 to that boy remains a CANDIDATE, not proved, and identification is not a merge. His brothers and sisters are the children of that couple baptised at Worlingworth in 1802-1817, each entered as PROBABLE.",
   "place": "Northam, Devon",
   "placeSlug": "northam-devon",
   "surname": "TAYLOR",
@@ -109179,8 +109179,20 @@
   "noLink": "FamilySearch index — ark not recorded for this entry",
   "living": false,
   "gen": null,
-  "father": null,
-  "mother": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B): the Worlingworth baptism of 27 August 1804 names James and Lydia ('late BROWS', tier A for the entry); that the man who married Harriet Reynolds in 1824 is that boy is a CANDIDATE tie, not proved (the boy would be 19; a widower James, 40, is in the parents' house in 1851); identification is not a merge",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B): the Worlingworth baptism of 27 August 1804 names James and Lydia ('late BROWS', tier A for the entry); that the man who married Harriet Reynolds in 1824 is that boy is a CANDIDATE tie, not proved (the boy would be 19; a widower James, 40, is in the parents' house in 1851); identification is not a merge",
+   "note": ""
+  },
   "spouses": [
    {
     "name": "Harriet REYNOLDS (m. James Taylor 1824)",
@@ -109206,12 +109218,49 @@
     "note": "Baptism of 23 January 1825: a son of James and Harriet, Worlingworth"
    }
   ],
-  "siblings": [],
+  "siblings": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "register"
+   }
+  ],
   "isLine": false,
   "aliasOf": null,
   "godparents": [],
   "godchildren": [],
-  "relTotal": 3,
+  "relTotal": 5,
   "relRegister": 3,
   "relTree": 0,
   "evidence": [
@@ -109220,6 +109269,12 @@
     "source": "England Marriages 1538-1973; Suffolk Baptisms (Findmypast (link only))",
     "ark": "",
     "readOn": "2026-12-23"
+   },
+   {
+    "says": "Linked on 26 December 2026, PROBABLE (tier B), as the son of James Taylor (baptised 1784) and Lydia Brows: the Worlingworth baptism of 27 August 1804 names James and Lydia, 'late BROWS' (XAUTO/FHS/SUFFOLK/BAP/00624657, tier A for the entry); the tie of this man to that boy is a CANDIDATE, not proved (he would be 19 at the wedding of 1824, and a widower James, 40, a labourer, is in the parents' house at Shop Street in 1851, GBC/1851/0008263339, tier A for the return, not tied). Identification is not a merge.",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
    }
   ],
   "noindex": false
@@ -114222,6 +114277,1522 @@
   "relRegister": 1,
   "relTree": 0,
   "evidence": [],
+  "noindex": false
+ },
+ {
+  "slug": "john-taylor",
+  "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+  "born": "1747c",
+  "died": "",
+  "birthplace": "Suffolk",
+  "nationality": "English",
+  "occupation": "Thatcher",
+  "where": "Northam, Devon",
+  "source": "Sibton St Peter marriage of 1 March 1775, Suffolk Marriage Index (Findmypast XAUTO/FHS/SUFFOLK/MAR/00068968/1) and the marriage licence of 28 February 1775 (Findmypast GBPRS/LICENCE/MAR/0027366/1), both opened, tier A: John Taylor, widower, 25, thatcher, of Worlingworth; Worlingworth baptisms of 1776-1794 naming John and Susanna (list rows; XAUTO/FHS/SUFFOLK/BAP/00624622, /00623882, /00624035, /00625674 opened); National Burial Index, Worlingworth, 7 April 1817 aged 70 (BMD/NBI/14239792, transcript opened) - the entries tier A, the burial-to-marriage tie PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the John Taylor buried at Worlingworth on 7 April 1817, aged 70 (born about 1747), is the thatcher who married Susannah Carver in 1775 and the father named in the Worlingworth baptisms of 1776-1794 is a tie by forename, parish and age, not proved: the burial row names no wife, and the age is the clerk's. TIER A for the records read: the Suffolk Marriage Index row for Sibton St Peter on 1 March 1775 (a widower) and the licence of 28 February 1775 (John Taylor 25, widower, thatcher, of Worlingworth; the bride indexed Carrier, 21, a spinster of Sibton), both opened; and the six baptism entries of 1776-1794 (a son John, daughters Susanna and Ann, two sons James and a second daughter Susanna), father John and mother Susan or Susanna in each. THE FIRST MARRIAGE: a John Taylor married Elizabeth Johnson at Worlingworth on 8 December 1767 and an Elizabeth Taylor was buried there on 23 February 1768, four days before a boy James was baptised to John and Elizabeth; the tie of that husband to the widower of 1775 is probable only and the first wife is not entered. HIS OWN BIRTH: no John Taylor was baptised at or beside Worlingworth in 1746-48 in the index of England births and baptisms, and the Suffolk Baptism Index begins in 1754, so its silence before then is void; nothing names his parents. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   {
+    "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+    "dates": "1754c–",
+    "slug": "susanna-carver",
+    "via": "PROBABLE (tier B): Sibton St Peter, 1 March 1775 (Suffolk Marriage Index; licence of 28 February 1775, tier A); that the John and Susanna of the Worlingworth baptisms are this couple is by forenames and parish",
+    "note": ""
+   }
+  ],
+  "children": [
+   {
+    "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "ann-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-3",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish; this entry also writes the mother's maiden name, 'late CARVER'",
+    "note": ""
+   },
+   {
+    "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   }
+  ],
+  "siblings": [],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 7,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Marriage at Sibton St Peter on 1 March 1775 (Suffolk Marriage Index XAUTO/FHS/SUFFOLK/MAR/00068968/1) and the licence of 28 February 1775 (GBPRS/LICENCE/MAR/0027366/1): John Taylor, widower, 25, thatcher, of Worlingworth, to Susannah Carver (indexed Carrier), 21, spinster, of Sibton (tier A, both opened). Burial at Worlingworth on 7 April 1817, aged 70 (National Burial Index BMD/NBI/14239792, opened): the tie of this burial to the thatcher is PROBABLE (tier B).",
+    "source": "Suffolk Marriage Index; Britain, Marriage Licences; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "susanna-carver",
+  "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+  "born": "1754c",
+  "died": "",
+  "birthplace": "Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Sibton St Peter marriage of 1 March 1775, Suffolk Marriage Index (XAUTO/FHS/SUFFOLK/MAR/00068968/1) and marriage licence of 28 February 1775 (GBPRS/LICENCE/MAR/0027366/1), both opened, tier A; baptism entry of 5 November 1784 at Worlingworth naming the mother, note 'late CARVER' (Suffolk Baptism Index XAUTO/FHS/SUFFOLK/BAP/00624622, opened, tier A for the entry)",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the Susan or Susanna named as mother in the six Worlingworth baptisms of 1776-1794 is this Susannah Carver of Sibton who married the thatcher John Taylor in 1775 is a tie by forename and parish, not proved - except for the one entry (5 November 1784) whose note writes her maiden name, 'late CARVER' (tier A for the entry), which agrees with the Suffolk index and with the licence (where the name is indexed Carrier). TIER A: the marriage of 1 March 1775 at Sibton and the licence of the day before (she 21, a spinster, of Sibton, so born about 1754). HER BAPTISM is not found: a girl Susannah Carver baptised at Thorington in 1750 (England births and baptisms R_952211808, opened from a list) is a candidate only and is NOT tied (four years older than the licence allows). No burial or death is found for her: the Susan Taylor aged 87 buried at Worlingworth in 1827 is too old to be this woman and is probably the wife of another Taylor (not tied). Her birthplace is therefore entered as the county only; Sibton is her residence in 1775. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "CARVER",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   {
+    "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+    "dates": "1747c–1817",
+    "slug": "john-taylor",
+    "via": "PROBABLE (tier B): Sibton St Peter, 1 March 1775 (Suffolk Marriage Index; licence of 28 February 1775, tier A); that the John and Susanna of the Worlingworth baptisms are this couple is by forenames and parish",
+    "note": ""
+   }
+  ],
+  "children": [
+   {
+    "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "ann-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-3",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish; this entry also writes the mother's maiden name, 'late CARVER'",
+    "note": ""
+   },
+   {
+    "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-2",
+    "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+    "note": ""
+   }
+  ],
+  "siblings": [],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 7,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Her marriage to John Taylor at Sibton St Peter on 1 March 1775 and the licence of 28 February 1775 (tier A, see John Taylor); and the baptism entry of her son James at Worlingworth on 5 November 1784 with the note 'late CARVER' (XAUTO/FHS/SUFFOLK/BAP/00624622, tier A for the entry). Her baptism is not found; a girl Susannah Carver baptised at Thorington in 1750 (R_952211808) is a candidate only.",
+    "source": "Suffolk Marriage Index; Suffolk Baptism Index; England Births and Baptisms (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "john-taylor-2",
+  "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+  "born": "1776-01-07",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 7 January 1776, entry 14/25, Suffolk Baptism Index (Findmypast, read from a result list; the record id was not captured) - tier A for the entry; the parents' tie to the thatcher and Susannah Carver PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth on 7 January 1776 (entry 14/25), son of John and Susan Taylor (the first child, eleven months after the marriage of 1775: the index entry names the forenames only, so that these parents are the thatcher John Taylor and Susannah Carver is probable, not proved). TIER A for the entry, read from a result list; its record id was not captured. Nothing is known of his life after the baptism: no burial of a boy of the name is found, and a John Taylor buried at Worlingworth in 1817 aged 70 is the FATHER (born about 1747), not this son. A John Taylor of Worlingworth born about 1821 and another born in 1818 and buried in 1883 are different men and are not tied. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+   "dates": "1747c–1817",
+   "slug": "john-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "mother": {
+   "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+   "dates": "1754c–",
+   "slug": "susanna-carver",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "ann-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-2",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth on 7 January 1776 (entry 14/25): John, son of John and Susan Taylor (Suffolk Baptism Index list row, tier A for the entry as read; the record id was not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "susanna-taylor",
+  "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+  "born": "1778-08-30",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 30 August 1778, entry 15/23, Suffolk Baptism Index (Findmypast, read from a result list; record id not captured) - tier A for the entry; Worlingworth marriage index row, Susan Taylor to James Emmerson, 22 January 1817 (XAUTO/FHS/SUFFOLK/MAR/00016345/2) - a CANDIDATE tie only, not entered",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth on 30 August 1778 (entry 15/23), daughter of John and Susan Taylor; the parents are the thatcher and Susannah Carver only by forename and parish. A second Susanna was baptised to the same parents in 1794, which suggests (an inference, not a record) that this first girl had died by then; no burial of her is found. A Susan Taylor who married James Emmerson at Worlingworth on 22 January 1817 would be 38, the right age, but the index gives no age or parents, so she is a candidate only and the marriage is not entered here. TIER A for the baptism entry, read from a list. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+   "dates": "1747c–1817",
+   "slug": "john-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "mother": {
+   "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+   "dates": "1754c–",
+   "slug": "susanna-carver",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "ann-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-2",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth on 30 August 1778 (entry 15/23): Susanna, daughter of John and Susan Taylor (Suffolk Baptism Index list row, tier A for the entry as read; the record id was not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "james-taylor-2",
+  "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+  "born": "1781-01-05",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 5 January 1781, entry 16/24, Suffolk Baptism Index (Findmypast XAUTO/FHS/SUFFOLK/BAP/00623882, opened) and National Burial Index, 23 March 1781, an infant, indexed 'James Tayler' (BMD/NBI/14239483, opened) - both tier A; the parents' tie to the thatcher and Susannah Carver PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth on 5 January 1781 (entry 16/24), son of John and Susan Taylor, and buried there on 23 March 1781 as an infant, indexed 'Tayler' (both entries opened, tier A). The parents are the thatcher and Susannah Carver by forename and parish only. He is the FIRST James of the family: the James baptised on 5 November 1784 to the same forenames is the second of the name, given again after this boy was buried; so the burial of 1781 does not belong to the man of 1784. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+   "dates": "1747c–1817",
+   "slug": "john-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "mother": {
+   "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+   "dates": "1754c–",
+   "slug": "susanna-carver",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "ann-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-2",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth on 5 January 1781 (entry 16/24, XAUTO/FHS/SUFFOLK/BAP/00623882) and burial there on 23 March 1781, an infant, indexed James Tayler (BMD/NBI/14239483): both opened, tier A. He is the first James of the family; the James of 1784 is the second.",
+    "source": "Suffolk Baptism Index; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "james-taylor-3",
+  "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+  "born": "1784-11-05",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "Pauper (1851 census)",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 5 November 1784, entry 22/1, Suffolk Baptism Index (Findmypast XAUTO/FHS/SUFFOLK/BAP/00624622, opened; note 'bn 5 Nov', mother 'late CARVER'); South Elmham St James marriage of December 1801 to Lydia Brows (Suffolk Marriage Index GBPRS/SUFFOLK/FHS/MAR/034291/2, 2 December; England Marriages R_858206920, 28 December - both opened); 1841 census, Swan Inn, Worlingworth (GBC/1841/0002008564); 1851 census, Shop Street, Worlingworth, pauper, born Worlingworth (GBC/1851/0008263337; HO107 piece 1796 folio 393 page 15 schedule 62); National Burial Index, Worlingworth, 4 November 1854, aged 70, indexed 'James Tayler' (BMD/NBI/14240263, opened) - the records tier A, the ties between them PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the James Taylor baptised at Worlingworth on 5 November 1784 (a son of John and Susanna, mother's maiden name Carver) is the James Taylor who married Lydia Brows at South Elmham in December 1801, lived at the Swan Inn in 1841 and as a pauper in Shop Street in 1851 (born Worlingworth), and was buried at Worlingworth on 4 November 1854 aged 70 (indexed Tayler), rests on the place, the age at burial (exactly 70 years after the baptism) and the 1851 birthplace, not on any record that names his parents or his wife with him. The clerk's age may be understated: a boy of 1784 was 17 at the wedding of 1801, to a woman of about 24, which is possible but unusual; the other baptisms of the name (Worlingworth 1768, Mendham 1779, Horham 1780, South Elmham 1781) are not entered. TIER A for each record read: the baptism entry, the two marriage index rows (names, parish and year only; the two indexes disagree on the day, 2 or 28 December, and no age, parents or witnesses are given), the returns of 1841 (aged 55) and 1851 (aged 65, a pauper, with his wife and a son James, widower, 40), and the burial row (it names no wife; a death of the name was registered at Hoxne in the December quarter of 1854, volume 4A page 349, with no age). The earlier nil that no James Taylor was buried at Worlingworth after 1790 was a spelling miss: the clerk wrote Tayler. His father is the thatcher John Taylor, probably; the first James of the family was buried an infant in 1781. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+   "dates": "1747c–1817",
+   "slug": "john-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish; this entry also writes the mother's maiden name, 'late CARVER'",
+   "note": ""
+  },
+  "mother": {
+   "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+   "dates": "1754c–",
+   "slug": "susanna-carver",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish; this entry also writes the mother's maiden name, 'late CARVER'",
+   "note": ""
+  },
+  "spouses": [
+   {
+    "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+    "dates": "1778c–1858",
+    "slug": "lydia-brows",
+    "via": "PROBABLE (tier B): South Elmham St James, December 1801 (Suffolk Marriage Index, 2 December; England Marriages, 28 December; tier A for the names, parish and year); that the groom is the man baptised in 1784 is a tie by place and age, not proved",
+    "note": ""
+   }
+  ],
+  "children": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "PROBABLE (tier B): the Worlingworth baptism of 27 August 1804 names James and Lydia ('late BROWS', tier A for the entry); that the man who married Harriet Reynolds in 1824 is that boy is a CANDIDATE tie, not proved (the boy would be 19; a widower James, 40, is in the parents' house in 1851); identification is not a merge",
+    "note": ""
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   }
+  ],
+  "siblings": [
+   {
+    "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "ann-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-2",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 10,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth St Mary on 5 November 1784 (entry 22/1): James, son of John and Susanna Taylor, born 5 November, the mother's note 'late CARVER' (XAUTO/FHS/SUFFOLK/BAP/00624622, tier A for the entry). The only James Taylor baptised at Worlingworth in 1772-88. That this boy is the husband of Lydia Brows is PROBABLE (tier B), not proved.",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "Marriage to Lydia Brows at South Elmham St James in December 1801: Suffolk Marriage Index GBPRS/SUFFOLK/FHS/MAR/034291/2 (2 December) and England Marriages R_858206920 (28 December) (tier A for the names, parish and year; the two indexes disagree on the day; no ages, parents or witnesses; the register page was not seen).",
+    "source": "Suffolk Marriage Index; England Marriages 1538-1973 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "The returns of 1841 and 1851 (tier A, transcripts opened): at the Swan Inn, Worlingworth, in 1841, James and Lydia Taylor both aged 55, born Suffolk (GBC/1841/0002008564, HO107 piece 1026 book 13 folio 10 page 12 schedule 1432); in Shop Street in 1851, James, head, 65, pauper, born Worlingworth, Lydia, wife, 74, born Pulham St Mary, Norfolk, and a son James, widower, 40, agricultural labourer (GBC/1851/0008263337, /0008263338 and /0008263339; HO107 piece 1796 folio 393 page 15 schedule 62).",
+    "source": "1841 and 1851 England censuses (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "Burial at Worlingworth St Mary on 4 November 1854: James Tayler, aged 70, born 1784 (National Burial Index BMD/NBI/14240263, transcript opened, tier A for the row; the tie to the husband of Lydia is PROBABLE, tier B). Found by the wildcard tayl*: the earlier nil used the spelling Taylor. A death of a James Taylor was registered at Hoxne in the December quarter of 1854, volume 4A page 349, with no age.",
+    "source": "National Burial Index for England and Wales (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "ann-taylor",
+  "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+  "born": "1787-09-20",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 20 September 1787, entry 27/6, Suffolk Baptism Index (Findmypast XAUTO/FHS/SUFFOLK/BAP/00624035, opened) - tier A for the entry; the parents' tie to the thatcher and Susannah Carver PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth on 20 September 1787 (entry 27/6), daughter of John and Susan Taylor (tier A for the entry, opened); the parents are the thatcher and Susannah Carver by forename and parish only. Nothing is known of her life after the baptism: no marriage or burial is tied to her. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+   "dates": "1747c–1817",
+   "slug": "john-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "mother": {
+   "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+   "dates": "1754c–",
+   "slug": "susanna-carver",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor-2",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth on 20 September 1787 (entry 27/6): Ann, daughter of John and Susan Taylor (XAUTO/FHS/SUFFOLK/BAP/00624035, opened, tier A for the entry).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "susanna-taylor-2",
+  "name": "Susanna TAYLOR (bapt. 1794; daughter of John and Susanna, Worlingworth)",
+  "born": "1794-12-05",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 5 December 1794, entry 40/5, Suffolk Baptism Index (Findmypast XAUTO/FHS/SUFFOLK/BAP/00625674, opened) - tier A for the entry; the parents' tie to the thatcher and Susannah Carver PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth on 5 December 1794 (entry 40/5), daughter of John and Susanna Taylor (tier A for the entry, opened); the parents are the thatcher and Susannah Carver by forename and parish only. The National Burial Index holds an infant Susanna Taylor at Worlingworth in 1794 and another in 1795 (rows not opened), so she may have been buried in infancy or the second is another child; not decided. The name repeats the Susanna baptised in 1778 (see that row). Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "John TAYLOR (c.1747-1817; thatcher; m. Susanna Carver 1775; Worlingworth)",
+   "dates": "1747c–1817",
+   "slug": "john-taylor",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "mother": {
+   "name": "Susanna CARVER (b. c.1754; m. John Taylor 1775; Sibton)",
+   "dates": "1754c–",
+   "slug": "susanna-carver",
+   "via": "PROBABLE (tier B): Worlingworth baptism entry names John and Susan(na) Taylor (tier A for the entry); that they are the thatcher John Taylor and Susannah Carver of 1775 is by forename and parish",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Ann TAYLOR (bapt. 1787; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "ann-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1781, infant; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "",
+    "slug": "james-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1776; son of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-2",
+    "via": "register"
+   },
+   {
+    "name": "Susanna TAYLOR (bapt. 1778; daughter of John and Susanna, Worlingworth)",
+    "dates": "",
+    "slug": "susanna-taylor",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth on 5 December 1794 (entry 40/5): Susanna, daughter of John and Susanna Taylor (XAUTO/FHS/SUFFOLK/BAP/00625674, opened, tier A for the entry).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "lydia-brows",
+  "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+  "born": "1778c",
+  "died": "",
+  "birthplace": "Pulham, Norfolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "South Elmham St James marriage of December 1801 to James Taylor, written Brows (Suffolk Marriage Index GBPRS/SUFFOLK/FHS/MAR/034291/2 and England Marriages R_858206920, opened); note 'late BROWS' on the baptism of James of 27 August 1804 (XAUTO/FHS/SUFFOLK/BAP/00624657, opened); 1841 census, Swan Inn, Worlingworth (GBC/1841/0002008564); 1851 census, Shop Street, Worlingworth, aged 74, born Pulham St Mary, Norfolk (GBC/1851/0008263338); National Burial Index, Worlingworth, 24 December 1858, aged 80 (BMD/NBI/14240301, opened) and the Hoxne death index, December quarter 1858, volume 4A page 338 - the records tier A, the burial-to-bride tie PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that Lydia Taylor aged 80, buried at Worlingworth on 24 December 1858, is the Lydia Brows who married James Taylor at South Elmham in December 1801 rests on the forename, the parish, the age (about 1778; 74 in 1851, said to be born at Pulham St Mary in Norfolk) and her widowhood (the man probably buried in 1854); the burial row names no husband, and her ages never agree (55 in 1841, 74 in 1851, 80 at burial: clerks'). TIER A for the records read: the marriage (two indexes, no ages or parents), the surname Brows written on the baptism note of 1804 ('late BROWS'), the returns of 1841 and 1851, the burial row and the Hoxne death of the quarter. HER BAPTISM AND PARENTS ARE NOT FOUND: wildcard searches on the surname (bro*, brew*, brow*, brous*, brows*, br*s) with her forename over 1767-87 in the Suffolk index and the Norfolk baptisms return nobody of hers, and a couple Browes of Pulham who baptised a daughter of her forename in 1764 and 1788 are NOT tied (the 1764 girl, once thought buried in 1782, is not shown to be; the 1788 girl would be 13 at the wedding); her parents are not entered. Brows is a real surname of Pulham, Hedenham and Diss, not a misreading of Brown. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "BROWS",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   {
+    "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+    "dates": "1784–1854",
+    "slug": "james-taylor-3",
+    "via": "PROBABLE (tier B): South Elmham St James, December 1801 (Suffolk Marriage Index, 2 December; England Marriages, 28 December; tier A for the names, parish and year); that the groom is the man baptised in 1784 is a tie by place and age, not proved",
+    "note": ""
+   }
+  ],
+  "children": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "PROBABLE (tier B): the Worlingworth baptism of 27 August 1804 names James and Lydia ('late BROWS', tier A for the entry); that the man who married Harriet Reynolds in 1824 is that boy is a CANDIDATE tie, not proved (the boy would be 19; a widower James, 40, is in the parents' house in 1851); identification is not a merge",
+    "note": ""
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+    "note": ""
+   }
+  ],
+  "siblings": [],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 8,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Marriage to James Taylor at South Elmham St James in December 1801, the bride written Brows (GBPRS/SUFFOLK/FHS/MAR/034291/2; R_858206920; tier A for the names, parish and year); and the surname Brows again on the baptism note of her son James of 27 August 1804, 'late BROWS' (XAUTO/FHS/SUFFOLK/BAP/00624657, tier A for the entry).",
+    "source": "Suffolk Marriage Index; England Marriages; Suffolk Baptism Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "The 1851 return (GBC/1851/0008263338, Shop Street, Worlingworth): Lydia Taylor, wife, 74, born Pulham St Mary, Norfolk (tier A for the return). Burial at Worlingworth on 24 December 1858: Lydia Taylor, aged 80, born 1778 (BMD/NBI/14240301, transcript opened, tier A for the row; the tie to this bride is PROBABLE, tier B); the Hoxne death of the December quarter of 1858, volume 4A page 338, agrees.",
+    "source": "1851 England census; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "charlotte-taylor",
+  "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+  "born": "1802",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1802, Suffolk Baptism Index (Findmypast, read from a result list of the Worlingworth Taylor baptisms 1794-1818; day and record id not captured) - tier B (list row); the parents' tie to James Taylor and Lydia Brows PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1802, a daughter of James and Lydia Taylor (index list row, read from a result list; its day and record id were not captured). That these parents are the James Taylor baptised in 1784 and Lydia Brows rests on the forenames, the year after the marriage of December 1801 and the fact that this is the only James-and-Lydia family at Worlingworth; the same couple's son James, baptised in 1804, has the note 'late BROWS' on his entry (tier A for that entry). Nothing is known of her life after the baptism: by 1841 the couple's children had left home or died, and no marriage or burial is tied to her. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1802, a daughter of James and Lydia Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1794-1818; tier B: a list row, the day and record id not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "edmund-taylor",
+  "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+  "born": "1806",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "Agricultural labourer (pauper, 1851)",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1806, Suffolk Baptism Index (Findmypast, list row; day and record id not captured) - tier B; marriage to Harriet Lanham at Worlingworth on 13 February 1828 (Findmypast GBPRS/M/215036135/1 and Suffolk Marriage Index, opened, tier A); 1841 census (GBC/1841/0002008739, aged 35) and 1851 census, Green, Worlingworth (GBC/1851/0008263454, aged 46, pauper agricultural labourer, born Worlingworth), tier A; National Burial Index, Worlingworth, 11 June 1853, aged 52 (BMD/NBI/14240251, opened, tier A) - the baptism-to-marriage tie PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the Edmund Taylor who married Harriet Lanham at Worlingworth on 13 February 1828, was a pauper agricultural labourer there in 1851 (aged 46, born Worlingworth) and was buried on 11 June 1853 aged 52 is the boy baptised at Worlingworth in 1806 to James and Lydia Taylor is a tie by name, parish and year: the only Edmund of the family baptised there, and the census ages (35 in 1841, 46 in 1851) point to 1805-06; the burial age of 52 does not agree and is the clerk's. TIER A for the records read: the marriage (three months after the burial of James's wife Harriet Reynolds in November 1827, so the two Harriets are different women), the returns of 1841 and 1851 (with Harriet, born Bedingfield, and the children Hannah and Louisa in 1851), and the burial row. Their children baptised at Worlingworth are Matilda (1829), William (1831), Maria (1833), Henry (1835), Hannah (1839) and Louisa (1842), from index list rows; they are NOT entered. The widow Harriet is entered separately. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "spouses": [
+   {
+    "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+    "dates": "1798c–1884",
+    "slug": "harriet-lanham",
+    "via": "PROBABLE (tier B): Worlingworth, 13 February 1828 (Suffolk Marriage Index and Findmypast GBPRS/M/215036135/1, tier A); that the baptised boy of 1806 and the widow of 1884 are this couple is by name, place and age",
+    "note": ""
+   }
+  ],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 3,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Marriage to Harriet Lanham at Worlingworth on 13 February 1828 (GBPRS/M/215036135/1 and the Suffolk Marriage Index, opened, tier A). The returns of 1841 (GBC/1841/0002008739, HO107 piece 1026 book 13 folio 20 page 4 schedule 1466, Edmund 35) and 1851 (GBC/1851/0008263454, HO107 piece 1796 folio 396 page 21 schedule 85, Green, Worlingworth: Edmund, head, 46, pauper agricultural labourer, born Worlingworth, with Harriot, 49, born Bedingfield, Hannah and Louisa) (tier A, opened).",
+    "source": "Suffolk Marriage Index; 1841 and 1851 England censuses (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "Baptism at Worlingworth in 1806, a son of James and Lydia Taylor (Suffolk Baptism Index list row, tier B). Burial at Worlingworth on 11 June 1853, aged 52 (National Burial Index BMD/NBI/14240251, transcript opened, tier A for the row; the age is the clerk's, since the baptism and the census age of 46 in 1851 do not agree with it; the tie of the burial to this man is PROBABLE).",
+    "source": "Suffolk Baptism Index; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "william-taylor-3",
+  "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+  "born": "1810",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1810, Suffolk Baptism Index (Findmypast, read from a result list of the Worlingworth Taylor baptisms 1794-1818; day and record id not captured) - tier B (list row); the parents' tie to James Taylor and Lydia Brows PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1810, a son of James and Lydia Taylor (index list row; day and record id not captured); the parents are the James Taylor of 1784 and Lydia Brows by forenames and place only. No later record is tied to him: a William Taylor who married Eliza at Worlingworth in 1829 (six children baptised there in 1832-41) would have been 19 and is not shown to be this boy, so he is not entered. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1810, a son of James and Lydia Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1794-1818; tier B: a list row, the day and record id not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "henry-taylor",
+  "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+  "born": "1812",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "Agricultural labourer",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1812, Suffolk Baptism Index (Findmypast, list row; day and record id not captured) - tier B; Worlingworth marriage index row, Henry Taylor to Frances, 1832 (Suffolk Marriage Index, list row); 1871 census, Worlingworth, ED 18 (GBC/1871/0007448129): head, 58, agricultural labourer, born Worlingworth, with his wife (60, born Saxtead) and a son of 17 - tier A for the return; the tie to the baptism PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the Henry Taylor, agricultural labourer, 58, born at Worlingworth, in the household of 1871 (GBC/1871/0007448129, transcript opened: a wife of 60 born at Saxtead and a son of 17) is the boy baptised there in 1812 to James and Lydia Taylor rests on the forename, the place, the age and the fact that he is the only Henry baptised at Worlingworth in 1805-20; he is probably also the Henry Taylor who married a woman called Frances at Worlingworth in 1832 (an index list row; the act was not read and her maiden name is not known). TIER A for the return of 1871 (the transcript opened); the baptism is a list row. His wife and son are not entered. A third brother of the James of 1804 and of Edmund who lived on at Worlingworth to at least 1871. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1812, a son of James and Lydia Taylor (Suffolk Baptism Index list row, tier B). The return of 1871 (GBC/1871/0007448129, RG10 piece 1741 folio 90 page 2 schedule 6, ED 18, Worlingworth): Henry Taylor, head, 58, agricultural labourer, born Worlingworth, with his wife, 60, born Saxtead, and a son, 17 (tier A for the return, transcript opened; the tie to the baptism is PROBABLE). A Henry Taylor married Frances at Worlingworth in 1832 (Suffolk Marriage Index list row; the act not read).",
+    "source": "Suffolk Baptism Index; 1871 England census (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "maria-taylor",
+  "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+  "born": "1815",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1815, Suffolk Baptism Index (Findmypast, read from a result list; day and record id not captured) - tier B (list row); the parents' tie to James Taylor and Lydia Brows PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1815, a daughter of James and Lydia Taylor (index list row; day and record id not captured); the parents are the James Taylor of 1784 and Lydia Brows by forenames and place only. A Maria Taylor married a William at Worlingworth in 1834 (an index list row, no age or parents), a candidate only; she is not entered as this girl's marriage. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "register"
+   },
+   {
+    "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "john-taylor-3",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1815, a daughter of James and Lydia Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1794-1818; tier B: a list row, the day and record id not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "john-taylor-3",
+  "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
+  "born": "1817",
+  "died": "",
+  "birthplace": "Worlingworth, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth St Mary baptism of 1817, Suffolk Baptism Index (Findmypast, read from a result list; day and record id not captured) - tier B (list row); the parents' tie to James Taylor and Lydia Brows PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): baptised at Worlingworth in 1817, a son of James and Lydia Taylor (index list row; day and record id not captured); the parents are the James Taylor of 1784 and Lydia Brows by forenames and place only. The John Taylor of Worlingworth born about 1818 and buried there in 1883, and the one of about 1821 in the return of 1861, are NOT tied to him (the 1817 boy's age fits neither exactly). The younger Susanna baptised in 1822 to James and Lydia appears in the same list; she is not entered (the mother would have been about 44, so the row is left to be read before it is trusted). Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "TAYLOR",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": {
+   "name": "James TAYLOR (bapt. 1784; m. Lydia Brows 1801; Worlingworth)",
+   "dates": "1784–1854",
+   "slug": "james-taylor-3",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "mother": {
+   "name": "Lydia BROWS (b. c.1778; m. James Taylor 1801; Worlingworth)",
+   "dates": "1778c–1858",
+   "slug": "lydia-brows",
+   "via": "PROBABLE (tier B): Worlingworth baptism index row names James and Lydia Taylor; that they are the James of 1784 and Lydia Brows is by forenames, place and year (the entry of 1804 has the note 'late BROWS', tier A)",
+   "note": ""
+  },
+  "spouses": [],
+  "children": [],
+  "siblings": [
+   {
+    "name": "Charlotte TAYLOR (bapt. 1802; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "charlotte-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "",
+    "slug": "edmund-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "henry-taylor",
+    "via": "register"
+   },
+   {
+    "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+    "dates": "",
+    "slug": "james-taylor",
+    "via": "register"
+   },
+   {
+    "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "maria-taylor",
+    "via": "register"
+   },
+   {
+    "name": "William TAYLOR (bapt. 1810; son of James and Lydia, Worlingworth)",
+    "dates": "",
+    "slug": "william-taylor-3",
+    "via": "register"
+   }
+  ],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 2,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Baptism at Worlingworth in 1817, a son of James and Lydia Taylor (Suffolk Baptism Index, list of the Worlingworth Taylor baptisms 1794-1818; tier B: a list row, the day and record id not captured).",
+    "source": "Suffolk Baptism Index 1538-1911 (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
+  "noindex": false
+ },
+ {
+  "slug": "harriet-lanham",
+  "name": "Harriet LANHAM (b. c.1798; m. Edmund Taylor 1828; Bedingfield and Worlingworth)",
+  "born": "1798c",
+  "died": "",
+  "birthplace": "Bedingfield, Suffolk",
+  "nationality": "English",
+  "occupation": "-",
+  "where": "Northam, Devon",
+  "source": "Worlingworth marriage of 13 February 1828 to Edmund Taylor (Findmypast GBPRS/M/215036135/1 and Suffolk Marriage Index, opened, tier A); 1841, 1851 (GBC/1851/0008263454, aged 49, born Bedingfield), 1861 (GBC/1861/0006743127, widow, 66, Swan Road, Worlingworth), 1871 (GBC/1871/0007448086, widow, 73) and 1881 (GBC/1881/0008597833, widow, 80, Athelington Road) censuses; National Burial Index, Worlingworth, 3 March 1884, aged 86 (BMD/NBI/14240533, opened); England and Wales deaths, March quarter 1884, Hoxne, aged 86 (BMD/D/1884/1/AZ/000346/096) - the records tier A, the tie of the widow to Edmund PROBABLE",
+  "status": "unplaced",
+  "statusRaw": "UNPLACED",
+  "note": "PROBABLE (tier B): that the widow Harriet Taylor, born at Bedingfield, who headed a household at Worlingworth in 1861, 1871 and 1881 and was buried there on 3 March 1884 aged 86 is the Harriet Lanham who married Edmund Taylor in 1828 rests on the birthplace (Bedingfield, as in 1851), the widowhood after Edmund's burial of 1853, her daughters Hannah and Louisa at home with her in 1871, and the only Bedingfield-born Harriet Taylor at Worlingworth; no row names her husband. TIER A for each record read (the 1861, 1871 and 1881 transcripts, the burial row and the Hoxne death of the quarter). Her ages run 49 (1851), 66, 73, 80 and 86: all clerks', so born about 1795-1802. HER BAPTISM AND PARENTS ARE NOT FOUND: not in the Suffolk or England baptism indexes under any l* spelling of the surname with a forename of the shape har*; a Lanham family of Bedingfield baptised girls in 1803-10 but none of her forename, and a girl written Langham baptised at Pakenham in 1801 (opened) is NOT tied (thirty miles from Bedingfield). The two Hoxne deaths of a Harriet Taylor in 1851 and in 1853, once offered as hers, are withdrawn: she was alive in 1861. She is a different woman from Harriet Reynolds, James's wife, buried in 1827. Added to the register on 26 December 2026 as PROBABLE (David, 26 December: \"Yes add and mark them probable\"): every person of this Suffolk chain is marked so, and each tie is stated in this note; none is a merge.",
+  "place": "Northam, Devon",
+  "placeSlug": "northam-devon",
+  "surname": "LANHAM",
+  "ark": "",
+  "sourceUrl": "",
+  "noLink": "FamilySearch index — ark not recorded for this entry",
+  "living": false,
+  "gen": null,
+  "father": null,
+  "mother": null,
+  "spouses": [
+   {
+    "name": "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)",
+    "dates": "1806–1853",
+    "slug": "edmund-taylor",
+    "via": "PROBABLE (tier B): Worlingworth, 13 February 1828 (Suffolk Marriage Index and Findmypast GBPRS/M/215036135/1, tier A); that the baptised boy of 1806 and the widow of 1884 are this couple is by name, place and age",
+    "note": ""
+   }
+  ],
+  "children": [],
+  "siblings": [],
+  "isLine": false,
+  "aliasOf": null,
+  "godparents": [],
+  "godchildren": [],
+  "relTotal": 1,
+  "relRegister": 0,
+  "relTree": 0,
+  "evidence": [
+   {
+    "says": "Marriage to Edmund Taylor at Worlingworth on 13 February 1828 (GBPRS/M/215036135/1; Suffolk Marriage Index; tier A, opened). The return of 1851 (GBC/1851/0008263454): Harriot, wife, 49, born Bedingfield (tier A).",
+    "source": "Suffolk Marriage Index; 1851 England census (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "As Edmund's widow, born Bedingfield (tier A for each transcript, opened): 1861, Swan Road, Worlingworth, Harriet Taylor, head, widow, 66, with a daughter of 23 (GBC/1861/0006743127, RG09 piece 1153 folio 87 page 12 schedule 65); 1871, Harriet, head, 73, with daughters Hannah and Louisa (GBC/1871/0007448086, RG10 piece 1741 folio 85 page 16 schedule 89); 1881, Athelington Road, head, widow, 80, with a daughter, housekeeper (GBC/1881/0008597833, RG11 piece 1859 folio 95 page 6 schedule 456). The tie of the widow to Edmund is PROBABLE (tier B): no row names her husband.",
+    "source": "1861, 1871 and 1881 England censuses (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   },
+   {
+    "says": "Death registered at Hoxne in the March quarter of 1884, Harriet Taylor, aged 86 (BMD/D/1884/1/AZ/000346/096), and burial at Worlingworth St Mary on 3 March 1884, aged 86 (National Burial Index BMD/NBI/14240533, transcript opened): tier A for the rows; the tie to the widow of Edmund is PROBABLE (tier B).",
+    "source": "England and Wales deaths index; National Burial Index (Findmypast (link only))",
+    "ark": "",
+    "readOn": "2026-12-26"
+   }
+  ],
   "noindex": false
  },
  {

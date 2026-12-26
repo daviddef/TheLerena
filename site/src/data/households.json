@@ -1,12 +1,12 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 365,
+  "households": 368,
   "keptBack": 2,
-  "children": 837,
-  "withChildren": 272,
-  "withNone": 93,
-  "marriage": 278,
+  "children": 850,
+  "withChildren": 274,
+  "withNone": 94,
+  "marriage": 281,
   "together": 40,
   "alone": 45,
   "tree": 2,
@@ -2361,6 +2361,15 @@
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil marriage act no. 4 of 17 April 1941, Paso de la Atahona (read at the plate, 2 Nov 2026)."
   },
   {
+   "head": "Edmund TAYLOR",
+   "headHref": "/people/edmund-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Harriet LANHAM",
+   "spouseHref": "/people/harriet-lanham/",
+   "born": "1806"
+  },
+  {
    "head": "Eduardo Avelino ZALDUANDO Lerena",
    "headHref": "/people/eduardo-avelino-zalduando-lerena/",
    "via": "a marriage in the register",
@@ -4200,6 +4209,58 @@
    "note": "<span class=\"hh-lk\">the couple</span>Worlingworth, 8 March 1824 (Findmypast and FamilySearch indexes, tier A)"
   },
   {
+   "head": "James TAYLOR",
+   "headHref": "/people/james-taylor-3/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Charlotte TAYLOR",
+     "href": "/people/charlotte-taylor/",
+     "dates": "b. 1802",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Edmund TAYLOR",
+     "href": "/people/edmund-taylor/",
+     "dates": "b. 1806",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-3/",
+     "dates": "b. 1810",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Henry TAYLOR",
+     "href": "/people/henry-taylor/",
+     "dates": "b. 1812",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Maria TAYLOR",
+     "href": "/people/maria-taylor/",
+     "dates": "b. 1815",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "John TAYLOR",
+     "href": "/people/john-taylor-3/",
+     "dates": "b. 1817",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "James TAYLOR",
+     "href": "/people/james-taylor/",
+     "dates": "",
+     "via": "a marriage in the register"
+    }
+   ],
+   "spouse": "Lydia BROWS",
+   "spouseHref": "/people/lydia-brows/",
+   "born": "1784"
+  },
+  {
    "head": "Jayme QUINTANA",
    "headHref": "/people/jayme-quintana/",
    "via": "a marriage in the register",
@@ -4427,6 +4488,52 @@
    "spouseHref": "/people/catherine-dowdle/",
    "born": "1712",
    "note": "<span class=\"hh-lk\">the couple</span>Braunton, 27 September 1736 (Findmypast GBPRS/DEV2/MAR/35819/1, tier A)"
+  },
+  {
+   "head": "John TAYLOR",
+   "headHref": "/people/john-taylor/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "John TAYLOR",
+     "href": "/people/john-taylor-2/",
+     "dates": "b. 1776",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Susanna TAYLOR",
+     "href": "/people/susanna-taylor/",
+     "dates": "b. 1778",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "James TAYLOR",
+     "href": "/people/james-taylor-2/",
+     "dates": "b. 1781",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "James TAYLOR",
+     "href": "/people/james-taylor-3/",
+     "dates": "b. 1784",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Ann TAYLOR",
+     "href": "/people/ann-taylor/",
+     "dates": "b. 1787",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Susanna TAYLOR",
+     "href": "/people/susanna-taylor-2/",
+     "dates": "b. 1794",
+     "via": "a marriage in the register"
+    }
+   ],
+   "spouse": "Susanna CARVER",
+   "spouseHref": "/people/susanna-carver/",
+   "born": "c. 1747"
   },
   {
    "head": "John Walker BRAILEY",

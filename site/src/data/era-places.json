@@ -16,6 +16,11 @@
    "region": "england"
   },
   "Asturias, Spain": null,
+  "Bedingfield, Suffolk": {
+   "lat": 52.31,
+   "lon": 1.21,
+   "region": "england"
+  },
   "Bermondsey, Surrey": {
    "lat": 51.5,
    "lon": -0.06,
@@ -260,6 +265,11 @@
    "lat": -33.6,
    "lon": -56.85,
    "region": "uruguay"
+  },
+  "Pulham, Norfolk": {
+   "lat": 52.42,
+   "lon": 1.23,
+   "region": "england"
   },
   "Rivera, Uruguay": {
    "lat": -30.9,

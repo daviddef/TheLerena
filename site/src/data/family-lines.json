@@ -732,12 +732,38 @@
    "title": "Taylor",
    "page": "/taylor/",
    "status": "documented",
-   "statusNote": "3 generations, each the child of the one before by a record this archive holds, down to where our line meets it",
+   "statusNote": "5 generations, each the child of the one before by a record this archive holds, down to where our line meets it",
    "span": [
-    1826,
+    1747,
     null
    ],
    "cards": [
+    {
+     "name": "John Taylor",
+     "years": "b. 1747",
+     "origin": "Suffolk",
+     "originGrade": "doc",
+     "spouse": "Susanna Carver",
+     "spouseOrigin": "of Suffolk",
+     "atPlace": "",
+     "atYear": "",
+     "living": false,
+     "person": "john-taylor",
+     "spousePerson": "susanna-carver"
+    },
+    {
+     "name": "James Taylor",
+     "years": "b. 1784",
+     "origin": "Worlingworth, Suffolk",
+     "originGrade": "doc",
+     "spouse": "Lydia Brows",
+     "spouseOrigin": "of Pulham, Norfolk",
+     "atPlace": "",
+     "atYear": "",
+     "living": false,
+     "person": "james-taylor-3",
+     "spousePerson": "lydia-brows"
+    },
     {
      "name": "James Taylor",
      "years": "",
