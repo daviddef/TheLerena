@@ -11419,9 +11419,9 @@
  {
   "name": "Mary Anne CUTLAND (bapt. 1842; daughter of James and Catharine, Instow)",
   "born_est": "1842",
-  "last_attested_alive": "1842",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1846",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "James CUTLAND (bapt. 1845; son of James and Catharine, Instow)",
@@ -11446,10 +11446,10 @@
  },
  {
   "name": "Elizabeth CUTLAND (bapt. 1853; b. c.1836-38; m. Joseph Phillips 1859; daughter of James and Catharine)",
-  "born_est": "1837c",
-  "last_attested_alive": "1837c",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "born_est": "1836c",
+  "last_attested_alive": "1904-Aug-24",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "Catharine CUTLAND (bapt. 1853; daughter of James and Catharine, Worlington)",
@@ -11461,14 +11461,14 @@
  {
   "name": "Agnes CUTLAND (bapt. 1855; daughter of James and Catharine, Instow)",
   "born_est": "1855",
-  "last_attested_alive": "1855",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1873",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "Joseph PHILLIPS (m. Elizabeth Cutland 1859; Instow)",
-  "born_est": "-",
-  "last_attested_alive": "-",
+  "born_est": "1832c",
+  "last_attested_alive": "1832c",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
@@ -11552,9 +11552,9 @@
  {
   "name": "John TAYLOR (b. c.1821; agricultural labourer; Worlingworth; not tied to the chain)",
   "born_est": "1821c",
-  "last_attested_alive": "1821c",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1883",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "Matilda TAYLOR (b. c.1822, Monk Soham; second wife of John Taylor, b. c.1821; Worlingworth)",
@@ -11639,5 +11639,54 @@
   "last_attested_alive": "1812-Nov-01",
   "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
   "tier": "ALIVE AT"
+ },
+ {
+  "name": "John CUTLAND (b. c.1840, Bideford; son of James and Catharine; buried Instow 1893)",
+  "born_est": "1840c",
+  "last_attested_alive": "1893-Dec",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
+ },
+ {
+  "name": "Elizabeth CUTLAND (b. c.1848, Tawstock; wife of James Cutland, bapt. 1845; Westleigh and Fremington)",
+  "born_est": "1848c",
+  "last_attested_alive": "1848c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William MARSHALL (m. Maria Taylor 1834; Worlingworth)",
+  "born_est": "1809c",
+  "last_attested_alive": "1809c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John MARSHALL (b. c.1838, Worlingworth; son of William and Maria)",
+  "born_est": "1838c",
+  "last_attested_alive": "1838c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Phoebe MARSHALL (b. c.1840, Worlingworth; daughter of William and Maria)",
+  "born_est": "1840c",
+  "last_attested_alive": "1840c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Sarah MARSHALL (b. c.1842, Worlingworth; daughter of William and Maria)",
+  "born_est": "1842c",
+  "last_attested_alive": "1842c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Alfred TAYLOR (b. c.1843, Worlingworth; tailor, Ipswich 1881; son of John Taylor, b. c.1821)",
+  "born_est": "1843c",
+  "last_attested_alive": "1843c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  }
 ]
