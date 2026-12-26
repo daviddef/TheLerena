@@ -1,14 +1,14 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 339,
+  "households": 368,
   "keptBack": 2,
-  "children": 783,
-  "withChildren": 253,
-  "withNone": 86,
-  "marriage": 253,
+  "children": 857,
+  "withChildren": 275,
+  "withNone": 93,
+  "marriage": 281,
   "together": 40,
-  "alone": 44,
+  "alone": 45,
   "tree": 2,
   "moreThanTwoParents": 1,
   "carryTheLine": 2
@@ -68,6 +68,16 @@
    ],
    "spouse": "Casimira CHAVARRIA",
    "spouseHref": "/people/casimira-chavarria/"
+  },
+  {
+   "head": "Agnes Walker TAYLOR",
+   "headHref": "/people/agnes-walker-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Alfred Sidney WOOD",
+   "spouseHref": "/people/alfred-sidney-wood/",
+   "born": "1889",
+   "note": "<span class=\"hh-lk\">the couple</span>Married 1918 at Devonport (Findmypast, tier A for the act's index entry)"
   },
   {
    "head": "Albin CHAVEZ",
@@ -176,7 +186,7 @@
     {
      "name": "Vitalino LERENA",
      "href": "/people/vitalino-lerena/",
-     "dates": "d. 1898",
+     "dates": "",
      "via": "parents named together",
      "note": "Flores death act of April 1898, Chamanga (machine transcript, 26 Oct 2026)."
     }
@@ -1042,7 +1052,7 @@
     {
      "name": "Juan Bernardo LERENA Pelaez",
      "href": "/people/juan-bernardo-lerena-pelaez/",
-     "dates": "1871–1908",
+     "dates": "b. 1871",
      "via": "parents named together",
      "note": "Trinidad, Flores. NOT the 1911-dispensation Bernabe - that man's wife is Florinda Cardozo; these two are declared different men in data/_person-pairs.txt."
     },
@@ -1374,6 +1384,16 @@
    "spouseHref": "/people/germana-santiago/",
    "born": "1891",
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil death act no. 92 of 26 August 1957, group image 2587 (read at the plate, 3 November 2026): 'era casado con dona Germana Santiago'."
+  },
+  {
+   "head": "Catharine BRAYLEY",
+   "headHref": "/people/catharine-brayley/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "James CUTLAND",
+   "spouseHref": "/people/james-cutland/",
+   "born": "1812",
+   "note": "<span class=\"hh-lk\">the couple</span>Horwood, 12 February 1837 (tier A for the entry; Catharine's identity with the Westleigh child is tier B)"
   },
   {
    "head": "Cayetano GONZALEZ",
@@ -2341,6 +2361,52 @@
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil marriage act no. 4 of 17 April 1941, Paso de la Atahona (read at the plate, 2 Nov 2026)."
   },
   {
+   "head": "Edmund TAYLOR",
+   "headHref": "/people/edmund-taylor/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Matilda TAYLOR",
+     "href": "/people/matilda-taylor/",
+     "dates": "b. 1829",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-4/",
+     "dates": "b. 1831",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Maria TAYLOR",
+     "href": "/people/maria-taylor-2/",
+     "dates": "b. 1833",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Henry TAYLOR",
+     "href": "/people/henry-taylor-2/",
+     "dates": "b. 1835",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Hannah TAYLOR",
+     "href": "/people/hannah-taylor/",
+     "dates": "b. 1839",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Louisa TAYLOR",
+     "href": "/people/louisa-taylor/",
+     "dates": "b. 1842",
+     "via": "a marriage in the register"
+    }
+   ],
+   "spouse": "Harriet LANHAM",
+   "spouseHref": "/people/harriet-lanham/",
+   "born": "1806"
+  },
+  {
    "head": "Eduardo Avelino ZALDUANDO Lerena",
    "headHref": "/people/eduardo-avelino-zalduando-lerena/",
    "via": "a marriage in the register",
@@ -2772,7 +2838,7 @@
     {
      "name": "Faustino LERENA Barragan",
      "href": "/people/faustino-lerena-barragan/",
-     "dates": "1877–1913",
+     "dates": "1877–1914",
      "via": "a parent on their own",
      "note": "Stated in this person's own register note; wired 21 September 2026. Source: Uruguay Baptisms 1750-1900 / Catholic Church Records 1726-2000 / Civil Registration, read 13 Sep 202"
     },
@@ -3341,6 +3407,33 @@
    "note": "<span class=\"hh-lk\">the couple</span>Parents together of Justiniana and Sixta Lenguas."
   },
   {
+   "head": "George TEMPLE",
+   "headHref": "/people/george-temple/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Georgina TEMPLE",
+     "href": "/people/georgina-temple/",
+     "dates": "1814–1900",
+     "via": "a marriage in the register",
+     "note": "Haddington baptism of 11 September 1814 (indexed under a male forename): a daughter of George Temple and Helen Walker"
+    }
+   ],
+   "spouse": "Helen WALKER",
+   "spouseHref": "/people/helen-walker/",
+   "note": "<span class=\"hh-lk\">the couple</span>Haddington; the date is open (6 January 1813 on one index, 1 May 1814 on another)"
+  },
+  {
+   "head": "Georgina Margaret BRAILEY",
+   "headHref": "/people/georgina-margaret-brailey/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Samuel BAGLOW",
+   "spouseHref": "/people/samuel-baglow/",
+   "born": "1850",
+   "note": "<span class=\"hh-lk\">the couple</span>Bideford, December quarter 1872"
+  },
+  {
    "head": "Gervasio LERENA Echeverry",
    "headHref": "/people/gervasio-lerena-echeverry/",
    "via": "a marriage in the register",
@@ -3550,6 +3643,16 @@
    "note": "<span class=\"hh-lk\">the couple</span>Nuestra Senora del Pilar, Recoleta, Buenos Aires, 19 May 1906; index read."
   },
   {
+   "head": "Gladys Helen TAYLOR",
+   "headHref": "/people/gladys-helen-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "William Henry SELLEY",
+   "spouseHref": "/people/william-henry-selley/",
+   "born": "1900",
+   "note": "<span class=\"hh-lk\">the couple</span>Totnes, June quarter 1921 (Marriage Finder; tier A for the index entry)"
+  },
+  {
    "head": "Gregorio CACERES",
    "headHref": "/people/gregorio-caceres/",
    "via": "a marriage in the register",
@@ -3584,6 +3687,98 @@
    "spouse": "Maria GONZALEZ",
    "spouseHref": "/people/maria-gonzalez/",
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil death act of Anastasia Santa Cruz, 19 Sep 1895 (machine transcript, 28 Oct 2026)."
+  },
+  {
+   "head": "Gregory DOWDAL",
+   "headHref": "/people/gregory-dowdal/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "John DOWDLE",
+     "href": "/people/john-dowdle/",
+     "dates": "b. 1686",
+     "via": "a marriage in the register",
+     "note": "Baptism 29 April 1686, Shirwell: father Gregory Dowdal, mother Edith (tier A)"
+    }
+   ],
+   "spouse": "Edith LARAMY",
+   "spouseHref": "/people/edith-laramy/",
+   "born": "1655",
+   "note": "<span class=\"hh-lk\">the couple</span>Shirwell, 13 November 1680 (England Marriages index R_858943792, tier A)"
+  },
+  {
+   "head": "Gregory REED",
+   "headHref": "/people/gregory-reed/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Eleanor REED",
+     "href": "/people/eleanor-reed/",
+     "dates": "b. 1772",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    },
+    {
+     "name": "Margaret REED",
+     "href": "/people/margaret-reed-2/",
+     "dates": "b. 1774",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    },
+    {
+     "name": "Margaret REED",
+     "href": "/people/margaret-reed/",
+     "dates": "b. 1777",
+     "via": "a marriage in the register",
+     "note": "Baptism 12 January 1777, Braunton: father Gregory, mother Margaret (Findmypast GBPRS/DEV2/BAP/0146570, tier A)"
+    },
+    {
+     "name": "Mary REED",
+     "href": "/people/mary-reed/",
+     "dates": "b. 1778",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    },
+    {
+     "name": "Anne REED",
+     "href": "/people/anne-reed/",
+     "dates": "b. 1781",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    },
+    {
+     "name": "John REED",
+     "href": "/people/john-reed-2/",
+     "dates": "b. 1784",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    },
+    {
+     "name": "George REED",
+     "href": "/people/george-reed/",
+     "dates": "b. 1787",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    },
+    {
+     "name": "Kitty REED",
+     "href": "/people/kitty-reed/",
+     "dates": "b. 1789",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    },
+    {
+     "name": "Gregory REED",
+     "href": "/people/gregory-reed-2/",
+     "dates": "b. 1792",
+     "via": "a marriage in the register",
+     "note": "Braunton baptism: a child of Gregory and Margaret Reed"
+    }
+   ],
+   "spouse": "Margaret WYBOURN",
+   "spouseHref": "/people/margaret-wybourn/",
+   "born": "1746",
+   "note": "<span class=\"hh-lk\">the couple</span>Braunton, 21 November 1771 (banns and marriage, Findmypast GBPRS/M/514017314/1, tier A)"
   },
   {
    "head": "Gualberto LERENA",
@@ -3683,6 +3878,63 @@
    "note": "<span class=\"hh-lk\">the couple</span>Montevideo civil death act no. 91 of 16 July 1900 (ark 3:1:3Q9M-CS2W-HF8W), plate read 8 November 2026"
   },
   {
+   "head": "Henry Albert BURTON",
+   "headHref": "/people/henry-albert-burton/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Albert Edward BURTON",
+     "href": "/people/albert-edward-burton/",
+     "dates": "b. 1902",
+     "via": "a marriage in the register",
+     "note": "Birth registered at Bideford 1902, mother's maiden name Taylor (tier A); probate tie probable"
+    }
+   ],
+   "spouse": "Irene TAYLOR",
+   "spouseHref": "/people/irene-taylor/",
+   "born": "1876",
+   "note": "<span class=\"hh-lk\">the couple</span>Northam, 30 August 1900"
+  },
+  {
+   "head": "Henry DALLING",
+   "headHref": "/people/henry-dalling/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Horace Henry Charles DALLING",
+     "href": "/people/horace-henry-charles-dalling/",
+     "dates": "1901–1916",
+     "via": "a marriage in the register",
+     "note": "Northam baptism register: a child of Henry and Isabella Temple (Findmypast, tier A)"
+    },
+    {
+     "name": "Ronald William James DALLING",
+     "href": "/people/ronald-william-james-dalling/",
+     "dates": "b. 1903",
+     "via": "a marriage in the register",
+     "note": "Northam baptism register: a child of Henry and Isabella Temple (Findmypast, tier A)"
+    },
+    {
+     "name": "Ellen Kathleen Margaret DALLING",
+     "href": "/people/ellen-kathleen-margaret-dalling/",
+     "dates": "b. 1906",
+     "via": "a marriage in the register",
+     "note": "Northam baptism register: a child of Henry and Isabella Temple (Findmypast, tier A)"
+    },
+    {
+     "name": "Archibald Henry DALLING",
+     "href": "/people/archibald-henry-dalling/",
+     "dates": "b. 1908",
+     "via": "a marriage in the register",
+     "note": "Northam baptism register: a child of Henry and Isabella Temple (Findmypast, tier A)"
+    }
+   ],
+   "spouse": "Isabella Temple TAYLOR",
+   "spouseHref": "/people/isabella-temple-taylor/",
+   "born": "1880",
+   "note": "<span class=\"hh-lk\">the couple</span>Northam, 10 September 1900"
+  },
+  {
    "head": "Honorio ALVAREZ",
    "headHref": "/people/honorio-alvarez/",
    "via": "a marriage in the register",
@@ -3708,6 +3960,16 @@
    "note": "<span class=\"hh-lk\">the couple</span>San Eugenio (Artigas) birth act 110 of 2 June 1899, plate read 12 Oct 2026. The child is \"hijo legitimo\" of Honorio Alvarez and Anastasia."
   },
   {
+   "head": "Horace Archibald TAYLOR",
+   "headHref": "/people/horace-archibald-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Mary Jane BRIDGES",
+   "spouseHref": "/people/mary-jane-bridges/",
+   "born": "1872",
+   "note": "<span class=\"hh-lk\">the couple</span>Glasgow, 12 August 1914 (his army file, WO 363)"
+  },
+  {
    "head": "I. M. LERENA Rodriguez",
    "headHref": "/people/i-m-lerena-rodriguez/",
    "via": "a marriage in the register",
@@ -3725,7 +3987,7 @@
     {
      "name": "Sibila LERENA",
      "href": "/people/sibila-lerena/",
-     "dates": "1894–1913",
+     "dates": "b. 1894",
      "via": "a parent on their own",
      "note": "Flores civil birth book 1887-1901 (2 Nov 2026)."
     },
@@ -3960,6 +4222,88 @@
    "note": "<span class=\"hh-lk\">the couple</span>San Jose cathedral marriage entry of 25 May 1895 (read at the plate 4 November 2026)."
   },
   {
+   "head": "James TAYLOR",
+   "headHref": "/people/james-taylor/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-2/",
+     "dates": "b. 1824",
+     "via": "a marriage in the register",
+     "note": "Baptism of 23 January 1825: a son of James and Harriet, Worlingworth"
+    },
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor/",
+     "dates": "b. 1826",
+     "via": "a marriage in the register",
+     "note": "William's baptism of 12 March 1826 names James, labourer, and Harriet; his marriage record of 26 January 1870 names James Taylor as his father"
+    }
+   ],
+   "spouse": "Harriet REYNOLDS",
+   "spouseHref": "/people/harriet-reynolds/",
+   "note": "<span class=\"hh-lk\">the couple</span>Worlingworth, 8 March 1824 (Findmypast and FamilySearch indexes, tier A)"
+  },
+  {
+   "head": "James TAYLOR",
+   "headHref": "/people/james-taylor-3/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Charlotte TAYLOR",
+     "href": "/people/charlotte-taylor/",
+     "dates": "b. 1802",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Edmund TAYLOR",
+     "href": "/people/edmund-taylor/",
+     "dates": "b. 1806",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-3/",
+     "dates": "b. 1810",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Henry TAYLOR",
+     "href": "/people/henry-taylor/",
+     "dates": "b. 1812",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Maria TAYLOR",
+     "href": "/people/maria-taylor/",
+     "dates": "b. 1815",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "John TAYLOR",
+     "href": "/people/john-taylor-3/",
+     "dates": "b. 1817",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Susanna TAYLOR",
+     "href": "/people/susanna-taylor-3/",
+     "dates": "b. 1822",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "James TAYLOR",
+     "href": "/people/james-taylor/",
+     "dates": "",
+     "via": "a marriage in the register"
+    }
+   ],
+   "spouse": "Lydia BROWS",
+   "spouseHref": "/people/lydia-brows/",
+   "born": "1784"
+  },
+  {
    "head": "Jayme QUINTANA",
    "headHref": "/people/jayme-quintana/",
    "via": "a marriage in the register",
@@ -4038,6 +4382,271 @@
    "spouseHref": "/people/georgina-temple/",
    "born": "1814",
    "note": "<span class=\"hh-lk\">the couple</span>m. 9 July 1839, St Martin-in-the-Fields, Westminster"
+  },
+  {
+   "head": "John BRAYLEY",
+   "headHref": "/people/john-brayley/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Elizabeth BRAYLEY",
+     "href": "/people/elizabeth-brayley/",
+     "dates": "b. 1791",
+     "via": "a parent on their own",
+     "note": "Westleigh baptism: a child of John and Ann Brayley"
+    },
+    {
+     "name": "Grace BRAYLEY",
+     "href": "/people/grace-brayley/",
+     "dates": "b. 1794",
+     "via": "a parent on their own",
+     "note": "Westleigh baptism: a child of John and Ann Brayley"
+    },
+    {
+     "name": "John BRAYLEY",
+     "href": "/people/john-brayley-3/",
+     "dates": "b. 1797",
+     "via": "a parent on their own",
+     "note": "Westleigh baptism: a child of John and Ann Brayley"
+    },
+    {
+     "name": "Robert BRAYLEY",
+     "href": "/people/robert-brayley/",
+     "dates": "b. 1799",
+     "via": "a parent on their own",
+     "note": "Westleigh baptism: a child of John and Ann Brayley"
+    }
+   ],
+   "born": "c. 1747"
+  },
+  {
+   "head": "John BRAYLEY",
+   "headHref": "/people/john-brayley/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William BRAYLEY",
+     "href": "/people/william-brayley/",
+     "dates": "1778–1876",
+     "via": "a marriage in the register",
+     "note": "Baptism 15 March 1778, Westleigh: a son of John and Ann (tier A for the entry, tier B for the tie to this John)"
+    },
+    {
+     "name": "John BRAYLEY",
+     "href": "/people/john-brayley-2/",
+     "dates": "b. 1780",
+     "via": "a marriage in the register",
+     "note": "Westleigh baptism: a child of John and Ann Brayley"
+    },
+    {
+     "name": "Mary BRAYLEY",
+     "href": "/people/mary-brayley/",
+     "dates": "b. 1783",
+     "via": "a marriage in the register",
+     "note": "Westleigh baptism: a child of John and Ann Brayley"
+    },
+    {
+     "name": "George BRAYLEY",
+     "href": "/people/george-brayley-2/",
+     "dates": "b. 1785",
+     "via": "a marriage in the register",
+     "note": "Westleigh baptism: a child of John and Ann Brayley"
+    },
+    {
+     "name": "John BRAYLEY",
+     "href": "/people/john-brayley-4/",
+     "dates": "",
+     "via": "a marriage in the register",
+     "note": "PROBABLE only (tier B): the John baptised at Westleigh on 25 June 1780, a son of John and Ann Brayley, is probably this man; no record joins them; the baptism row of 1780 is kept separate"
+    }
+   ],
+   "spouse": "Ann SNOW",
+   "spouseHref": "/people/ann-snow/",
+   "born": "c. 1747",
+   "note": "<span class=\"hh-lk\">the couple</span>Westleigh, 15 October 1777 (banns 28 September); Findmypast GBPRS/M/514170639/1, tier A"
+  },
+  {
+   "head": "John BRAYLEY",
+   "headHref": "/people/john-brayley-4/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Agnes BRAYLEY",
+     "href": "/people/agnes-brayley/",
+     "dates": "b. 1810",
+     "via": "a marriage in the register",
+     "note": "Westleigh baptism: a child of John Brayley (sailor in 1814) and Catharine (tier A)"
+    },
+    {
+     "name": "Catharine BRAYLEY",
+     "href": "/people/catharine-brayley/",
+     "dates": "b. 1812",
+     "via": "a marriage in the register",
+     "note": "Westleigh baptism: a child of John Brayley (sailor in 1814) and Catharine (tier A)"
+    },
+    {
+     "name": "Jane BRAYLEY",
+     "href": "/people/jane-brayley/",
+     "dates": "b. 1814",
+     "via": "a marriage in the register",
+     "note": "Westleigh baptism: a child of John Brayley (sailor in 1814) and Catharine (tier A)"
+    }
+   ],
+   "spouse": "Catherine DAVEY",
+   "spouseHref": "/people/catherine-davey/",
+   "note": "<span class=\"hh-lk\">the couple</span>Westleigh, 7 December 1809 (register page read, tier A)"
+  },
+  {
+   "head": "John DOWDLE",
+   "headHref": "/people/john-dowdle/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Catherine DOWDLE",
+     "href": "/people/catherine-dowdle/",
+     "dates": "b. 1710",
+     "via": "a marriage in the register",
+     "note": "Baptism 24 June 1710, Shirwell: father John Dowdle, mother Eleanor (tier A); the tie of the baptised girl to the bride of 1736 is tier B"
+    }
+   ],
+   "spouse": "Eleanor LONG",
+   "spouseHref": "/people/eleanor-long/",
+   "born": "1686",
+   "note": "<span class=\"hh-lk\">the couple</span>Shirwell, 23 February 1706 (England Marriages index R_858943821, tier A)"
+  },
+  {
+   "head": "John REED",
+   "headHref": "/people/john-reed/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Gregory REED",
+     "href": "/people/gregory-reed/",
+     "dates": "b. 1746",
+     "via": "a marriage in the register",
+     "note": "Baptism 25 April 1746, Braunton: father Jno, mother Cattren (tier A); the tie to the John who married in 1736 is tier B"
+    }
+   ],
+   "spouse": "Catherine DOWDLE",
+   "spouseHref": "/people/catherine-dowdle/",
+   "born": "1712",
+   "note": "<span class=\"hh-lk\">the couple</span>Braunton, 27 September 1736 (Findmypast GBPRS/DEV2/MAR/35819/1, tier A)"
+  },
+  {
+   "head": "John TAYLOR",
+   "headHref": "/people/john-taylor/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "John TAYLOR",
+     "href": "/people/john-taylor-2/",
+     "dates": "b. 1776",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Susanna TAYLOR",
+     "href": "/people/susanna-taylor/",
+     "dates": "b. 1778",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "James TAYLOR",
+     "href": "/people/james-taylor-2/",
+     "dates": "b. 1781",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "James TAYLOR",
+     "href": "/people/james-taylor-3/",
+     "dates": "b. 1784",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Ann TAYLOR",
+     "href": "/people/ann-taylor/",
+     "dates": "b. 1787",
+     "via": "a marriage in the register"
+    },
+    {
+     "name": "Susanna TAYLOR",
+     "href": "/people/susanna-taylor-2/",
+     "dates": "b. 1794",
+     "via": "a marriage in the register"
+    }
+   ],
+   "spouse": "Susanna CARVER",
+   "spouseHref": "/people/susanna-carver/",
+   "born": "c. 1747"
+  },
+  {
+   "head": "John Walker BRAILEY",
+   "headHref": "/people/john-walker-brailey/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Rosie Helen BRAYLEY",
+     "href": "/people/rosie-helen-brayley/",
+     "dates": "b. 1878",
+     "via": "a marriage in the register",
+     "note": "Northam baptism: a child of John Walker and Elizabeth Brayley (tier A)"
+    },
+    {
+     "name": "John Walker BRAYLEY",
+     "href": "/people/john-walker-brayley/",
+     "dates": "b. 1880",
+     "via": "a marriage in the register",
+     "note": "Northam baptism: a child of John Walker and Elizabeth Brayley (tier A)"
+    },
+    {
+     "name": "George Temple BRAYLEY",
+     "href": "/people/george-temple-brayley/",
+     "dates": "b. 1882",
+     "via": "a marriage in the register",
+     "note": "Northam baptism: a child of John Walker and Elizabeth Brayley (tier A)"
+    },
+    {
+     "name": "William Ewart BRAYLEY",
+     "href": "/people/william-ewart-brayley/",
+     "dates": "b. 1885",
+     "via": "a marriage in the register",
+     "note": "Northam baptism: a child of John Walker and Elizabeth Brayley (tier A)"
+    },
+    {
+     "name": "Mabel Isabella BRAYLEY",
+     "href": "/people/mabel-isabella-brayley/",
+     "dates": "b. 1887",
+     "via": "a marriage in the register",
+     "note": "Northam baptism: a child of John Walker and Elizabeth Brayley (tier A)"
+    },
+    {
+     "name": "Archibald BRAYLEY",
+     "href": "/people/archibald-brayley/",
+     "dates": "b. 1890",
+     "via": "a marriage in the register",
+     "note": "Northam baptism: a child of John Walker and Elizabeth Brayley (tier A)"
+    }
+   ],
+   "spouse": "Elizabeth BRAYLEY",
+   "spouseHref": "/people/elizabeth-brayley-3/",
+   "born": "1845",
+   "note": "<span class=\"hh-lk\">the couple</span>Bideford, December quarter 1876, vol. 5B p. 978 (index; the bride Bonning or Paddon)"
+  },
+  {
+   "head": "John WYBOURN",
+   "headHref": "/people/john-wybourn/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Margaret WYBOURN",
+     "href": "/people/margaret-wybourn/",
+     "dates": "b. 1750",
+     "via": "a marriage in the register",
+     "note": "Baptism 17 October 1750, Braunton: father John, mother Mary (tier A); the tie to the marriage of 1743 is tier B"
+    }
+   ],
+   "spouse": "Mary HUNT",
+   "spouseHref": "/people/mary-hunt/",
+   "note": "<span class=\"hh-lk\">the couple</span>Braunton, 12 April 1743 (Findmypast GBPRS/DEV2/MAR/35874/2, tier A)"
   },
   {
    "head": "Jose LLERENA",
@@ -4563,7 +5172,7 @@
     {
      "name": "Rosaura ALVAREZ",
      "href": "/people/rosaura-alvarez/",
-     "dates": "d. 1902",
+     "dates": "",
      "via": "a marriage in the register",
      "note": "Trinidad marriage entry of 25 June 1885 (machine transcript, 26 Oct 2026)."
     }
@@ -5134,6 +5743,16 @@
    "note": "<span class=\"hh-lk\">the couple</span>Stated on her register row."
   },
   {
+   "head": "Lucy Elizabeth TAYLOR",
+   "headHref": "/people/lucy-elizabeth-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "William Norrish SWEET",
+   "spouseHref": "/people/william-norrish-sweet/",
+   "born": "1881",
+   "note": "<span class=\"hh-lk\">the couple</span>Churston Ferrers, 24 April 1909 (parish act indexed, Findmypast GBPRS/DEV/MAR/40581/2, tier A)"
+  },
+  {
    "head": "Luis LERENA",
    "headHref": "/people/luis-lerena-3/",
    "via": "a marriage in the register",
@@ -5335,7 +5954,7 @@
     {
      "name": "Julia Felicia PELAEZ",
      "href": "/people/julia-felicia-pelaez/",
-     "dates": "1900–1923",
+     "dates": "b. 1900",
      "via": "a marriage in the register",
      "note": "Trinidad baptism book July 1898 - January 1901 (29 Oct 2026)."
     },
@@ -5726,6 +6345,16 @@
    "note": "<span class=\"hh-lk\">the couple</span>San Jose marriage act of 17 Dec 1815 (certified copy, plate read 18 Oct 2026)."
   },
   {
+   "head": "Margaret Hellen Walker TAYLOR",
+   "headHref": "/people/margaret-hellen-walker-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Charles William BELL",
+   "spouseHref": "/people/charles-william-bell/",
+   "born": "1876",
+   "note": "<span class=\"hh-lk\">the couple</span>Northam banns 22 November 1903; registered St Pancras, December quarter 1903"
+  },
+  {
    "head": "Margarita LEAL",
    "headHref": "/people/margarita-leal/",
    "via": "a marriage in the register",
@@ -5865,6 +6494,23 @@
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil marriage act no. 5 of 2 September 1949, Tala de Maciel (read at the plate, 3 Nov 2026)."
   },
   {
+   "head": "Matthew REED",
+   "headHref": "/people/matthew-reed/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William REED",
+     "href": "/people/william-reed/",
+     "dates": "b. 1685",
+     "via": "a marriage in the register",
+     "note": "Baptism 16 August 1685, Braunton: father Matthew, mother Ann (tier A)"
+    }
+   ],
+   "spouse": "Anne HEDDEN",
+   "spouseHref": "/people/anne-hedden/",
+   "note": "<span class=\"hh-lk\">the couple</span>Braunton, 26 October 1671 (tier A)"
+  },
+  {
    "head": "Mauricio Isidro LERENA Cespedes",
    "headHref": "/people/mauricio-isidro-lerena-cespedes/",
    "via": "a marriage in the register",
@@ -5941,7 +6587,7 @@
     {
      "name": "J. LERENA Cespedes",
      "href": "/people/j-lerena-cespedes/",
-     "dates": "c. 1896–1917",
+     "dates": "c. 1896–1918",
      "via": "a marriage in the register",
      "short": false,
      "note": "Florida civil death act no. 24 of 25 April 1918 (Death Records 1916-1922, plate read 5 November 2026)."
@@ -6010,7 +6656,7 @@
     {
      "name": "Tomasa Margarita LERENA Montano",
      "href": "/people/tomasa-margarita-lerena-montano/",
-     "dates": "1846–1880",
+     "dates": "b. 1846",
      "via": "a marriage in the register",
      "note": "San Jose baptisms of 1842-1846 (machine transcripts, 26 Oct 2026)."
     },
@@ -6480,7 +7126,7 @@
     {
      "name": "D. D. LERENA",
      "href": "/people/d-d-lerena/",
-     "dates": "1942–1948",
+     "dates": "1942–1942",
      "via": "a parent on their own",
      "note": "Flores civil death act no. 104 of 18 July 1942, group image 1171 (read at the plate, 3 Nov 2026)."
     }
@@ -6547,14 +7193,14 @@
     {
      "name": "Roque Luis Armando LERENA",
      "href": "/people/roque-luis-armando-lerena/",
-     "dates": "b. 1905",
+     "dates": "1905–1973",
      "via": "a marriage in the register",
      "note": "Corpus Christi Wynberg baptism, 1911"
     },
     {
      "name": "Ricardo Juan Carlos LERENA",
      "href": "/people/ricardo-juan-carlos-lerena/",
-     "dates": "b. 1920",
+     "dates": "1920–1994",
      "via": "the family tree",
      "note": "Named with his birth date in the 1950 estate"
     },
@@ -6658,7 +7304,7 @@
     {
      "name": "Zelmira Carlota LERENA LARRIERA",
      "href": "/people/zelmira-carlota-lerena-larriera/",
-     "dates": "1880–1984",
+     "dates": "1880–1945",
      "via": "a marriage in the register",
      "note": "Named as their parents on the Uruguayan civil registration of this child's birth in the Departamento de San Jose; index-level."
     },
@@ -7737,6 +8383,23 @@
    "note": "<span class=\"hh-lk\">the couple</span>Christening of Eusebio Congenio, the Cordon, 17 Aug 1816, plate read 17 Oct 2026."
   },
   {
+   "head": "Samuel JEWELL",
+   "headHref": "/people/samuel-jewell/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Christian JEWELL",
+     "href": "/people/christian-jewell/",
+     "dates": "b. 1686",
+     "via": "a marriage in the register",
+     "note": "Baptism 5 July 1686, Braunton: father Samuel (tier A)"
+    }
+   ],
+   "spouse": "Willmote JOANS",
+   "spouseHref": "/people/willmote-joans/",
+   "note": "<span class=\"hh-lk\">the couple</span>Braunton, 2 August 1685 (Findmypast GBPRS/DEV2/MAR/35330/1, tier A)"
+  },
+  {
    "head": "Sancho LLERENA Aguilar",
    "headHref": "/people/sancho-llerena-aguilar/",
    "via": "the family tree",
@@ -8722,6 +9385,140 @@
    "spouseHref": "/people/clara-a-plaza/",
    "born": "1880",
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil marriage of 1 March 1911 (machine transcript, 26 Oct 2026)."
+  },
+  {
+   "head": "William BRAYLEY",
+   "headHref": "/people/william-brayley/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "George BRAYLEY",
+     "href": "/people/george-brayley/",
+     "dates": "b. 1804",
+     "via": "a marriage in the register",
+     "note": "Baptised 7 October 1804 at Westleigh, a son of William and Peggy (Findmypast GBPRS/DEV2/BAP/0110025, tier A); the identity of the child with the Cardiff mason is probable only"
+    },
+    {
+     "name": "Ann BRAYLEY",
+     "href": "/people/ann-brayley/",
+     "dates": "b. 1806",
+     "via": "a marriage in the register",
+     "note": "Baptism: a child of William and Margaret (Peggy) Brayley"
+    },
+    {
+     "name": "Margaret BRAYLEY",
+     "href": "/people/margaret-brayley/",
+     "dates": "b. 1809",
+     "via": "a marriage in the register",
+     "note": "Baptism: a child of William and Margaret (Peggy) Brayley"
+    },
+    {
+     "name": "William BRAYLEY",
+     "href": "/people/william-brayley-2/",
+     "dates": "b. 1811",
+     "via": "a marriage in the register",
+     "note": "Baptism: a child of William and Margaret (Peggy) Brayley; the tie of the 1811 entry is probable, tier B"
+    },
+    {
+     "name": "John BRAILEY",
+     "href": "/people/john-brailey/",
+     "dates": "b. 1814",
+     "via": "a marriage in the register",
+     "note": "His marriage of 9 July 1839 (St Martin-in-the-Fields) names the fathers William Brailey and George Temple; baptised 14 August 1814 at Westleigh (Findmypast, tier A)"
+    },
+    {
+     "name": "Elizabeth BRAYLEY",
+     "href": "/people/elizabeth-brayley-2/",
+     "dates": "b. 1817",
+     "via": "a marriage in the register",
+     "note": "Baptism: a child of William and Margaret (Peggy) Brayley"
+    }
+   ],
+   "spouse": "Margaret REED",
+   "spouseHref": "/people/margaret-reed/",
+   "born": "1778",
+   "note": "<span class=\"hh-lk\">the couple</span>Westleigh, 5 April 1804 (banns 18 March 1802)"
+  },
+  {
+   "head": "William DAVEY",
+   "headHref": "/people/william-davey/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Thomas DAVEY",
+     "href": "/people/thomas-davey/",
+     "dates": "b. 1771",
+     "via": "a marriage in the register",
+     "note": "Fremington baptism: a child of William and Agness (tier A)"
+    },
+    {
+     "name": "John DAVEY",
+     "href": "/people/john-davey/",
+     "dates": "b. 1773",
+     "via": "a marriage in the register",
+     "note": "Fremington baptism: a child of William and Agness (tier A)"
+    },
+    {
+     "name": "Catherine DAVEY",
+     "href": "/people/catherine-davey/",
+     "dates": "b. 1776",
+     "via": "a marriage in the register",
+     "note": "PROBABLE only (tier B): Katherine Dave, baptised at Fremington on 18 January 1776 to William and Agnes, is the only fit for the sailor's wife; no record calls her the bride of 1809"
+    },
+    {
+     "name": "Richard DAVEY",
+     "href": "/people/richard-davey/",
+     "dates": "b. 1785",
+     "via": "a marriage in the register",
+     "note": "Fremington baptism: a child of William and Agness (tier A)"
+    }
+   ],
+   "spouse": "Agnes OATWAY",
+   "spouseHref": "/people/agnes-oatway/",
+   "note": "<span class=\"hh-lk\">the couple</span>Fremington, 18 December 1769 (banns 5 November; Findmypast transcripts, tier A)"
+  },
+  {
+   "head": "William John TAYLOR",
+   "headHref": "/people/william-john-taylor/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William Archibald TAYLOR",
+     "href": "/people/william-archibald-taylor/",
+     "dates": "b. 1893",
+     "via": "a marriage in the register",
+     "note": "Birth index (mother's maiden name Jeffery) and the 1901 and 1911 households: son of William John and Fanny Helen (tier A)"
+    },
+    {
+     "name": "Gladys Helen TAYLOR",
+     "href": "/people/gladys-helen-taylor/",
+     "dates": "b. 1900",
+     "via": "a marriage in the register",
+     "note": "1901, 1911 and 1921 households: daughter of William John and Fanny Helen (tier A)"
+    }
+   ],
+   "spouse": "Fanny Helen JEFFERYS",
+   "spouseHref": "/people/fanny-helen-jefferys/",
+   "born": "1870",
+   "note": "<span class=\"hh-lk\">the couple</span>Married 13 March 1892 at Swansea (North Devon Journal, 5 May 1892)"
+  },
+  {
+   "head": "William REED",
+   "headHref": "/people/william-reed/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "John REED",
+     "href": "/people/john-reed/",
+     "dates": "b. 1712",
+     "via": "a marriage in the register",
+     "note": "Baptism 25 November 1712, Braunton: father William, mother Christian (tier A); the tie to William and Christian Jewell is tier B"
+    }
+   ],
+   "spouse": "Christian JEWELL",
+   "spouseHref": "/people/christian-jewell/",
+   "born": "1685",
+   "note": "<span class=\"hh-lk\">the couple</span>Braunton, 11 February 1710 (Findmypast GBPRS/DEV2/MAR/35582/1, tier A)"
   },
   {
    "head": "William TAYLOR",

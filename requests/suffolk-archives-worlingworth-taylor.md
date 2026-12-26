@@ -43,5 +43,9 @@ Notes (not part of the letter):
   William, the soldier, born the next year. Findmypast worker B5 read both baptisms and the burial (23 Dec 2026). The one oddity is
   the burial's age, "11 mths", where the baptism's birth date gives about eight months; the register page decides whether the
   index misread it.
+- *Added 24 December 2026:* the soldier William's discharge papers (War Office WO 97, Findmypast, December 2026) say he was born "in the
+  Parish of Wallingworth near the Town of Woodbridge" and give his age as 19 years and three or five months at enlistment on
+  26 October 1844, which puts his birth about the middle of 1825; the baptism says born 11 February 1826. Item 4 may therefore be
+  looked at for a second reason: the register page shows the date of birth entered, which the army's age cannot.
 - The sources are the Suffolk Baptism Index, the National Burial Index and the Suffolk Marriage Index as read on Findmypast on 23 Dec
   2026 (workers B2, B3, B4; ledgers `data/findmypast-campaign-2026-12-B2.tsv`, `-B3.tsv`, `-B4.tsv`).

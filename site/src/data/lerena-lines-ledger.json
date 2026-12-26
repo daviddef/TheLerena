@@ -8,8 +8,8 @@
   "Anyone on no line and in no household is counted in one of two pens: people of the name with no family recorded here, or people in the acts who are not of the name and are kin to nobody here.",
   "Everybody is counted, and nobody is counted twice. A person is listed by name only when their page publishes a birth year before the living line or a death, and no rule of this archive holds them as living or out of publication; everybody else is a number only."
  ],
- "total": 1537,
- "listed": 955,
+ "total": 1637,
+ "listed": 1036,
  "lanes": [
   {
    "key": "sancho",
@@ -107,7 +107,7 @@
     "San Jose"
    ],
    "people": 731,
-   "listed": 553
+   "listed": 550
   },
   {
    "key": "direct",
@@ -181,8 +181,8 @@
     "Cape Town",
     "Devon"
    ],
-   "people": 16,
-   "listed": 16
+   "people": 118,
+   "listed": 104
   },
   {
    "key": "spain",
@@ -272,7 +272,7 @@
    "head": "Real households of the name — on none of these lines",
    "households": 46,
    "people": 190,
-   "listed": 102
+   "listed": 100
   },
   {
    "id": "of-the-name-alone",
@@ -281,7 +281,7 @@
    "head": "People of the name with no family recorded here — on none of these lines",
    "households": 0,
    "people": 153,
-   "listed": 103
+   "listed": 101
   },
   {
    "id": "not-of-the-name",
@@ -289,7 +289,7 @@
    "kind": "not-yet-placed",
    "head": "In the acts but not of the name, and kin to nobody on a line",
    "households": 0,
-   "people": 226,
+   "people": 224,
    "listed": 42
   },
   {
@@ -581,7 +581,7 @@
     [
      "Flores",
      1894,
-     1913
+     1902
     ]
    ],
    "onLane": [],
@@ -1033,29 +1033,24 @@
    "label": "The household of Susana LLERENA — Uruguay",
    "pen": "not-yet-placed",
    "href": "/people/susana-llerena/",
-   "why": "7 people the register joins to one another by its own links and to no line by any. Of the name: Isabel LLERENA Clavijo, Pedro LLERENA, Susana LLERENA, Telma LLERENA, Tomasa Cantidia LLERENA.",
+   "why": "7 people the register joins to one another by its own links and to no line by any. Of the name: Isabel LLERENA Clavijo, Susana LLERENA, Telma LLERENA, Tomasa Cantidia LLERENA.",
    "status": "origin-unknown",
    "statusNote": "",
    "span": [
     1884,
-    1917
+    1908
    ],
    "places": [
     [
      "Uruguay",
      1884,
      1908
-    ],
-    [
-     "Colonia, Uruguay",
-     1917,
-     1917
     ]
    ],
    "onLane": [],
    "written": false,
    "people": 7,
-   "listed": 5
+   "listed": 4
   },
   {
    "label": "The household of D. D. LERENA — Trinidad, Flores",
@@ -1066,13 +1061,13 @@
    "statusNote": "",
    "span": [
     1942,
-    1948
+    1942
    ],
    "places": [
     [
      "Trinidad, Flores",
      1942,
-     1948
+     1942
     ]
    ],
    "onLane": [],
@@ -1462,7 +1457,7 @@
    "label": "The household of Vicenta LLERENA MORALES — Carmelo, Colonia, Uruguay",
    "pen": "not-yet-placed",
    "href": "/people/vicenta-llerena-morales/",
-   "why": "2 people the register joins to one another by its own links and to no line by any. Of the name: Tomas LLERENA, Vicenta LLERENA MORALES.",
+   "why": "2 people the register joins to one another by its own links and to no line by any. Of the name: Vicenta LLERENA MORALES.",
    "status": "origin-unknown",
    "statusNote": "",
    "span": [
@@ -1474,17 +1469,12 @@
      "Carmelo, Colonia, Uruguay",
      1861,
      1927
-    ],
-    [
-     "Colonia, Uruguay",
-     1927,
-     1927
     ]
    ],
    "onLane": [],
    "written": false,
    "people": 2,
-   "listed": 2
+   "listed": 1
   }
  ],
  "joins": [

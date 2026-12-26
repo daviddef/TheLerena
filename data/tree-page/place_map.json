@@ -1036,14 +1036,13 @@
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  },
  "Parkham, Devon": {
-  "name": null,
-  "lat": null,
-  "lon": null,
-  "country": null,
-  "iso": null,
+  "name": "Parkham",
+  "lat": 50.99,
+  "lon": -4.38,
+  "country": "United Kingdom",
+  "iso": "GB",
   "atlas_id": null,
-  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
-  "suggest": []
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  },
  "Bermondsey, London": {
   "name": null,
@@ -1056,14 +1055,13 @@
   "suggest": []
  },
  "South Pool, Devon": {
-  "name": null,
-  "lat": null,
-  "lon": null,
-  "country": null,
-  "iso": null,
+  "name": "South Pool",
+  "lat": 50.24,
+  "lon": -3.76,
+  "country": "United Kingdom",
+  "iso": "GB",
   "atlas_id": null,
-  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
-  "suggest": []
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  },
  "Westleigh, Devon": {
   "name": "Westleigh",
@@ -1102,5 +1100,97 @@
   "atlas_id": null,
   "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
   "suggest": []
+ },
+ "Bermondsey, Surrey": {
+  "name": "Bermondsey",
+  "lat": 51.5,
+  "lon": -0.06,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Suffolk": {
+  "name": null,
+  "lat": null,
+  "lon": null,
+  "country": null,
+  "iso": null,
+  "atlas_id": null,
+  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
+  "suggest": []
+ },
+ "Monkleigh, Devon": {
+  "name": "Monkleigh",
+  "lat": 50.96,
+  "lon": -4.23,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Fremington, Devon": {
+  "name": "Fremington",
+  "lat": 51.07,
+  "lon": -4.13,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Shirwell, Devon": {
+  "name": "Shirwell",
+  "lat": 51.12,
+  "lon": -4.0,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Ilminster, Somerset": {
+  "name": "Ilminster",
+  "lat": 50.93,
+  "lon": -2.91,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Swansea, Wales": {
+  "name": null,
+  "lat": null,
+  "lon": null,
+  "country": null,
+  "iso": null,
+  "atlas_id": null,
+  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
+  "suggest": []
+ },
+ "Exeter, Devon": {
+  "name": "Exeter",
+  "lat": 50.72,
+  "lon": -3.53,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Bedingfield, Suffolk": {
+  "name": "Bedingfield",
+  "lat": 52.31,
+  "lon": 1.21,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Pulham, Norfolk": {
+  "name": "Pulham",
+  "lat": 52.42,
+  "lon": 1.23,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }

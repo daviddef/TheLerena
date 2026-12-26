@@ -42,7 +42,7 @@ would be 16 weeks before the birth; a 6 Jan 1813 marriage leaves a year and a ha
    Alison Meik), and Dunbar 7 Sep 1782 (George Temple and Helen Malcom): to see which fits a George of about 1786-87.
 5. **Separate job, same site:** the Glasgow statutory marriage of Horace Archibald Taylor and Mary Jane Bridges, Blythswood
    Registry Office, 12 Aug 1914 (named in his army file, WO 363). A 1914 Scottish civil entry is in the statutory registers
-   (extract, not certificate). It would give her age, birthplace, father, and his father's name.
+   (extract, not certificate). It would give her age, birthplace, father, and his father's name. *Added 24 December 2026:* the 1901 census at Dalziel, Lanarkshire, holds a Mary Bridges, 8, born at Cambuslang, a coal miner's daughter (Findmypast transcript GBC/1901/0036824484); the 1921 return says Mary Jane, born Warwickshire. If the extract names a father who is a coal miner named John Bridges, she is that girl and the 1921 birthplace is wrong; if not, she is not.
 
 ## What to send back
 
