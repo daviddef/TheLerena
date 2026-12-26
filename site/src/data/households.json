@@ -1,14 +1,14 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 368,
+  "households": 381,
   "keptBack": 2,
-  "children": 857,
-  "withChildren": 275,
-  "withNone": 93,
-  "marriage": 281,
+  "children": 878,
+  "withChildren": 283,
+  "withNone": 98,
+  "marriage": 292,
   "together": 40,
-  "alone": 45,
+  "alone": 47,
   "tree": 2,
   "moreThanTwoParents": 1,
   "carryTheLine": 2
@@ -68,6 +68,16 @@
    ],
    "spouse": "Casimira CHAVARRIA",
    "spouseHref": "/people/casimira-chavarria/"
+  },
+  {
+   "head": "Agnes BRAYLEY",
+   "headHref": "/people/agnes-brayley/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Zacharias BAKER",
+   "spouseHref": "/people/zacharias-baker/",
+   "born": "1810",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Bideford marriage of 31 December 1845 (Findmypast GBPRS/DEV2/MAR/24597/2, transcript opened, tier A); that the bride Agnes Brailey, of full age, residence Back Lane, father John Brailey, is the Agnes baptised at Westleigh in 1810 is by forename and the father's forename, and no record names her mother"
   },
   {
    "head": "Agnes Walker TAYLOR",
@@ -1386,14 +1396,14 @@
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil death act no. 92 of 26 August 1957, group image 2587 (read at the plate, 3 November 2026): 'era casado con dona Germana Santiago'."
   },
   {
-   "head": "Catharine BRAYLEY",
-   "headHref": "/people/catharine-brayley/",
+   "head": "Catharine CUTLAND",
+   "headHref": "/people/catharine-cutland/",
    "via": "a marriage in the register",
    "children": [],
-   "spouse": "James CUTLAND",
-   "spouseHref": "/people/james-cutland/",
-   "born": "1812",
-   "note": "<span class=\"hh-lk\">the couple</span>Horwood, 12 February 1837 (tier A for the entry; Catharine's identity with the Westleigh child is tier B)"
+   "spouse": "John G. GAYTON",
+   "spouseHref": "/people/john-g-gayton/",
+   "born": "1853",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): marriage of 14 December 1878 at Barnstaple in the North Devon Journal of 19 December 1878 (opened, tier A for its words); that the bride Catherine Cutland is the daughter baptised at Instow in 1853 is probable, not proved (no record names her father)"
   },
   {
    "head": "Cayetano GONZALEZ",
@@ -2390,6 +2400,13 @@
      "via": "a marriage in the register"
     },
     {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-5/",
+     "dates": "b. 1838",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Worlingworth baptism naming Edmund and Harriet Taylor (entry 29774, 4 February 1838, opened, tier A); that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames and parish (the households of 1841 and 1851 are theirs, tier A)"
+    },
+    {
      "name": "Hannah TAYLOR",
      "href": "/people/hannah-taylor/",
      "dates": "b. 1839",
@@ -2400,6 +2417,13 @@
      "href": "/people/louisa-taylor/",
      "dates": "b. 1842",
      "via": "a marriage in the register"
+    },
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-6/",
+     "dates": "b. 1845",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Worlingworth baptism naming Edmund and Harriet Taylor (entry 29775, 29 June 1845, opened, tier A); that they are the Edmund Taylor and Harriet Lanham who married there on 13 February 1828 is by forenames and parish (the households of 1841 and 1851 are theirs, tier A)"
     }
    ],
    "spouse": "Harriet LANHAM",
@@ -2546,6 +2570,16 @@
    "spouse": "Juana SANTAMARTA",
    "spouseHref": "/people/juana-santamarta/",
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad baptisms of 3 September 1891 (machine transcript, 26 Oct 2026)."
+  },
+  {
+   "head": "Elizabeth CUTLAND",
+   "headHref": "/people/elizabeth-cutland/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Joseph PHILLIPS",
+   "spouseHref": "/people/joseph-phillips/",
+   "born": "c. 1837",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Instow marriage of 23 October 1859 (Findmypast GBPRS/DEV2/MAR/374/2, transcript opened, tier A): both of full age, her father James Cutland, his father Joseph Phillips; that her father is the James who married Catharine Brayley is by forename and place"
   },
   {
    "head": "Emilio Isidoro LERENA Recuero",
@@ -3935,6 +3969,38 @@
    "note": "<span class=\"hh-lk\">the couple</span>Northam, 10 September 1900"
   },
   {
+   "head": "Henry TAYLOR",
+   "headHref": "/people/henry-taylor/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Mary Anne TAYLOR",
+     "href": "/people/mary-anne-taylor/",
+     "dates": "b. 1833",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Worlingworth baptism naming Henry and Frances Taylor (a list row, 1833); that they are the Henry Taylor baptised in 1812 and Frances Burrows, who married at Worlingworth on 24 December 1832 (Suffolk Marriage Index, opened, tier A), is by forenames and parish, and the household of 1851 (opened, tier A) is theirs"
+    },
+    {
+     "name": "James TAYLOR",
+     "href": "/people/james-taylor-4/",
+     "dates": "b. 1834",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Worlingworth baptism naming Henry and Frances Taylor (a list row, 1834; the son of 16 in the household of 1851, tier A for the return); that they are the Henry Taylor baptised in 1812 and Frances Burrows, who married at Worlingworth on 24 December 1832 (Suffolk Marriage Index, opened, tier A), is by forenames and parish, and the household of 1851 (opened, tier A) is theirs"
+    },
+    {
+     "name": "Emma TAYLOR",
+     "href": "/people/emma-taylor/",
+     "dates": "b. 1837",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Worlingworth baptism naming Henry and Frances Taylor (entry 29596, 20 October 1837, opened, tier A); that they are the Henry Taylor baptised in 1812 and Frances Burrows, who married at Worlingworth on 24 December 1832 (Suffolk Marriage Index, opened, tier A), is by forenames and parish, and the household of 1851 (opened, tier A) is theirs"
+    }
+   ],
+   "spouse": "Frances BURROWS",
+   "spouseHref": "/people/frances-burrows/",
+   "born": "1812",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Worlingworth, 24 December 1832 (Suffolk Marriage Index XAUTO/FHS/SUFFOLK/MAR/00046538/1, transcript opened, tier A; the surname Burrows is the indexer's); that this Henry Taylor is the boy baptised in 1812 to James and Lydia is by forename, parish and year; the household of 1851 (GBC/1851/0008263230, opened, tier A) names Henry, 39, and Frances, 41, born Saxtead"
+  },
+  {
    "head": "Honorio ALVAREZ",
    "headHref": "/people/honorio-alvarez/",
    "via": "a marriage in the register",
@@ -4222,6 +4288,84 @@
    "note": "<span class=\"hh-lk\">the couple</span>San Jose cathedral marriage entry of 25 May 1895 (read at the plate 4 November 2026)."
   },
   {
+   "head": "James CUTLAND",
+   "headHref": "/people/james-cutland/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Elizabeth CUTLAND",
+     "href": "/people/elizabeth-cutland/",
+     "dates": "b. c. 1837",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (baptism of 8 May 1853, opened, tier A; her marriage act of 1859 names her father James Cutland); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
+    },
+    {
+     "name": "Mary Anne CUTLAND",
+     "href": "/people/mary-anne-cutland/",
+     "dates": "b. 1842",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1842); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
+    },
+    {
+     "name": "James CUTLAND",
+     "href": "/people/james-cutland-2/",
+     "dates": "b. 1845",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1845); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
+    },
+    {
+     "name": "Richard CUTLAND",
+     "href": "/people/richard-cutland/",
+     "dates": "b. 1848",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1848); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
+    },
+    {
+     "name": "Sarah Jane CUTLAND",
+     "href": "/people/sarah-jane-cutland/",
+     "dates": "b. 1851",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1851); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
+    },
+    {
+     "name": "Catharine CUTLAND",
+     "href": "/people/catharine-cutland/",
+     "dates": "b. 1853",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (baptism of 16 October 1853, opened, tier A); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
+    },
+    {
+     "name": "Agnes CUTLAND",
+     "href": "/people/agnes-cutland/",
+     "dates": "b. 1855",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1855); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
+    }
+   ],
+   "spouse": "Catharine BRAYLEY",
+   "spouseHref": "/people/catharine-brayley/",
+   "born": "1812",
+   "note": "<span class=\"hh-lk\">the couple</span>Horwood, 12 February 1837 (tier A for the entry; Catharine's identity with the Westleigh child is tier B)"
+  },
+  {
+   "head": "James CUTLAND",
+   "headHref": "/people/james-cutland-3/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "James CUTLAND",
+     "href": "/people/james-cutland/",
+     "dates": "b. 1812",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the Westleigh baptism of 1 November 1812 names the father James and the mother Elizabeth Cutland (tier A, opened); that the boy is the James Cutland who married Catharine Brayley in 1837 is by forename, parish and age"
+    }
+   ],
+   "spouse": "Elizabeth CUTLAND",
+   "spouseHref": "/people/elizabeth-cutland-2/",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): named together as the parents in the baptism of 1812 (tier A); no marriage of the pair is found"
+  },
+  {
    "head": "James TAYLOR",
    "headHref": "/people/james-taylor/",
    "via": "a marriage in the register",
@@ -4302,6 +4446,16 @@
    "spouse": "Lydia BROWS",
    "spouseHref": "/people/lydia-brows/",
    "born": "1784"
+  },
+  {
+   "head": "Jane BRAYLEY",
+   "headHref": "/people/jane-brayley/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Samuel WHITE",
+   "spouseHref": "/people/samuel-white/",
+   "born": "1814",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Fremington marriage of 7 April 1834 (Findmypast GBPRS/M/514267003/3, transcript opened, tier A: no age, father or residence); that the bride Jane Brayley is the Jane baptised at Westleigh in 1814 is by forename and place, and no record names her father"
   },
   {
    "head": "Jayme QUINTANA",
@@ -4533,6 +4687,75 @@
    "note": "<span class=\"hh-lk\">the couple</span>Braunton, 27 September 1736 (Findmypast GBPRS/DEV2/MAR/35819/1, tier A)"
   },
   {
+   "head": "John SWEET",
+   "headHref": "/people/john-sweet/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Emma J. SWEET",
+     "href": "/people/emma-j-sweet/",
+     "dates": "b. c. 1880",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1891 at Forward Cottage, Tiverton (GBC/1891/0012501333, opened, tier A: son or daughter of John and Jane Sweet); the marriage act of 1909 names the father of William Norrish Sweet as John Sweet (GBPRS/DEV/MAR/40581/2, tier A), which agrees; the boy of 5 'William N' born Washfield is the man by name, district and year"
+    },
+    {
+     "name": "Elizabeth A. SWEET",
+     "href": "/people/elizabeth-a-sweet/",
+     "dates": "b. c. 1888",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1891 at Forward Cottage, Tiverton (GBC/1891/0012501333, opened, tier A: son or daughter of John and Jane Sweet); the marriage act of 1909 names the father of William Norrish Sweet as John Sweet (GBPRS/DEV/MAR/40581/2, tier A), which agrees; the boy of 5 'William N' born Washfield is the man by name, district and year"
+    },
+    {
+     "name": "William Norrish SWEET",
+     "href": "/people/william-norrish-sweet/",
+     "dates": "",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the household of 1891 at Forward Cottage, Tiverton (GBC/1891/0012501333, opened, tier A: son or daughter of John and Jane Sweet); the marriage act of 1909 names the father of William Norrish Sweet as John Sweet (GBPRS/DEV/MAR/40581/2, tier A), which agrees; the boy of 5 'William N' born Washfield is the man by name, district and year"
+    }
+   ],
+   "spouse": "Jane SWEET",
+   "spouseHref": "/people/jane-sweet/",
+   "born": "c. 1845",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): head and wife in the household of 1891 at Forward Cottage, Tiverton (GBC/1891/0012501333, opened, tier A: married, 46 and 45); the marriage itself is not found"
+  },
+  {
+   "head": "John TAYLOR",
+   "headHref": "/people/john-taylor-4/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "George TAYLOR",
+     "href": "/people/george-taylor/",
+     "dates": "b. 1845",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the baptism of a son of John and Lydia Taylor at Worlingworth in 1847; that John is the man of about 1821 is by forename and parish (George is the son, 24, of the household of 1871, tier A)"
+    },
+    {
+     "name": "Henry TAYLOR",
+     "href": "/people/henry-taylor-3/",
+     "dates": "b. 1847",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the baptism of a son of John and Lydia Taylor at Worlingworth in 1847; that John is the man of about 1821 is by forename and parish (George is the son, 24, of the household of 1871, tier A)"
+    }
+   ],
+   "spouse": "Lydia TAYLOR",
+   "spouseHref": "/people/lydia-taylor/",
+   "born": "c. 1821",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the baptism of George (entry 29611, opened, tier A) names John and Lydia; the burial of a Lydia Taylor aged 28 on 18 September 1848 (opened, tier A) fits the mother; no record says she was John's wife"
+  },
+  {
+   "head": "John TAYLOR",
+   "headHref": "/people/john-taylor-4/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Matilda TAYLOR",
+   "spouseHref": "/people/matilda-taylor-2/",
+   "born": "c. 1821",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B), NOT TIED TO THE SUFFOLK CHAIN: the household of 1871 at Worlingworth (GBC/1871/0007448203, opened, tier A): John Taylor, 50, head, and Matilda, 49, wife, born Monk Soham"
+  },
+  {
    "head": "John TAYLOR",
    "headHref": "/people/john-taylor/",
    "via": "a marriage in the register",
@@ -4577,6 +4800,23 @@
    "spouse": "Susanna CARVER",
    "spouseHref": "/people/susanna-carver/",
    "born": "c. 1747"
+  },
+  {
+   "head": "John TEMPLE",
+   "headHref": "/people/john-temple/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Robert TEMPLE",
+     "href": "/people/robert-temple/",
+     "dates": "b. 1812",
+     "via": "a marriage in the register",
+     "note": "TIER A: Robert Temple's baptism of 10 January 1812 at Haddington (Findmypast SCOT/OPR/BAP/4691619, transcript opened) names John Temple, shoemaker, and Susan Anderson; this family is NOT the family of Georgina Temple"
+    }
+   ],
+   "spouse": "Susan ANDERSON",
+   "spouseHref": "/people/susan-anderson/",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): named as the parents of Robert Temple, baptised at Haddington on 10 January 1812 (tier A); no marriage of the pair is found, so this is the baptism's word only"
   },
   {
    "head": "John Walker BRAILEY",
@@ -4738,6 +4978,20 @@
     }
    ],
    "born": "1851"
+  },
+  {
+   "head": "Joseph PHILLIPS",
+   "headHref": "/people/joseph-phillips-2/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Joseph PHILLIPS",
+     "href": "/people/joseph-phillips/",
+     "dates": "",
+     "via": "a parent on their own",
+     "note": "PROBABLE (tier B): the Instow marriage act of 23 October 1859 names the groom's father as Joseph Phillips (tier A, the transcript opened); nothing else is known of him"
+    }
+   ]
   },
   {
    "head": "Juan ALVAREZ",
@@ -8203,6 +8457,20 @@
    "note": "<span class=\"hh-lk\">the couple</span>FamilySearch tree; his brother's stepdaughter"
   },
   {
+   "head": "Richard BAKER",
+   "headHref": "/people/richard-baker/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Zacharias BAKER",
+     "href": "/people/zacharias-baker/",
+     "dates": "",
+     "via": "a parent on their own",
+     "note": "PROBABLE (tier B): the marriage act of 31 December 1845 names the groom's father as Richard Baker (tier A, the transcript opened); nothing else is known of him"
+    }
+   ]
+  },
+  {
    "head": "Rodolfo B. LERENA Cardozo",
    "headHref": "/people/rodolfo-b-lerena-cardozo/",
    "via": "a marriage in the register",
@@ -9385,6 +9653,16 @@
    "spouseHref": "/people/clara-a-plaza/",
    "born": "1880",
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil marriage of 1 March 1911 (machine transcript, 26 Oct 2026)."
+  },
+  {
+   "head": "William Archibald TAYLOR",
+   "headHref": "/people/william-archibald-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "G. M. WILLIAMS",
+   "spouseHref": "/people/g-m-williams/",
+   "born": "1893",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the household of 1921 at Railway View, Kingswear (GBC/1921/RG15/10512/0035/01 and /02, opened, tier A: William Archibald Taylor, head, married, and Gertrude Mary Taylor, wife, born Exeter) and the Register of 1939 (TNA/R39/6915/6915E/009/14, opened, tier A: William A and Gertrud M, married); the marriage of June 1917 at Totnes (William A Taylor and Gertrude M Williams, initials only, tier B) gives her maiden name"
   },
   {
    "head": "William BRAYLEY",

@@ -2890,5 +2890,24 @@
     "William DAVEY (m. Agnes Oatway 1769, Fremington)"
    ]
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "severity": "minor",
+  "what_was_said": "That the boy John, 3, in Edmund Taylor’s household of 1841 is unexplained: no baptism of a John to Edmund and Harriet is found in 1836–39 and the 1841 form states no relationship, so he is not entered (the register note on Edmund Taylor, the note on his son William of 1831, the Taylor page and the list of the people added on 26 December 2026).",
+  "what_is_true": "He is probably the William baptised at Worlingworth on 4 February 1838 (born 11 January 1838, entry 29774, the transcript opened, tier A), the second of three sons of that couple named William: a boy born in January 1838 is 3 in June 1841, and no John of the couple was baptised in 1836–39. This is a lead (tier B), because the transcript of 1841 was not reopened and the form names no relationship; he is entered as William, baptised 1838, and a third William, baptised in 1845, is entered with him. The earlier statement was true as far as it went (no John was baptised) but it did not look for a boy of the age under another forename.",
+  "how_it_was_caught": "Searching the Worlingworth baptisms of the surname for 1838 and 1847 (Findmypast, thirty-first round, 26 December 2026) and opening the two transcripts of the Williams.",
+  "retired": "",
+  "who": "edmund-taylor;william-taylor-4",
+  "for": [
+   [
+    "/people/edmund-taylor/",
+    "Edmund TAYLOR (bapt. 1806; m. Harriet Lanham 1828; Worlingworth)"
+   ],
+   [
+    "/people/william-taylor-4/",
+    "William TAYLOR (bapt. 1831; son of Edmund and Harriet, Worlingworth)"
+   ]
+  ]
  }
 ]

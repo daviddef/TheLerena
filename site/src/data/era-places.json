@@ -52,6 +52,11 @@
    "lon": -58.38,
    "region": "buenos-aires"
   },
+  "Cadeleigh, Devon": {
+   "lat": 50.88,
+   "lon": -3.52,
+   "region": "england"
+  },
   "Cadiz, Spain (as the burial writes it: 'natural de Cadiz')": null,
   "Canelones": {
    "lat": -34.52,
@@ -132,6 +137,11 @@
    "region": "uruguay"
   },
   "Corrientes": null,
+  "Crediton, Devon": {
+   "lat": 50.79,
+   "lon": -3.65,
+   "region": "england"
+  },
   "Crespo, Entre Rios, Argentina": null,
   "Cuchilla de Villas Boas, Flores, Uruguay": {
    "lat": -33.6,
@@ -178,6 +188,11 @@
    "lon": -2.78,
    "region": "scotland"
   },
+  "Halberton, Devon": {
+   "lat": 50.92,
+   "lon": -3.42,
+   "region": "england"
+  },
   "Holborn, London": {
    "lat": 51.52,
    "lon": -0.12,
@@ -188,12 +203,22 @@
    "lon": -2.91,
    "region": "england"
   },
+  "Instow, Devon": {
+   "lat": 51.05,
+   "lon": -4.18,
+   "region": "england"
+  },
   "Islas de Canarias": null,
   "Italy": null,
   "Johannesburg": {
    "lat": -26.2,
    "lon": 28.04,
    "region": "transvaal"
+  },
+  "Knowstone, Devon": {
+   "lat": 51.0,
+   "lon": -3.6,
+   "region": "england"
   },
   "La Guardia, Flores, Uruguay": {
    "lat": -33.6,
@@ -212,6 +237,11 @@
   "Mal Abrigo, San Jose, Uruguay": null,
   "Mendoza": null,
   "Mendoza, Argentina": null,
+  "Monk Soham, Suffolk": {
+   "lat": 52.24,
+   "lon": 1.25,
+   "region": "england"
+  },
   "Monkleigh, Devon": {
    "lat": 50.96,
    "lon": -4.23,
@@ -352,6 +382,11 @@
    "lon": -56.85,
    "region": "uruguay"
   },
+  "Saxtead, Suffolk": {
+   "lat": 52.25,
+   "lon": 1.31,
+   "region": "england"
+  },
   "Segovia, Spain": null,
   "Sexta Seccion, Flores, Uruguay": {
    "lat": -33.6,
@@ -387,6 +422,11 @@
   },
   "Swansea, Wales": null,
   "Tenerife, Canary Islands": null,
+  "Tiverton, Devon": {
+   "lat": 50.9,
+   "lon": -3.49,
+   "region": "england"
+  },
   "Transvaal": {
    "region": "transvaal"
   },
