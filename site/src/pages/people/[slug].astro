@@ -19,6 +19,9 @@ import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
 import { chaptersOf, familyOf, ancestryOf, famNode, storyOf, hasStory, eventsAroundStops, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
 import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import PersonLooked from "@daviddef/archive-kit/components/PersonLooked.astro";
+import looked from "../../data/looked.json";
+import { makeLookedFor, firstYear as lookedYear, DEFAULT_OUTCOMES as LOOKED_OUTCOMES } from "@daviddef/archive-kit/lib/lookedfor.js";
 import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
 import atlasSlice from "../../../../data/tree-page/atlas-data.json";
 import atlasEvents from "../../data/atlas-events.json";
@@ -215,6 +218,15 @@ const THREADS = FAM ? ancestryOf(byId, p.slug, null, RULE) : [];
 const CHAPTERS = !living && p.note && p.note.length > 160 ? chaptersOf(p.note, "") : [];
 const STORY = FAM ? storyOf(CHAPTERS, FAM, [], { b: kitDates.born || "", d: kitDates.died || "" }, THREADS) : [];
 const STORYMODE = !living && hasStory(STORY);
+/* WHERE WE HAVE LOOKED (the kit's #looked): the searches in the search register made for this person's surname at their places, and the volumes the Record
+   Atlas lists there that nobody has opened for the name. By tag, never by person. Story pages only, so never a living person (this archive's flag and the kit's
+   rule both are already asked above). looked.json is built by tools/looked_adapter.py through the kit's tools/build_looked.py (it needs the Record Atlas
+   checkout and the off-repository living list, so it is a committed snapshot, rebuilt by hand: a register row newer than its `built` date is simply not in it yet). */
+const LOOKED = STORYMODE ? makeLookedFor(looked, {
+  surnames: (x) => [x.surname],
+  places: (x) => [x.birthplace, x.where, x.place],
+  years: (x) => { const by = lookedYear(x.born), dy = lookedYear(x.died); return by != null ? [by, dy != null ? dy : by + 80] : null; },
+}).lookedFor(p) : null;
 const inRoots = !living && (rootsLinks.people || []).includes(p.slug);
 const spouseNodes = STORYMODE ? FAM.spouses : [];
 /* the sentences below point at the family; with no chart on a story page they say so (the only words of this page that change with the mode) */
@@ -241,6 +253,7 @@ const CHART = STORYMODE ? "the family section above" : "the chart above";
     {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={(x) => `<p>${emph(pairEmph(x))}</p>`} gradeSay={GRADE_SAY} u={u} /></Fragment>}
     {STORYMODE && inRoots && <Fragment slot="where"><PersonRootsViews pid={p.slug} u={u} /></Fragment>}
     {STORYMODE && WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={p.name.split(" ")[0]} /></Fragment>}
+    {LOOKED && <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES} cap={8} u={u} moreHref="/searched/" moreLabel="the search register" /></Fragment>}
 
     {/* WHAT THE RECORD SAYS */}
     <Fragment slot="record">
