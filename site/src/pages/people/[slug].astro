@@ -222,9 +222,15 @@ const STORYMODE = !living && hasStory(STORY);
    Atlas lists there that nobody has opened for the name. By tag, never by person. Story pages only, so never a living person (this archive's flag and the kit's
    rule both are already asked above). looked.json is built by tools/looked_adapter.py through the kit's tools/build_looked.py (it needs the Record Atlas
    checkout and the off-repository living list, so it is a committed snapshot, rebuilt by hand: a register row newer than its `built` date is simply not in it yet). */
+/* SAN JOSE. These exact place strings are one place in this archive (data/tree-page/place_map.json stands «San Jose, Uruguay» and «Departamento San Jose,
+   Uruguay» for the capital, San Jose de Mayo), so a person recorded under any of them is looked up as «San Jose de Mayo»; the adapter gives the register's
+   San Jose rows that place tag too. Only these strings: «Argentina / San Jose» and «Montevideo or San Jose» are not San Jose de Mayo, and a locality in the
+   department (Mal Abrigo, Jesus Maria) keeps the department's own name. */
+const SAN_JOSE = new Set(["sanjose", "sanjoseuruguay", "departamentosanjoseuruguay", "sanjosedemayo", "sanjosedemayouruguay", "sanjosedemayosanjoseuruguay"]);
+const lookedPlace = (s) => (s && SAN_JOSE.has(String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "")) ? "San Jose de Mayo" : s);
 const LOOKED = STORYMODE ? makeLookedFor(looked, {
   surnames: (x) => [x.surname],
-  places: (x) => [x.birthplace, x.where, x.place],
+  places: (x) => [x.birthplace, x.where, x.place].map(lookedPlace),
   years: (x) => { const by = lookedYear(x.born), dy = lookedYear(x.died); return by != null ? [by, dy != null ? dy : by + 80] : null; },
 }).lookedFor(p) : null;
 const inRoots = !living && (rootsLinks.people || []).includes(p.slug);

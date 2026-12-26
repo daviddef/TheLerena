@@ -19,7 +19,7 @@ absent the adapter says so and builds with the second alone, which is NOT the fu
 «nothing» is only ever drawn as «looked, nothing found» where the Atlas catalogue's `cover` would exit 0 for the spellings the row itself names; otherwise
 the Kit draws it «not under every spelling» or «unknown».
 """
-import io, json, os
+import io, json, os, re, unicodedata
 
 OUT = "site/src/data/looked.json"
 INPUTS = ["site/src/data/searched.json", "site/src/data/people.json", "site/src/data/families.json",
@@ -27,6 +27,27 @@ INPUTS = ["site/src/data/searched.json", "site/src/data/people.json", "site/src/
 PLACE_ALIAS = {}
 NOT_WANTED = ()
 _OUTCOMES = {"yield", "nothing", "partial", "blocked", "pending"}
+
+# SAN JOSE. The register tags a search «san jose» or «san-jose»; this archive's people records write the same place «San Jose de Mayo» (the capital) or
+# «San Jose» (the department, which data/tree-page/place_map.json stands for the capital: «hand: the capital of San Jose; stands for the department»).
+# One place for the reader, so a row tagged San Jose also carries the place tag «San Jose de Mayo» (and the page reads those strings of a person as that
+# place: people/[slug].astro). Not applied to a row whose own text or url names another place or country: the Record Atlas also lists San Jose in Costa
+# Rica and in the Dominican Republic, and Entre Rios has one; none of the register's San Jose rows does, and this guard keeps it so.
+SAN_JOSE_TAG = "San Jose de Mayo"
+_ELSEWHERE = re.compile(r"costa rica|dominican|rep[uú]blica dominicana|ocoa|entre r[ií]os|col[oó]n\b|california|puerto rico|\bchile\b|argentin|bolivia|colombia|mexic|texas|\bsp[ae]in\b|espa[nñ]a", re.I)
+
+
+def _fold(s):
+    s = unicodedata.normalize("NFD", str(s or ""))
+    return re.sub(r"[^a-z0-9]", "", "".join(c for c in s if not unicodedata.combining(c)).lower())
+
+
+def _san_jose_tags(row_tags, text):
+    """the tags a row carries: its own, and «San Jose de Mayo» when it is tagged San Jose and nothing in its own text or url puts it elsewhere"""
+    tags = [str(x) for x in row_tags]
+    if any(_fold(x) == "sanjose" for x in tags) and not any(_fold(x) == "sanjosedemayo" for x in tags) and not _ELSEWHERE.search(text):
+        tags.append(SAN_JOSE_TAG)
+    return tags
 
 
 def _jl(root, rel):
@@ -57,7 +78,8 @@ def load(root):
         if r.get("outcome") not in _OUTCOMES or not r.get("src"):
             continue
         rows.append({"src": r.get("src") or "", "what": r.get("what") or "", "when": r.get("when") or "", "outcome": r["outcome"],
-                     "tags": [str(t) for t in (r.get("tags") or [])], "url": r.get("url") or "", "waypoint": r.get("waypoint") or "",
+                     "tags": _san_jose_tags(r.get("tags") or [], " ".join([str(r.get("src") or ""), str(r.get("what") or ""), str(r.get("url") or "")])),
+                     "url": r.get("url") or "", "waypoint": r.get("waypoint") or "",
                      "key": r.get("key") or ""})
     fams = [{"slug": f["slug"], "label": f.get("name") or f["slug"]} for f in _jl(root, "site/src/data/families.json") if f.get("slug")]
     return {"rows": rows, "holdings": [], "people": people, "families": fams, "living_names": _living_names(root, P),
