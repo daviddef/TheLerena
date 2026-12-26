@@ -480,6 +480,7 @@
 "places": [
 "flores",
 "sanjose",
+"sanjosedemayo",
 "trinidad"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9B7-P3TS-W?view=fullText",
@@ -550,7 +551,8 @@
 ],
 "places": [
 "colla",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-67KL?view=fullText",
 "volumes": []
@@ -576,7 +578,8 @@
 ],
 "places": [
 "flores",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS24-334D-Z?view=fullText",
 "volumes": []
@@ -600,7 +603,8 @@
 "places": [
 "colla",
 "rosario",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/record/results?q.fatherGivenName=Ramon&q.fatherSurname=Lerena&q.motherSurname=Gonzalez",
 "volumes": []
@@ -984,6 +988,7 @@
 "flores",
 "montevideo",
 "sanjose",
+"sanjosedemayo",
 "trinidad"
 ],
 "href": "https://www.familysearch.org/search/record/results?q.surname=Lerena&q.givenName=Felicia&f.recordCountry=Uruguay",
@@ -1442,7 +1447,8 @@
 ],
 "places": [
 "montevideo",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BW-ZS34-N",
 "volumes": []
@@ -1626,7 +1632,8 @@
 ],
 "places": [
 "montevideo",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJY-NS6X-8",
 "volumes": []
@@ -1652,6 +1659,7 @@
 "places": [
 "montevideo",
 "sanjose",
+"sanjosedemayo",
 "union"
 ],
 "href": "https://www.familysearch.org/search/record/results?q.fatherGivenName=Arturo&q.fatherSurname=Lerena&q.motherGivenName=Emma&q.motherSurname=Regules",
@@ -1697,6 +1705,7 @@
 "places": [
 "montevideo",
 "sanjose",
+"sanjosedemayo",
 "trinidad"
 ],
 "href": "https://www.familysearch.org/search/record/results?q.fatherSurname=Lerena&q.fatherSurname.exact=on&q.motherSurname=Lerena&q.motherSurname.exact=on",
@@ -1898,7 +1907,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJY-DSWM-M",
 "volumes": []
@@ -2277,7 +2287,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-D9GN-8",
 "volumes": []
@@ -2331,7 +2342,8 @@
 ],
 "places": [
 "montevideo",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/full-text/results?count=100&q.text=%22esclava%20de%20Don%20Sancho%20Lerena%22",
 "volumes": [],
@@ -2476,7 +2488,8 @@
 ],
 "places": [
 "montevideo",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/collection/1837849",
 "volumes": []
@@ -2543,6 +2556,7 @@
 "places": [
 "montevideo",
 "sanjose",
+"sanjosedemayo",
 "trinidad"
 ],
 "href": "https://www.familysearch.org/search/collection/1837849",
@@ -2640,6 +2654,7 @@
 ],
 "places": [
 "sanjose",
+"sanjosedemayo",
 "trinidad"
 ],
 "href": "https://www.familysearch.org/search/collection/4134697",
@@ -2809,6 +2824,7 @@
 ],
 "places": [
 "sanjose",
+"sanjosedemayo",
 "trinidad"
 ],
 "href": "https://www.familysearch.org/search/collection/1837849",
@@ -3035,7 +3051,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/collection/4134697",
 "volumes": []
@@ -3061,7 +3078,8 @@
 "sotura"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/collection/4134697",
 "volumes": []
@@ -3086,7 +3104,8 @@
 "sotura"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/collection/4134697",
 "volumes": []
@@ -3106,7 +3125,8 @@
 "sotura"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/collection/1837849",
 "volumes": []
@@ -3224,6 +3244,7 @@
 "places": [
 "flores",
 "sanjose",
+"sanjosedemayo",
 "trinidad"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS27-C9XF-7",
@@ -3248,7 +3269,8 @@
 "pelaez"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-D9PH-2",
 "volumes": []
@@ -3271,7 +3293,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-D9PR-J",
 "volumes": []
@@ -3374,7 +3397,8 @@
 "pelaez"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-D9L5-H",
 "volumes": []
@@ -3468,7 +3492,8 @@
 "montano"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-D9PN-8",
 "volumes": []
@@ -3488,7 +3513,8 @@
 "montano"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-D9GJ-5",
 "volumes": []
@@ -3510,7 +3536,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS27-CS95-4",
 "volumes": []
@@ -3529,7 +3556,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-D9GJ-5",
 "volumes": []
@@ -3809,6 +3837,7 @@
 ],
 "places": [
 "sanjose",
+"sanjosedemayo",
 "santacruz",
 "trinidad"
 ],
@@ -6488,7 +6517,8 @@
 ],
 "places": [
 "flores",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS2C-23NG-T",
 "volumes": []
@@ -6766,7 +6796,8 @@
 ],
 "places": [
 "montevideo",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKH-67FM",
 "volumes": []
@@ -6789,7 +6820,8 @@
 ],
 "places": [
 "flores",
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/search/record/results",
 "volumes": [],
@@ -7999,7 +8031,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS27-J7G6-H",
 "volumes": []
@@ -8018,7 +8051,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS27-J7GL-4",
 "volumes": []
@@ -8198,7 +8232,8 @@
 "lerena"
 ],
 "places": [
-"sanjose"
+"sanjose",
+"sanjosedemayo"
 ],
 "href": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS27-J7GN-8",
 "volumes": []
