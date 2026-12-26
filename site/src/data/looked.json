@@ -9,6 +9,9 @@
 "data/tree-page/atlas-data.json": "329ade9eed30e9ed",
 "data/tree-page/place_map.json": "521d1aeecf48abc2"
 },
+"living": {
+"names": 7
+},
 "surnameKey": {
 "abella": "abella",
 "aguilar": "aguilar",
