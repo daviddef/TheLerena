@@ -10764,5 +10764,474 @@
   "last_attested_alive": "-",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "James TAYLOR (m. Harriet Reynolds 1824; father of William Taylor)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Harriet REYNOLDS (m. James Taylor 1824)",
+  "born_est": "1803c",
+  "last_attested_alive": "1803c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William TAYLOR (infant son of James and Harriet; 1824-1825)",
+  "born_est": "1824-12-29",
+  "last_attested_alive": "1824-12-29",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Alfred Sidney WOOD (m. Agnes Walker Taylor 1918)",
+  "born_est": "1882-05-24",
+  "last_attested_alive": "1882-05-24",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Fanny Helen JEFFERYS (m. William John Taylor 1892)",
+  "born_est": "1871c",
+  "last_attested_alive": "1871c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ronald William James DALLING (1903-1975)",
+  "born_est": "1903-02-26",
+  "last_attested_alive": "1903-02-26",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ellen Kathleen Margaret DALLING (1906-1907)",
+  "born_est": "1906",
+  "last_attested_alive": "1906",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Archibald Henry DALLING (1908)",
+  "born_est": "1908",
+  "last_attested_alive": "1908",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Albert Edward BURTON (1902-1976)",
+  "born_est": "1902",
+  "last_attested_alive": "1902",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John BRAYLEY (c.1747-1815; m. Ann Snow 1777)",
+  "born_est": "1747c",
+  "last_attested_alive": "1747c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ann SNOW (m. John Brayley 1777)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John BRAYLEY (bapt. 1780; son of John and Ann, Westleigh)",
+  "born_est": "1780",
+  "last_attested_alive": "1780",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary BRAYLEY (bapt. 1783; daughter of John and Ann, Westleigh)",
+  "born_est": "1783",
+  "last_attested_alive": "1783-Mar-30",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "George BRAYLEY (bapt. 1785; son of John and Ann, Westleigh)",
+  "born_est": "1785",
+  "last_attested_alive": "1785-Dec-25",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Elizabeth BRAYLEY (bapt. 1791; daughter of John and Ann, Westleigh)",
+  "born_est": "1791",
+  "last_attested_alive": "1791-May-22",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Grace BRAYLEY (bapt. 1794; daughter of John and Ann, Westleigh)",
+  "born_est": "1794",
+  "last_attested_alive": "1794-Feb-23",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "John BRAYLEY (bapt. 1797; son of John and Ann, Westleigh)",
+  "born_est": "1797",
+  "last_attested_alive": "1797",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Robert BRAYLEY (bapt. 1799; son of John and Ann, Westleigh)",
+  "born_est": "1799",
+  "last_attested_alive": "1799",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ann BRAYLEY (bapt. 1806; daughter of William and Peggy, Westleigh)",
+  "born_est": "1806",
+  "last_attested_alive": "1806",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Margaret BRAYLEY (bapt. 1809; daughter of William and Peggy, Westleigh)",
+  "born_est": "1809",
+  "last_attested_alive": "1809",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William BRAYLEY (bapt. 1811; probably the son of William and Peggy, Westleigh)",
+  "born_est": "1811",
+  "last_attested_alive": "1811-Dec-08",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Elizabeth BRAYLEY (1817-1818; daughter of William, mason, and Margaret, Bideford)",
+  "born_est": "1817",
+  "last_attested_alive": "1817",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John BRAYLEY (sailor; m. Catherine Davey 1809, Westleigh)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Catherine DAVEY (m. John Brayley 1809; probably Katherine Dave bapt. Fremington 1776)",
+  "born_est": "1776",
+  "last_attested_alive": "1776",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Agnes BRAYLEY (bapt. 1810; daughter of John, sailor, and Catharine, Westleigh)",
+  "born_est": "1810",
+  "last_attested_alive": "1810-Dec-26",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Catharine BRAYLEY (m. James Cutland 1837; bapt. Westleigh 1812)",
+  "born_est": "1812",
+  "last_attested_alive": "1812",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Jane BRAYLEY (bapt. 1814; daughter of John, sailor, and Catharine, Westleigh)",
+  "born_est": "1814",
+  "last_attested_alive": "1814-Nov-20",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "James CUTLAND (m. Catharine Brailey 1837)",
+  "born_est": "1812",
+  "last_attested_alive": "1812",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William DAVEY (m. Agnes Oatway 1769, Fremington)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Agnes OATWAY (m. William Davey 1769; probably bapt. Fremington 1746)",
+  "born_est": "1746",
+  "last_attested_alive": "1746",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Thomas DAVEY (bapt. 1771; infant, Fremington)",
+  "born_est": "1771",
+  "last_attested_alive": "1771",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John DAVEY (bapt. 1773, Fremington)",
+  "born_est": "1773",
+  "last_attested_alive": "1773",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Richard DAVEY (bapt. 1785, Fremington)",
+  "born_est": "1785",
+  "last_attested_alive": "1785",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Gregory REED (1746-1820; pauper shoemaker; father of Peggy Reed)",
+  "born_est": "1746-03-17",
+  "last_attested_alive": "1746-03-17",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Margaret WYBOURN (1750-1819; wife of Gregory Reed)",
+  "born_est": "1750-10-01",
+  "last_attested_alive": "1750-10-01",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John WYBOURN (Waybourne; m. Mary Hunt 1743)",
+  "born_est": "-",
+  "last_attested_alive": "1743-Apr-12",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Mary HUNT (m. John Wybourn 1743)",
+  "born_est": "-",
+  "last_attested_alive": "1743-Apr-12",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "John REED (b. 1712; stonemason; m. Catherine Dowdle 1736)",
+  "born_est": "1712-11-06",
+  "last_attested_alive": "1712-11-06",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Catherine DOWDLE (b. 1710; m. John Reed 1736)",
+  "born_est": "1710",
+  "last_attested_alive": "1710",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William REED (b. 1685; m. Christian Jewell 1710)",
+  "born_est": "1685-08-02",
+  "last_attested_alive": "1685-08-02",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Christian JEWELL (b. 1686; m. William Reed 1710)",
+  "born_est": "1686-06-19",
+  "last_attested_alive": "1686-06-19",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Samuel JEWELL (m. Willmote Joans 1685)",
+  "born_est": "-",
+  "last_attested_alive": "1685-Aug-02",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Willmote JOANS (m. Samuel Jewell 1685)",
+  "born_est": "-",
+  "last_attested_alive": "1685-Aug-02",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Matthew REED (m. Anne Hedden 1671)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Anne HEDDEN (bapt. 1644; m. Matthew Reed 1671)",
+  "born_est": "1644",
+  "last_attested_alive": "1644",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John DOWDLE (b. 1686, Shirwell; m. Eleanor Long 1706)",
+  "born_est": "1686",
+  "last_attested_alive": "1686",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Eleanor LONG (m. John Dowdle 1706)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Gregory DOWDAL (bapt. 1655, Shirwell; m. Edith Laramy 1680)",
+  "born_est": "1655",
+  "last_attested_alive": "1655",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Edith LARAMY (m. Gregory Dowdal 1680)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Eleanor REED (bapt. 1772; daughter of Gregory and Margaret, Braunton)",
+  "born_est": "1772",
+  "last_attested_alive": "1772-Aug-18",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Margaret REED (1774-1776; first of the name, daughter of Gregory and Margaret, Braunton)",
+  "born_est": "1774",
+  "last_attested_alive": "1774",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary REED (bapt. 1778; daughter of Gregory and Margaret, Braunton)",
+  "born_est": "1778",
+  "last_attested_alive": "1778",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Anne REED (bapt. 1781; daughter of Gregory and Margaret, Braunton)",
+  "born_est": "1781",
+  "last_attested_alive": "1781-Feb-18",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "John REED (bapt. 1784; son of Gregory and Margaret, Braunton)",
+  "born_est": "1784",
+  "last_attested_alive": "1784-Apr-09",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "George REED (bapt. 1787; son of Gregory and Margaret, Braunton)",
+  "born_est": "1787",
+  "last_attested_alive": "1787-Jan-28",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Kitty REED (bapt. 1789; daughter of Gregory and Margaret, Braunton)",
+  "born_est": "1789",
+  "last_attested_alive": "1789-Jun-14",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Gregory REED (bapt. 1792; son of Gregory and Margaret, Braunton)",
+  "born_est": "1792",
+  "last_attested_alive": "1792",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Elizabeth BRAYLEY (Bonning, probably; wife of John Walker Brailey)",
+  "born_est": "1852",
+  "last_attested_alive": "1852",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Rosie Helen BRAYLEY (1878-1959)",
+  "born_est": "1878",
+  "last_attested_alive": "1878",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "John Walker BRAYLEY (b. 1880; son of John Walker and Elizabeth)",
+  "born_est": "1880",
+  "last_attested_alive": "1880",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "George Temple BRAYLEY (b. 1882; son of John Walker and Elizabeth)",
+  "born_est": "1882",
+  "last_attested_alive": "1882",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William Ewart BRAYLEY (b. 1885; Royal Navy; son of John Walker and Elizabeth)",
+  "born_est": "1885",
+  "last_attested_alive": "1885",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mabel Isabella BRAYLEY (b. 1887; daughter of John Walker and Elizabeth)",
+  "born_est": "1887",
+  "last_attested_alive": "1887",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Archibald BRAYLEY (b. 1890; son of John Walker and Elizabeth)",
+  "born_est": "1890",
+  "last_attested_alive": "1890",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William Archibald TAYLOR (b. 1893 Swansea; son of William John)",
+  "born_est": "1893",
+  "last_attested_alive": "1893",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Gladys Helen TAYLOR (b. 1900; m. SELLEY 1921)",
+  "born_est": "1900",
+  "last_attested_alive": "1900",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William Henry SELLEY (m. Gladys Helen Taylor 1921)",
+  "born_est": "1897",
+  "last_attested_alive": "1897",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  }
 ]

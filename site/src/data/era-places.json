@@ -147,6 +147,11 @@
   "Estado Oriental del Uruguay": {
    "region": "uruguay"
   },
+  "Exeter, Devon": {
+   "lat": 50.72,
+   "lon": -3.53,
+   "region": "england"
+  },
   "Flores, Uruguay": {
    "lat": -33.6,
    "lon": -56.85,
@@ -157,6 +162,11 @@
    "lon": -56.21,
    "region": "uruguay"
   },
+  "Fremington, Devon": {
+   "lat": 51.07,
+   "lon": -4.13,
+   "region": "england"
+  },
   "Gualeguaychu": null,
   "Haddington, East Lothian": {
    "lat": 55.96,
@@ -166,6 +176,11 @@
   "Holborn, London": {
    "lat": 51.52,
    "lon": -0.12,
+   "region": "england"
+  },
+  "Ilminster, Somerset": {
+   "lat": 50.93,
+   "lon": -2.91,
    "region": "england"
   },
   "Islas de Canarias": null,
@@ -192,6 +207,11 @@
   "Mal Abrigo, San Jose, Uruguay": null,
   "Mendoza": null,
   "Mendoza, Argentina": null,
+  "Monkleigh, Devon": {
+   "lat": 50.96,
+   "lon": -4.23,
+   "region": "england"
+  },
   "Montevideo": {
    "lat": -34.9,
    "lon": -56.19,
@@ -328,7 +348,17 @@
    "lon": -56.85,
    "region": "uruguay"
   },
+  "Shirwell, Devon": {
+   "lat": 51.12,
+   "lon": -4.0,
+   "region": "england"
+  },
   "South Africa": null,
+  "South Pool, Devon": {
+   "lat": 50.24,
+   "lon": -3.76,
+   "region": "england"
+  },
   "Spain": null,
   "Spain, presumably Andalusia": null,
   "Spain, presumably Andalusia (his son is \"natural de Andalucia\"; CORDOBA comes from a tree)": null,
@@ -342,6 +372,10 @@
    "lon": -0.12,
    "region": "england"
   },
+  "Suffolk": {
+   "region": "england"
+  },
+  "Swansea, Wales": null,
   "Tenerife, Canary Islands": null,
   "Transvaal": {
    "region": "transvaal"

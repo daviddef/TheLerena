@@ -212,6 +212,43 @@
     {
      "kind": "today",
      "line": "from",
+     "place": "Westleigh, Devon",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "from Westleigh, Devon: the United Kingdom today",
+     "grade": "doc"
+    }
+   ],
+   [
+    {
+     "kind": "today",
+     "line": "from",
+     "place": "Westleigh, Devon",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "from Westleigh, Devon: the United Kingdom today",
+     "grade": "doc"
+    },
+    {
+     "kind": "today",
+     "line": "spouse",
+     "place": "Braunton, Devon",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "spouse of Braunton, Devon: the United Kingdom today",
+     "grade": "doc"
+    }
+   ],
+   [
+    {
+     "kind": "today",
+     "line": "from",
      "place": "West Leigh by Coldridge, Devon",
      "svg": "uk-flags--era-1922.svg",
      "flag": "uk-flags--era-1922",
@@ -260,6 +297,7 @@
    ]
   ],
   "temple": [
+   null,
    [
     {
      "kind": "today",
@@ -918,6 +956,30 @@
    ]
   ],
   "taylor": [
+   [
+    {
+     "kind": "today",
+     "line": "from",
+     "place": "Worlingworth, Suffolk",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "from Worlingworth, Suffolk: the United Kingdom today",
+     "grade": "doc"
+    },
+    {
+     "kind": "today",
+     "line": "spouse",
+     "place": "Suffolk",
+     "svg": "uk-flags--era-1922.svg",
+     "flag": "uk-flags--era-1922",
+     "country": "GB",
+     "year": null,
+     "label": "spouse of Suffolk: the United Kingdom today",
+     "grade": "doc"
+    }
+   ],
    [
     {
      "kind": "today",
