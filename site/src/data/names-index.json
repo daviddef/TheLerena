@@ -3551,6 +3551,11 @@
    "url": "/people/james-taylor-3/"
   },
   {
+   "name": "James Weavers",
+   "aliases": [],
+   "url": "/people/james-weavers/"
+  },
+  {
    "name": "Jane Brayley",
    "aliases": [],
    "url": "/people/jane-brayley/"
@@ -9000,6 +9005,12 @@
    "bearers": [
     "/people/maria-taylor-2/",
     "/people/maria-taylor/"
+   ],
+   "resolve": [
+    {
+     "near": "/people/james-weavers/",
+     "url": "/people/maria-taylor/"
+    }
    ]
   },
   {
@@ -9232,6 +9243,12 @@
    "bearers": [
     "/people/maria-taylor-2/",
     "/people/maria-taylor/"
+   ],
+   "resolve": [
+    {
+     "near": "/people/james-weavers/",
+     "url": "/people/maria-taylor/"
+    }
    ]
   },
   {

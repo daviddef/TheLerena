@@ -11328,9 +11328,9 @@
  {
   "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
   "born_est": "1815",
-  "last_attested_alive": "1815",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1887",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "John TAYLOR (bapt. 1817; son of James and Lydia, Worlingworth)",
@@ -11433,9 +11433,9 @@
  {
   "name": "Richard CUTLAND (bapt. 1848; son of James and Catharine, Instow)",
   "born_est": "1848",
-  "last_attested_alive": "1848",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1901",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "Sarah Jane CUTLAND (bapt. 1851; daughter of James and Catharine, Instow)",
@@ -11678,9 +11678,9 @@
  {
   "name": "Sarah MARSHALL (b. c.1842, Worlingworth; daughter of William and Maria)",
   "born_est": "1842c",
-  "last_attested_alive": "1842c",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1917",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "Alfred TAYLOR (b. c.1843, Worlingworth; tailor, Ipswich 1881; son of John Taylor, b. c.1821)",
@@ -11712,17 +11712,17 @@
  },
  {
   "name": "Eliza BALE (m. John Cutland 1862; Instow)",
-  "born_est": "-",
-  "last_attested_alive": "-",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "born_est": "1840",
+  "last_attested_alive": "1928",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "James BALE (father of Eliza Bale, bride of John Cutland 1862; Instow)",
   "born_est": "-",
-  "last_attested_alive": "1862-May-25",
-  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
-  "tier": "ALIVE AT"
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "John TAYLOR (b. c.1812, Horwood; farm labourer, Tawstock 1851; probably the father of Elizabeth Cutland, b. c.1848)",
@@ -11744,5 +11744,12 @@
   "last_attested_alive": "1835-05-27",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "James WEAVERS (b. c.1836, Wilby; farmer of eleven acres; probably the second husband of Maria Marshall, née Taylor)",
+  "born_est": "1836c",
+  "last_attested_alive": "1908",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  }
 ]

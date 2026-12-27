@@ -1291,5 +1291,23 @@
   "iso": "GB",
   "atlas_id": null,
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Georgeham, Devon": {
+  "name": "Georgeham",
+  "lat": 51.11,
+  "lon": -4.21,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Wilby, Suffolk": {
+  "name": "Wilby",
+  "lat": 52.33,
+  "lon": 1.28,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }

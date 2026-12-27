@@ -1,12 +1,12 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 389,
+  "households": 390,
   "keptBack": 2,
   "children": 889,
   "withChildren": 288,
-  "withNone": 101,
-  "marriage": 296,
+  "withNone": 102,
+  "marriage": 297,
   "together": 41,
   "alone": 50,
   "tree": 2,
@@ -4311,7 +4311,7 @@
     {
      "name": "Eliza BALE",
      "href": "/people/eliza-bale/",
-     "dates": "",
+     "dates": "1840–1928",
      "via": "a parent on their own",
      "note": "PROBABLE (tier B): the Instow marriage of 25 May 1862 (Findmypast GBPRS/DEV2/MAR/390/1, opened, tier A for the entry) names the bride's father as James Bale"
     }
@@ -4355,7 +4355,7 @@
     {
      "name": "Richard CUTLAND",
      "href": "/people/richard-cutland/",
-     "dates": "b. 1848",
+     "dates": "1848–1901",
      "via": "a marriage in the register",
      "note": "PROBABLE (tier B): Instow baptism to James and Catherine Cutland (a list row, 1848); that they are the James Cutland and Catharine Brayley who married at Horwood on 12 February 1837 is by forenames and place (they are at Worlington, Instow, from 1841 to 1881)"
     },
@@ -4469,7 +4469,7 @@
     {
      "name": "Maria TAYLOR",
      "href": "/people/maria-taylor/",
-     "dates": "b. 1815",
+     "dates": "1815–1887",
      "via": "a marriage in the register"
     },
     {
@@ -6796,6 +6796,16 @@
      "note": "Cordon, Montevideo, baptism of 30 August 1837 (DGS film 007713388, frame 1007): 'hijo natural de Maria Lusinda la Vega de nacion Conga, negra esclava de Dn Pedro Llerena y de Da Vicenta la Vega'; no father is named."
     }
    ]
+  },
+  {
+   "head": "Maria TAYLOR",
+   "headHref": "/people/maria-taylor/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "James WEAVERS",
+   "spouseHref": "/people/james-weavers/",
+   "born": "1815",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Hoxne marriage index, June quarter of 1861, volume 4A page 775 (Findmypast BMD/M/1861/2/AZ/002061/037, opened in round 34, tier A for the row), which offers the brides 'Maria Marshall' or 'Eliza Mutimer'; the returns of 1871 and 1881 at Wilby (opened, tier A) have James Weavers, farmer, with Maria, wife, born Worlingworth, and a Marshall girl as step-daughter and then grand-daughter; that this Maria is the Maria Taylor baptised in 1815 and the widow of William Marshall is by her birthplace, her widowhood, the Marshall daughter in the house in 1861 and the age at her death in 1887 (tier B)"
   },
   {
    "head": "Maria Teresa LERENA Sena",
@@ -9928,7 +9938,7 @@
     {
      "name": "Sarah MARSHALL",
      "href": "/people/sarah-marshall/",
-     "dates": "b. c. 1842",
+     "dates": "c. 1842–1917",
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B): the household of 1851 at the Road to Bedfield, Worlingworth (Findmypast GBC/1851/0008263269, opened, tier A) lists William and Maria Marshall with this child; that the wife is the Maria Taylor baptised in 1815 to James and Lydia is by elimination (tier B)"

@@ -182,6 +182,11 @@
    "lon": -4.13,
    "region": "england"
   },
+  "Georgeham, Devon": {
+   "lat": 51.11,
+   "lon": -4.21,
+   "region": "england"
+  },
   "Gualeguaychu": null,
   "Haddington, East Lothian": {
    "lat": 55.96,
@@ -474,6 +479,11 @@
   "Westleigh, Devon": {
    "lat": 51.04,
    "lon": -4.21,
+   "region": "england"
+  },
+  "Wilby, Suffolk": {
+   "lat": 52.33,
+   "lon": 1.28,
    "region": "england"
   },
   "Worlingworth, Suffolk": {
