@@ -14,6 +14,13 @@ import errands from "../data/errands.json";
 import places from "../data/places.json";
 import linesDrawing from "../data/lerena-lines.json";
 import { ledger as linesLedger } from "@daviddef/archive-kit/lib/lines.js";
+import HomeViews from "@daviddef/archive-kit/components/HomeViews.astro";
+import story from "../data/story.json";
+import directLine from "../data/direct-line.json";
+import questionsData from "../data/open-questions.json";
+/* The people file the /roots/ viewer is built from (tools/build-tree-page.py). HomeViews draws one star for each person in it who is dead and
+   drawn, with no name, and stops the build if a star could be a living person. */
+import treeFile from "../../../data/tree-page/tree.json";
 // Derived, not typed. A hand-written count here went stale within the week it was written.
 const WORDS = ["no","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen"];
 // The lines on /lines/: counted from the drawing's own data (tools/build-lines.py), never typed.
@@ -36,6 +43,37 @@ const stats = [
   [errands.length, "enquiries raised with an archive or an office, and what came back", "/errands/"],
   ["2,124", "people bear this surname in the whole world", "/name/"],
 ];
+
+/* The four pictures under the doors (Kit HomeViews, 27 December 2026). Every input is this archive's own data, nothing typed here:
+   COMPASS  the legs the story's own maps draw (story.json maps), each with the grade and the years the story gives it; a leg drawn twice is drawn once.
+   ORBIT    data/tree-page/tree.json, the file /roots/ is built from (it holds no living person).
+   CANVAS   the direct line as /direct-line/ draws it: the unbroken run of generations at the bottom of direct-line.json, so the joint the story leaves
+            open (generation 3) is never bridged. People come from people.json by slug; a living person is a row with `living` and nothing else.
+   PLAN     open-questions.json, in the archive's own order. */
+const placeOf = {};
+for (const m of story.maps) for (const pl of m.places) placeOf[pl.id] = { name: pl.name, lat: pl.lat, lon: pl.lon };
+const seenLeg = new Set();
+const homeLegs = [];
+for (const m of story.maps) for (const L of m.legs) {
+  const key = `${L.from}>${L.to}`;
+  if (seenLeg.has(key) || !placeOf[L.from] || !placeOf[L.to]) continue;
+  seenLeg.add(key);
+  homeLegs.push({ from: placeOf[L.from], to: placeOf[L.to], when: L.years || "family lore, no year", grade: L.grade });
+}
+const bySlug = new Map(people.map((p) => [p.slug, p]));
+const lineGens = directLine.people.slice().sort((a, b) => a.generation - b.generation);
+let runFrom = lineGens.length - 1;
+while (runFrom > 0 && lineGens[runFrom - 1].generation === lineGens[runFrom].generation - 1) runFrom--;
+const dash = (v) => (v && v !== "-" ? String(v) : "");
+const homeRows = lineGens.slice(runFrom).map((g, i) => {
+  const p = bySlug.get(g.slug) || {};
+  if (p.living) return { gen: String(i), living: true };
+  const partner = directLine.partners.find((q) => q.partnerOf === g.slug);
+  return { gen: String(i), born: dash(p.born), died: dash(p.died), place: dash(p.birthplace), spouse: partner ? "yes" : "",
+           hisSiblings: (p.siblings || []).map(() => 1) };
+});
+const ENT = { "&iacute;": "\u00ed", "&rsquo;": "\u2019", "&amp;": "&" };
+const homeQuestions = questionsData.map((q) => ({ q: String(q.q).replace(/&\w+;/g, (e) => ENT[e] ?? e), status: q.state }));
 ---
 <Base title="The Lerena Archive"
       eyebrow="Rosario · the Cape · the Rand · Brisbane"
@@ -82,6 +120,11 @@ const stats = [
     { href: u("/passport/"), name: "Read the passport", blurb: "Série A No. 07962, issued at Cape Town on Christmas Eve 1940. A birthplace, a birthday, and a profession in one word: Trainer.", cta: "See what it settles →" },
     { href: u("/hypotheses/"), name: "See what is unproved", blurb: "Every proposition the archive is entertaining but has not proved — what suggests it, what would settle it, and the two already retired as wrong.", cta: "Open questions →" },
   ]} />
+
+  <div style="margin-top:26px">
+    <HomeViews archive="lerena" legs={homeLegs} tree={treeFile} rows={homeRows} questions={homeQuestions}
+               planHref={u("/open-questions/")} planLabel="Open the questions" u={u} />
+  </div>
 </section>
 
 <section class="blk">
