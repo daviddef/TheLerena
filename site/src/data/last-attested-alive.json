@@ -11321,9 +11321,9 @@
  {
   "name": "Henry TAYLOR (bapt. 1812; son of James and Lydia, Worlingworth)",
   "born_est": "1812",
-  "last_attested_alive": "1832-Dec-24",
-  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
-  "tier": "ALIVE AT"
+  "last_attested_alive": "1812",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)",
@@ -11686,6 +11686,62 @@
   "name": "Alfred TAYLOR (b. c.1843, Worlingworth; tailor, Ipswich 1881; son of John Taylor, b. c.1821)",
   "born_est": "1843c",
   "last_attested_alive": "1843c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Elizabeth BENNETT (bapt. 1852, Newton Tracey; probably the wife of Richard Cutland, bapt. 1848; Horwood)",
+  "born_est": "1852",
+  "last_attested_alive": "1852",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Richard BENNETT (father of Elizabeth Bennett, bapt. 1852; Newton Tracey)",
+  "born_est": "-",
+  "last_attested_alive": "1852-Dec-26",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Marianne BENNETT (mother of Elizabeth Bennett, bapt. 1852; Newton Tracey)",
+  "born_est": "-",
+  "last_attested_alive": "1852-Dec-26",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "Eliza BALE (m. John Cutland 1862; Instow)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "James BALE (father of Eliza Bale, bride of John Cutland 1862; Instow)",
+  "born_est": "-",
+  "last_attested_alive": "1862-May-25",
+  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
+  "tier": "ALIVE AT"
+ },
+ {
+  "name": "John TAYLOR (b. c.1812, Horwood; farm labourer, Tawstock 1851; probably the father of Elizabeth Cutland, b. c.1848)",
+  "born_est": "1812c",
+  "last_attested_alive": "1812c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Honor TAYLOR (b. c.1784, Horwood; widow and pauper, Tawstock 1851; mother of John Taylor, b. c.1812)",
+  "born_est": "1784c",
+  "last_attested_alive": "1784c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William MARSHALL (bapt. 1835; son of William and Maria, Worlingworth)",
+  "born_est": "1835-05-27",
+  "last_attested_alive": "1835-05-27",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  }
