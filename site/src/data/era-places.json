@@ -4,6 +4,11 @@
   "Adolfo Alsina, Buenos Aires, Argentina": null,
   "Africa": null,
   "Andalusia, Spain (the 1812 padron says \"andaluz\"; CORDOVA LA LLANA is on his marriage act of 8 January 1791, not only on the trees)": null,
+  "Ardleigh, Essex": {
+   "lat": 51.92,
+   "lon": 1.02,
+   "region": "england"
+  },
   "Argentina": null,
   "Artigas, Uruguay": {
    "lat": -30.4,
@@ -163,6 +168,11 @@
    "lon": -56.52,
    "region": "uruguay"
   },
+  "Earl Soham, Suffolk": {
+   "lat": 52.23,
+   "lon": 1.28,
+   "region": "england"
+  },
   "Entre Rios": null,
   "Estado Oriental del Uruguay": {
    "region": "uruguay"
@@ -192,6 +202,11 @@
    "lon": -4.21,
    "region": "england"
   },
+  "Great Glemham, Suffolk": {
+   "lat": 52.21,
+   "lon": 1.45,
+   "region": "england"
+  },
   "Gualeguaychu": null,
   "Haddington, East Lothian": {
    "lat": 55.96,
@@ -206,6 +221,11 @@
   "Holborn, London": {
    "lat": 51.52,
    "lon": -0.12,
+   "region": "england"
+  },
+  "Horsleydown, Surrey": {
+   "lat": 51.5,
+   "lon": -0.06,
    "region": "england"
   },
   "Horwood, Devon": {
@@ -250,6 +270,11 @@
    "lat": -34.92,
    "lon": -57.95,
    "region": "buenos-aires"
+  },
+  "Landkey, Devon": {
+   "lat": 51.07,
+   "lon": -4.03,
+   "region": "england"
   },
   "Lima, PERU": null,
   "Llanstephan, Carmarthenshire": null,
@@ -458,10 +483,20 @@
    "lon": -0.12,
    "region": "england"
   },
+  "Stokenham, Devon": {
+   "lat": 50.27,
+   "lon": -3.69,
+   "region": "england"
+  },
   "Suffolk": {
    "region": "england"
   },
   "Swansea, Wales": null,
+  "Swimbridge, Devon": {
+   "lat": 51.04,
+   "lon": -4.02,
+   "region": "england"
+  },
   "Tawstock, Devon": {
    "lat": 51.04,
    "lon": -4.05,
@@ -471,6 +506,11 @@
   "Tiverton, Devon": {
    "lat": 50.9,
    "lon": -3.49,
+   "region": "england"
+  },
+  "Tonbridge, Kent": {
+   "lat": 51.19,
+   "lon": 0.27,
    "region": "england"
   },
   "Totnes, Devon": {
@@ -493,6 +533,11 @@
   },
   "Tucuman": null,
   "Tucuman, Argentina": null,
+  "Tudeley, Kent": {
+   "lat": 51.2,
+   "lon": 0.32,
+   "region": "england"
+  },
   "Uruguay": {
    "region": "uruguay"
   },
