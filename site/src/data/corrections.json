@@ -3107,5 +3107,228 @@
     "Arthur George TAYLOR (called George; bapt. 1854; son of Henry and Frances, Worlingworth; carpenter)"
    ]
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "severity": "serious",
+  "what_was_said": "That the children, the wife and the other household members whom the returns name were 'not entered, because no death is shown', and that a person with no death shown was therefore held out of the register (the register notes on the households of James and Richard Cutland, John Taylor of Tawstock, Eliza Bale, Alfred Taylor, the Weavers and Marshall household, Henry Dalling, Henry Albert Burton and Lucy Elizabeth Sweet, and the Taylor page, thirty-first to thirty-fourth rounds).",
+  "what_is_true": "A rule stricter than the archive's own. The living line (the birth year in tools/livingcheck.py, 1946 in 2026) decides: a person born before it is not living, with or without a death recorded, and a person a transcript names with an age, a birth year or a baptism before the line has a page. Thirty-seven people held out for want of a death are entered in the catch-up of 27 December 2026, every one probable, and the notes are corrected where they said otherwise. Two cases stay held out for another reason: no record gives the mother of Eliza Bale a surname, an age or a birth year, and the 1881 groom of Sarah Jane Cutland is an index row with no age.",
+  "how_it_was_caught": "David's correction of 27 December 2026 (a person born long before the living line cannot be held out as living); the held-out lists of the ledgers of rounds 31 to 34 were read against the register.",
+  "retired": "",
+  "who": "james-cutland-2;richard-cutland;elizabeth-bennett;elizabeth-cutland-3;john-taylor-5;eliza-bale;james-weavers;alfred-taylor;maria-taylor;henry-dalling;archibald-henry-dalling;albert-edward-burton;henry-albert-burton;lucy-elizabeth-taylor;caroline-taylor;sarah-jane-cutland;ann-cutland;mary-cutland;john-cutland-2;ellen-cutland;emily-cutland;richard-cutland-2;frank-cutland;betsy-cutland;john-cutland-3;william-h-cutland;ellen-cutland-2;edith-m-cutland;maud-cutland;jane-purham;elizabeth-purham;rachel-purham;mary-taylor;ann-taylor-2;henry-taylor-4;richard-taylor;john-taylor-6;harriet-taylor;william-taylor-8;jane-marshall;alfred-j-taylor;herbert-c-taylor;sylvia-mary-dalling;edith-may-dalling;charles-william-burton;kathleen-alice-sweet;sidney-william-henry-wood;eileen-m-bell;harold-c-w-bell;thomas-mutimer;caroline-mutimer;thomas-w-mutimer;william-mutimer",
+  "for": [
+   [
+    "/people/james-cutland-2/",
+    "James CUTLAND (bapt. 1845; son of James and Catharine, Instow)"
+   ],
+   [
+    "/people/richard-cutland/",
+    "Richard CUTLAND (bapt. 1848; son of James and Catharine, Instow)"
+   ],
+   [
+    "/people/elizabeth-bennett/",
+    "Elizabeth BENNETT (bapt. 1852, Newton Tracey; probably the wife of Richard Cutland, bapt. 1848; Horwood)"
+   ],
+   [
+    "/people/elizabeth-cutland-3/",
+    "Elizabeth CUTLAND (b. c.1848, Tawstock; wife of James Cutland, bapt. 1845; Westleigh and Fremington)"
+   ],
+   [
+    "/people/john-taylor-5/",
+    "John TAYLOR (b. c.1812, Horwood; farm labourer, Tawstock 1851; probably the father of Elizabeth Cutland, b. c.1848)"
+   ],
+   [
+    "/people/eliza-bale/",
+    "Eliza BALE (m. John Cutland 1862; Instow)"
+   ],
+   [
+    "/people/james-weavers/",
+    "James WEAVERS (b. c.1836, Wilby; farmer of eleven acres; probably the second husband of Maria Marshall, née Taylor)"
+   ],
+   [
+    "/people/alfred-taylor/",
+    "Alfred TAYLOR (b. c.1843, Worlingworth; tailor, Ipswich 1881; son of John Taylor, b. c.1821)"
+   ],
+   [
+    "/people/maria-taylor/",
+    "Maria TAYLOR (bapt. 1815; daughter of James and Lydia, Worlingworth)"
+   ],
+   [
+    "/people/henry-dalling/",
+    "Henry DALLING (m. Isabella Temple Taylor 1900)"
+   ],
+   [
+    "/people/archibald-henry-dalling/",
+    "Archibald Henry DALLING (1908)"
+   ],
+   [
+    "/people/albert-edward-burton/",
+    "Albert Edward BURTON (1902-1976)"
+   ],
+   [
+    "/people/henry-albert-burton/",
+    "Henry Albert BURTON (m. Irene Taylor 1900)"
+   ],
+   [
+    "/people/lucy-elizabeth-taylor/",
+    "Lucy Elizabeth TAYLOR (m. SWEET)"
+   ],
+   [
+    "/people/caroline-taylor/",
+    "Caroline TAYLOR (b. c.1855, Sibton; wife of Arthur George Taylor; probably born Mutimer)"
+   ],
+   [
+    "/people/sarah-jane-cutland/",
+    "Sarah Jane CUTLAND (bapt. 1851; daughter of James and Catharine, Instow)"
+   ],
+   [
+    "/people/ann-cutland/",
+    "Ann CUTLAND (b. c.1867, Fremington; daughter of James and Elizabeth Cutland, 1871)"
+   ],
+   [
+    "/people/mary-cutland/",
+    "Mary CUTLAND (b. c.1869, Instow; daughter of James and Elizabeth Cutland, 1871 and 1881)"
+   ],
+   [
+    "/people/john-cutland-2/",
+    "John CUTLAND (b. c.1871, Instow; son of James and Elizabeth Cutland, 1871 and 1881)"
+   ],
+   [
+    "/people/ellen-cutland/",
+    "Ellen CUTLAND (b. c.1873, Westleigh; daughter of James and Elizabeth Cutland, 1881)"
+   ],
+   [
+    "/people/emily-cutland/",
+    "Emily CUTLAND (b. c.1876, Fremington; daughter of James and Elizabeth Cutland, 1881)"
+   ],
+   [
+    "/people/richard-cutland-2/",
+    "Richard CUTLAND (b. c.1878, Fremington; son of James and Elizabeth Cutland, 1881)"
+   ],
+   [
+    "/people/frank-cutland/",
+    "Frank CUTLAND (b. c.1881, Fremington; son of James and Elizabeth Cutland, 1881)"
+   ],
+   [
+    "/people/betsy-cutland/",
+    "Betsy CUTLAND (bapt. 1871, Horwood; written Bessie in the returns; daughter of Richard and Elizabeth Cutland)"
+   ],
+   [
+    "/people/john-cutland-3/",
+    "John CUTLAND (bapt. 1874, Westleigh; son of Richard and Elizabeth Cutland)"
+   ],
+   [
+    "/people/william-h-cutland/",
+    "William H. CUTLAND (b. c.1876, Westleigh; son of Richard and Elizabeth Cutland, 1881)"
+   ],
+   [
+    "/people/ellen-cutland-2/",
+    "Ellen CUTLAND (b. c.1880, Bideford; called Nellie; daughter of Richard and Elizabeth Cutland, 1881 and 1891)"
+   ],
+   [
+    "/people/edith-m-cutland/",
+    "Edith M. CUTLAND (b. c.1890, Westleigh; daughter of Richard and Elizabeth Cutland, 1891)"
+   ],
+   [
+    "/people/maud-cutland/",
+    "Maud CUTLAND (b. c.1882, Swansea; daughter in the household of Eliza Cutland, widow, 1901; general servant)"
+   ],
+   [
+    "/people/jane-purham/",
+    "Jane PURHAM (b. c.1897, Swansea; granddaughter in the household of Eliza Cutland, widow, 1911)"
+   ],
+   [
+    "/people/elizabeth-purham/",
+    "Elizabeth PURHAM (b. c.1902, Swansea; granddaughter in the household of Eliza Cutland, widow, 1911)"
+   ],
+   [
+    "/people/rachel-purham/",
+    "Rachel PURHAM (b. c.1905, Swansea; granddaughter in the household of Eliza Cutland, widow, 1911)"
+   ],
+   [
+    "/people/mary-taylor/",
+    "Mary TAYLOR (b. c.1819, Tawstock; wife of John Taylor, b. c.1812; a widow in 1861)"
+   ],
+   [
+    "/people/ann-taylor-2/",
+    "Ann TAYLOR (b. c.1841, Fremington; daughter of John and Mary Taylor, Tawstock 1851)"
+   ],
+   [
+    "/people/henry-taylor-4/",
+    "Henry TAYLOR (b. c.1846, Fremington; son of John and Mary Taylor, Tawstock 1851)"
+   ],
+   [
+    "/people/richard-taylor/",
+    "Richard TAYLOR (b. c.1851, Tawstock; son of John and Mary Taylor, 1851 and 1861)"
+   ],
+   [
+    "/people/john-taylor-6/",
+    "John TAYLOR (b. c.1854, Tawstock; son of John and Mary Taylor, 1861)"
+   ],
+   [
+    "/people/harriet-taylor/",
+    "Harriet TAYLOR (b. c.1857, Tawstock; daughter of John and Mary Taylor, 1861)"
+   ],
+   [
+    "/people/william-taylor-8/",
+    "William TAYLOR (b. c.1860, Tawstock; son of John and Mary Taylor, 1861)"
+   ],
+   [
+    "/people/jane-marshall/",
+    "Jane MARSHALL (b. c.1862, Wilby; step-daughter, 1871, and grand-daughter, 1881, in the household of James and Maria Weavers)"
+   ],
+   [
+    "/people/alfred-j-taylor/",
+    "Alfred J. TAYLOR (b. c.1868, Offton; son of Alfred Taylor, tailor, Ipswich 1881)"
+   ],
+   [
+    "/people/herbert-c-taylor/",
+    "Herbert C. TAYLOR (b. c.1871, Offton; son of Alfred Taylor, tailor, Ipswich 1881)"
+   ],
+   [
+    "/people/sylvia-mary-dalling/",
+    "Sylvia Mary DALLING (b. c.1911, Northam; daughter of Henry and Isabella Dalling)"
+   ],
+   [
+    "/people/edith-may-dalling/",
+    "Edith May DALLING (b. 1913; daughter of Henry and Isabella Dalling; Northam 1921)"
+   ],
+   [
+    "/people/charles-william-burton/",
+    "Charles William BURTON (b. 1907, Bideford; son of Henry Albert and Irene Burton)"
+   ],
+   [
+    "/people/kathleen-alice-sweet/",
+    "Kathleen Alice SWEET (b. 1910, Churston; daughter of William Norrish and Lucy Elizabeth Sweet)"
+   ],
+   [
+    "/people/sidney-william-henry-wood/",
+    "Sidney William Henry WOOD (b. 1920, Totnes district; son of Alfred Sidney and Agnes Walker Wood)"
+   ],
+   [
+    "/people/eileen-m-bell/",
+    "Eileen M. BELL (b. c.1905, Southwark; daughter of Charles William and Margaret Bell, 1911)"
+   ],
+   [
+    "/people/harold-c-w-bell/",
+    "Harold C. W. BELL (b. c.1907, Islington; son of Charles William and Margaret Bell, 1911)"
+   ],
+   [
+    "/people/thomas-mutimer/",
+    "Thomas MUTIMER (b. c.1827, Wilby; farm labourer, Worlingworth 1861; father of Caroline Mutimer)"
+   ],
+   [
+    "/people/caroline-mutimer/",
+    "Caroline MUTIMER (b. c.1831, Worlingworth; wife of Thomas Mutimer; mother of Caroline Mutimer)"
+   ],
+   [
+    "/people/thomas-w-mutimer/",
+    "Thomas W. MUTIMER (b. c.1858, Worlingworth; son of Thomas and Caroline Mutimer, 1861)"
+   ],
+   [
+    "/people/william-mutimer/",
+    "William MUTIMER (b. c.1860, Worlingworth; son of Thomas and Caroline Mutimer, 1861)"
+   ]
+  ]
  }
 ]

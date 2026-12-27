@@ -1,12 +1,12 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 393,
+  "households": 395,
   "keptBack": 2,
-  "children": 901,
-  "withChildren": 292,
-  "withNone": 101,
-  "marriage": 299,
+  "children": 932,
+  "withChildren": 300,
+  "withNone": 95,
+  "marriage": 301,
   "together": 41,
   "alone": 51,
   "tree": 2,
@@ -78,16 +78,6 @@
    "spouseHref": "/people/zacharias-baker/",
    "born": "1810",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Bideford marriage of 31 December 1845 (Findmypast GBPRS/DEV2/MAR/24597/2, transcript opened, tier A); that the bride Agnes Brailey, of full age, residence Back Lane, father John Brailey, is the Agnes baptised at Westleigh in 1810 is by forename and the father's forename, and no record names her mother"
-  },
-  {
-   "head": "Agnes Walker TAYLOR",
-   "headHref": "/people/agnes-walker-taylor/",
-   "via": "a marriage in the register",
-   "children": [],
-   "spouse": "Alfred Sidney WOOD",
-   "spouseHref": "/people/alfred-sidney-wood/",
-   "born": "1889",
-   "note": "<span class=\"hh-lk\">the couple</span>Married 1918 at Devonport (Findmypast, tier A for the act's index entry)"
   },
   {
    "head": "Albin CHAVEZ",
@@ -394,6 +384,48 @@
    "spouseHref": "/people/felicinda-alvarez/",
    "born": "1886",
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad parish marriage book Sept 1911 - Apr 1923 (machine transcript, 29 Oct 2026)."
+  },
+  {
+   "head": "Alfred Sidney WOOD",
+   "headHref": "/people/alfred-sidney-wood/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Sidney William Henry WOOD",
+     "href": "/people/sidney-william-henry-wood/",
+     "dates": "b. 1920",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the son in the household of Alfred Sidney Wood in the return of 1921 (opened, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Agnes Walker TAYLOR",
+   "spouseHref": "/people/agnes-walker-taylor/",
+   "born": "1882",
+   "note": "<span class=\"hh-lk\">the couple</span>Married 1918 at Devonport (Findmypast, tier A for the act's index entry)"
+  },
+  {
+   "head": "Alfred TAYLOR",
+   "headHref": "/people/alfred-taylor/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Alfred J. TAYLOR",
+     "href": "/people/alfred-j-taylor/",
+     "dates": "b. c. 1868",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of Alfred Taylor, tailor, at Prospect Road, Ipswich, in 1881 (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Herbert C. TAYLOR",
+     "href": "/people/herbert-c-taylor/",
+     "dates": "b. c. 1871",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of Alfred Taylor, tailor, at Prospect Road, Ipswich, in 1881 (opened, tier A: the relationship is the return's own)"
+    }
+   ],
+   "born": "c. 1843"
   },
   {
    "head": "Andrea Albina LERENA",
@@ -1506,6 +1538,32 @@
    "spouse": "Maria PASTORINO",
    "spouseHref": "/people/maria-pastorino/",
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad civil death act of Adelaida Gazo, 15 Jun 1900 (machine transcript, 27 Oct 2026)."
+  },
+  {
+   "head": "Charles William BELL",
+   "headHref": "/people/charles-william-bell/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Eileen M. BELL",
+     "href": "/people/eileen-m-bell/",
+     "dates": "b. c. 1905",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the household of Charles William Bell in the return of 1911 (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Harold C. W. BELL",
+     "href": "/people/harold-c-w-bell/",
+     "dates": "b. c. 1907",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of Charles William Bell in the return of 1911 (opened, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Margaret Hellen Walker TAYLOR",
+   "spouseHref": "/people/margaret-hellen-walker-taylor/",
+   "note": "<span class=\"hh-lk\">the couple</span>Northam banns 22 November 1903; registered St Pancras, December quarter 1903"
   },
   {
    "head": "Cipriano LERENA",
@@ -3939,6 +3997,13 @@
      "dates": "b. 1902",
      "via": "a marriage in the register",
      "note": "Birth registered at Bideford 1902, mother's maiden name Taylor (tier A); probate tie probable"
+    },
+    {
+     "name": "Charles William BURTON",
+     "href": "/people/charles-william-burton/",
+     "dates": "b. 1907",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the son in the household of Henry Albert Burton in the returns of 1911 and 1921 (opened, tier A: the relationship is the return's own)"
     }
    ],
    "spouse": "Irene TAYLOR",
@@ -3978,6 +4043,21 @@
      "dates": "b. 1908",
      "via": "a marriage in the register",
      "note": "Northam baptism register: a child of Henry and Isabella Temple (Findmypast, tier A)"
+    },
+    {
+     "name": "Sylvia Mary DALLING",
+     "href": "/people/sylvia-mary-dalling/",
+     "dates": "b. c. 1911",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the household of Henry Dalling in the returns of 1911 and 1921 (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Edith May DALLING",
+     "href": "/people/edith-may-dalling/",
+     "dates": "b. 1913",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the daughter in the household of Henry Dalling in the return of 1921 (opened, tier A: the relationship is the return's own)"
     }
    ],
    "spouse": "Isabella Temple TAYLOR",
@@ -4431,7 +4511,64 @@
    "head": "James CUTLAND",
    "headHref": "/people/james-cutland-2/",
    "via": "a marriage in the register",
-   "children": [],
+   "children": [
+    {
+     "name": "Ann CUTLAND",
+     "href": "/people/ann-cutland/",
+     "dates": "b. c. 1867",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1871 (opened, tier A: the relationship is the return's own); that the head is the James Cutland baptised at Instow in 1845 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "Mary CUTLAND",
+     "href": "/people/mary-cutland/",
+     "dates": "b. c. 1869",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1871 and 1881 (opened, tier A: the relationship is the return's own); that the head is the James Cutland baptised at Instow in 1845 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "John CUTLAND",
+     "href": "/people/john-cutland-2/",
+     "dates": "b. c. 1871",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1871 and 1881 (opened, tier A: the relationship is the return's own); that the head is the James Cutland baptised at Instow in 1845 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "Ellen CUTLAND",
+     "href": "/people/ellen-cutland/",
+     "dates": "b. c. 1873",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1881 (opened, tier A: the relationship is the return's own); that the head is the James Cutland baptised at Instow in 1845 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "Emily CUTLAND",
+     "href": "/people/emily-cutland/",
+     "dates": "b. c. 1876",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1881 (opened, tier A: the relationship is the return's own); that the head is the James Cutland baptised at Instow in 1845 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "Richard CUTLAND",
+     "href": "/people/richard-cutland-2/",
+     "dates": "b. c. 1878",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1881 (opened, tier A: the relationship is the return's own); that the head is the James Cutland baptised at Instow in 1845 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "Frank CUTLAND",
+     "href": "/people/frank-cutland/",
+     "dates": "b. c. 1881",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1881 (opened, tier A: the relationship is the return's own); that the head is the James Cutland baptised at Instow in 1845 is by name, birthplace and household (tier B: see his page)"
+    }
+   ],
    "spouse": "Elizabeth CUTLAND",
    "spouseHref": "/people/elizabeth-cutland-3/",
    "born": "1845",
@@ -4734,7 +4871,16 @@
    "head": "John CUTLAND",
    "headHref": "/people/john-cutland/",
    "via": "a marriage in the register",
-   "children": [],
+   "children": [
+    {
+     "name": "Maud CUTLAND",
+     "href": "/people/maud-cutland/",
+     "dates": "b. c. 1882",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the household of the widow Eliza Cutland in 1901 (opened, tier A); that the widow is John Cutland's wife Eliza Bale is tier B (see her page)"
+    }
+   ],
    "spouse": "Eliza BALE",
    "spouseHref": "/people/eliza-bale/",
    "born": "c. 1840",
@@ -4828,22 +4974,6 @@
   },
   {
    "head": "John TAYLOR",
-   "headHref": "/people/john-taylor-5/",
-   "via": "a parent on their own",
-   "children": [
-    {
-     "name": "Elizabeth CUTLAND",
-     "href": "/people/elizabeth-cutland-3/",
-     "dates": "b. c. 1848",
-     "via": "a parent on their own",
-     "short": false,
-     "note": "PROBABLE (tier B): the return of 1851 at Tawstock (Findmypast GBC/1851/0009260819, opened, tier A) has Elizabeth Taylor, 3, born Tawstock, in the household of John Taylor, 39, born Horwood; that she is the wife of James Cutland (b. 1845), born at Tawstock about 1848, is by her forename, birth year and parish and by the Elizabeth Taylor of the marriage index of the December quarter of 1866 at Barnstaple (tier B); no record names her parents; her mother, Mary Taylor, is not entered (no death shown)"
-    }
-   ],
-   "born": "c. 1812"
-  },
-  {
-   "head": "John TAYLOR",
    "headHref": "/people/john-taylor-4/",
    "via": "a marriage in the register",
    "children": [
@@ -4874,6 +5004,73 @@
    "spouseHref": "/people/lydia-taylor/",
    "born": "c. 1821",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B), TIED TO THE SUFFOLK CHAIN ONLY THROUGH JOHN TAYLOR OF ABOUT 1821, WHOSE OWN TIE TO THE BAPTISM OF 1817 IS PROBABLE (round 32): the baptism of George (entry 29611, opened, tier A) names John and Lydia; the burial of a Lydia Taylor aged 28 on 18 September 1848 (opened, tier A) fits the mother; no record says she was John's wife"
+  },
+  {
+   "head": "John TAYLOR",
+   "headHref": "/people/john-taylor-5/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Ann TAYLOR",
+     "href": "/people/ann-taylor-2/",
+     "dates": "b. c. 1841",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of John Taylor, a farm labourer born at Horwood, and his wife Mary at Tawstock (the return of 1851, opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Henry TAYLOR",
+     "href": "/people/henry-taylor-4/",
+     "dates": "b. c. 1846",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of John Taylor, a farm labourer born at Horwood, and his wife Mary at Tawstock (the return of 1851, opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Elizabeth CUTLAND",
+     "href": "/people/elizabeth-cutland-3/",
+     "dates": "b. c. 1848",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the return of 1851 at Tawstock (Findmypast GBC/1851/0009260819, opened, tier A) has Elizabeth Taylor, 3, born Tawstock, in the household of John Taylor, 39, born Horwood; that she is the wife of James Cutland (b. 1845), born at Tawstock about 1848, is by her forename, birth year and parish and by the Elizabeth Taylor of the marriage index of the December quarter of 1866 at Barnstaple (tier B); no record names her parents; her mother, Mary Taylor, is not entered (no death shown)"
+    },
+    {
+     "name": "Richard TAYLOR",
+     "href": "/people/richard-taylor/",
+     "dates": "b. c. 1851",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of John Taylor, a farm labourer born at Horwood, and his wife Mary at Tawstock (the return of 1851 and 1861, opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "John TAYLOR",
+     "href": "/people/john-taylor-6/",
+     "dates": "b. c. 1854",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of John Taylor, a farm labourer born at Horwood, and his wife Mary at Tawstock (the return of 1861, opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Harriet TAYLOR",
+     "href": "/people/harriet-taylor/",
+     "dates": "b. c. 1857",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of John Taylor, a farm labourer born at Horwood, and his wife Mary at Tawstock (the return of 1861, opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-8/",
+     "dates": "b. c. 1860",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of John Taylor, a farm labourer born at Horwood, and his wife Mary at Tawstock (the return of 1861, opened, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Mary TAYLOR",
+   "spouseHref": "/people/mary-taylor/",
+   "born": "c. 1812",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): wife and husband in the household of 1851 at Tawstock (GBC/1851/0009260819, opened, tier A: the relationship is the return's own), and the head a widow in 1861"
   },
   {
    "head": "John TAYLOR",
@@ -6187,16 +6384,6 @@
    "note": "<span class=\"hh-lk\">the couple</span>Stated on her register row."
   },
   {
-   "head": "Lucy Elizabeth TAYLOR",
-   "headHref": "/people/lucy-elizabeth-taylor/",
-   "via": "a marriage in the register",
-   "children": [],
-   "spouse": "William Norrish SWEET",
-   "spouseHref": "/people/william-norrish-sweet/",
-   "born": "1881",
-   "note": "<span class=\"hh-lk\">the couple</span>Churston Ferrers, 24 April 1909 (parish act indexed, Findmypast GBPRS/DEV/MAR/40581/2, tier A)"
-  },
-  {
    "head": "Luis LERENA",
    "headHref": "/people/luis-lerena-3/",
    "via": "a marriage in the register",
@@ -6787,16 +6974,6 @@
    "spouse": "Casilda FERNANDEZ ALVAREZ",
    "spouseHref": "/people/casilda-fernandez-alvarez/",
    "note": "<span class=\"hh-lk\">the couple</span>San Jose marriage act of 17 Dec 1815 (certified copy, plate read 18 Oct 2026)."
-  },
-  {
-   "head": "Margaret Hellen Walker TAYLOR",
-   "headHref": "/people/margaret-hellen-walker-taylor/",
-   "via": "a marriage in the register",
-   "children": [],
-   "spouse": "Charles William BELL",
-   "spouseHref": "/people/charles-william-bell/",
-   "born": "1876",
-   "note": "<span class=\"hh-lk\">the couple</span>Northam banns 22 November 1903; registered St Pancras, December quarter 1903"
   },
   {
    "head": "Margarita LEAL",
@@ -8690,7 +8867,46 @@
    "head": "Richard CUTLAND",
    "headHref": "/people/richard-cutland/",
    "via": "a marriage in the register",
-   "children": [],
+   "children": [
+    {
+     "name": "Betsy CUTLAND",
+     "href": "/people/betsy-cutland/",
+     "dates": "b. 1871",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1871 (opened, tier A: the relationship is the return's own); that the head is the Richard Cutland baptised at Instow in 1848 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "John CUTLAND",
+     "href": "/people/john-cutland-3/",
+     "dates": "b. 1874",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1881 (opened, tier A: the relationship is the return's own); that the head is the Richard Cutland baptised at Instow in 1848 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "William H. CUTLAND",
+     "href": "/people/william-h-cutland/",
+     "dates": "b. c. 1876",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1881 (opened, tier A: the relationship is the return's own); that the head is the Richard Cutland baptised at Instow in 1848 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "Ellen CUTLAND",
+     "href": "/people/ellen-cutland-2/",
+     "dates": "b. c. 1880",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1881 and 1891 (opened, tier A: the relationship is the return's own); that the head is the Richard Cutland baptised at Instow in 1848 is by name, birthplace and household (tier B: see his page)"
+    },
+    {
+     "name": "Edith M. CUTLAND",
+     "href": "/people/edith-m-cutland/",
+     "dates": "b. c. 1890",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the return of 1891 (opened, tier A: the relationship is the return's own); that the head is the Richard Cutland baptised at Instow in 1848 is by name, birthplace and household (tier B: see his page)"
+    }
+   ],
    "spouse": "Elizabeth BENNETT",
    "spouseHref": "/people/elizabeth-bennett/",
    "born": "1848",
@@ -9406,6 +9622,41 @@
    ]
   },
   {
+   "head": "Thomas MUTIMER",
+   "headHref": "/people/thomas-mutimer/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Caroline TAYLOR",
+     "href": "/people/caroline-taylor/",
+     "dates": "b. c. 1855",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the christening at Worlingworth on 23 March 1856 names Thomas Mutimer as the father of a Caroline, and the return of 1861 has the household of Thomas Mutimer with a daughter Caroline of 5 born at Sibton (both opened on FamilySearch, tier A); that the girl is the bride of the index of 1878 is tier B"
+    },
+    {
+     "name": "Thomas W. MUTIMER",
+     "href": "/people/thomas-w-mutimer/",
+     "dates": "b. c. 1858",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of Thomas Mutimer in 1861 (opened on FamilySearch, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "William MUTIMER",
+     "href": "/people/william-mutimer/",
+     "dates": "b. c. 1860",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of Thomas Mutimer in 1861 (opened on FamilySearch, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Caroline MUTIMER",
+   "spouseHref": "/people/caroline-mutimer/",
+   "born": "c. 1827",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): husband and wife, head and wife, in the household of 1861 at Fingate Street, Worlingworth (opened on FamilySearch, tier A: the relationship is the return's own)"
+  },
+  {
    "head": "Tomas LLERENA",
    "headHref": "/people/tomas-llerena/",
    "via": "a parent on their own",
@@ -10073,6 +10324,23 @@
    "spouseHref": "/people/maria-taylor/",
    "born": "c. 1809",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Worlingworth marriage of 20 May 1834 (Suffolk Marriage Index XAUTO/FHS/SUFFOLK/MAR/00030921/2, transcript opened, tier A; the bride indexed Tayler in England Marriages); that the bride is the Maria baptised in 1815 to James and Lydia is by elimination (she is the only Maria Taylor baptised or married at Worlingworth in 1810-40 under mar* and tayl*), and no record names her father; the household of 1851 (GBC/1851/0008263269, opened, tier A) is theirs"
+  },
+  {
+   "head": "William Norrish SWEET",
+   "headHref": "/people/william-norrish-sweet/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Kathleen Alice SWEET",
+     "href": "/people/kathleen-alice-sweet/",
+     "dates": "b. 1910",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the daughter in the household of William Norrish Sweet in the return of 1921 (opened, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Lucy Elizabeth TAYLOR",
+   "spouseHref": "/people/lucy-elizabeth-taylor/",
+   "note": "<span class=\"hh-lk\">the couple</span>Churston Ferrers, 24 April 1909 (parish act indexed, Findmypast GBPRS/DEV/MAR/40581/2, tier A)"
   },
   {
    "head": "William REED",

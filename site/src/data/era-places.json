@@ -109,6 +109,11 @@
    "region": "uruguay"
   },
   "Chile": null,
+  "Churston Ferrers, Devon": {
+   "lat": 50.39,
+   "lon": -3.52,
+   "region": "england"
+  },
   "Ciudad de Buenos Aires, Argentina": {
    "lat": -34.6,
    "lon": -58.38,
@@ -219,6 +224,11 @@
    "region": "england"
   },
   "Islas de Canarias": null,
+  "Islington, London": {
+   "lat": 51.54,
+   "lon": -0.1,
+   "region": "england"
+  },
   "Italy": null,
   "Johannesburg": {
    "lat": -26.2,
@@ -283,6 +293,11 @@
   "Northam, Devon": {
    "lat": 51.02,
    "lon": -4.21,
+   "region": "england"
+  },
+  "Offton, Suffolk": {
+   "lat": 52.1,
+   "lon": 1.07,
    "region": "england"
   },
   "Paraguay": null,
@@ -425,6 +440,11 @@
    "lon": -3.76,
    "region": "england"
   },
+  "Southwark, London": {
+   "lat": 51.5,
+   "lon": -0.09,
+   "region": "england"
+  },
   "Spain": null,
   "Spain, presumably Andalusia": null,
   "Spain, presumably Andalusia (his son is \"natural de Andalucia\"; CORDOBA comes from a tree)": null,
@@ -451,6 +471,11 @@
   "Tiverton, Devon": {
    "lat": 50.9,
    "lon": -3.49,
+   "region": "england"
+  },
+  "Totnes, Devon": {
+   "lat": 50.43,
+   "lon": -3.69,
    "region": "england"
   },
   "Transvaal": {
