@@ -1,14 +1,14 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 383,
+  "households": 389,
   "keptBack": 2,
-  "children": 884,
-  "withChildren": 284,
-  "withNone": 99,
-  "marriage": 294,
-  "together": 40,
-  "alone": 47,
+  "children": 889,
+  "withChildren": 288,
+  "withNone": 101,
+  "marriage": 296,
+  "together": 41,
+  "alone": 50,
   "tree": 2,
   "moreThanTwoParents": 1,
   "carryTheLine": 2
@@ -4001,6 +4001,22 @@
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Worlingworth, 24 December 1832 (Suffolk Marriage Index XAUTO/FHS/SUFFOLK/MAR/00046538/1, transcript opened, tier A; the surname Burrows is the indexer's); that this Henry Taylor is the boy baptised in 1812 to James and Lydia is by forename, parish and year; the household of 1851 (GBC/1851/0008263230, opened, tier A) names Henry, 39, and Frances, 41, born Saxtead"
   },
   {
+   "head": "Honor TAYLOR",
+   "headHref": "/people/honor-taylor/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "John TAYLOR",
+     "href": "/people/john-taylor-5/",
+     "dates": "b. c. 1812",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): in the return of 1851 at Tawstock (Findmypast GBC/1851/0009260819, opened, tier A) Honor Taylor, widow, 67, born Horwood, is written as the 'mother' of the head, John Taylor, 39, born Horwood"
+    }
+   ],
+   "born": "c. 1784"
+  },
+  {
    "head": "Honorio ALVAREZ",
    "headHref": "/people/honorio-alvarez/",
    "via": "a marriage in the register",
@@ -4286,6 +4302,20 @@
    "spouse": "Felicia LERENA",
    "spouseHref": "/people/felicia-lerena-3/",
    "note": "<span class=\"hh-lk\">the couple</span>San Jose cathedral marriage entry of 25 May 1895 (read at the plate 4 November 2026)."
+  },
+  {
+   "head": "James BALE",
+   "headHref": "/people/james-bale/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Eliza BALE",
+     "href": "/people/eliza-bale/",
+     "dates": "",
+     "via": "a parent on their own",
+     "note": "PROBABLE (tier B): the Instow marriage of 25 May 1862 (Findmypast GBPRS/DEV2/MAR/390/1, opened, tier A for the entry) names the bride's father as James Bale"
+    }
+   ]
   },
   {
    "head": "James CUTLAND",
@@ -4677,6 +4707,16 @@
    "note": "<span class=\"hh-lk\">the couple</span>Westleigh, 7 December 1809 (register page read, tier A)"
   },
   {
+   "head": "John CUTLAND",
+   "headHref": "/people/john-cutland/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Eliza BALE",
+   "spouseHref": "/people/eliza-bale/",
+   "born": "c. 1840",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the Instow marriage of 25 May 1862 (Findmypast GBPRS/DEV2/MAR/390/1, ref 3064A/PR/1/7, opened, tier A for the entry) names John Cutland, of full age, father James Cutland, and Eliza Bale, of full age, father James Bale; that the groom is the son of James and Catharine is by his father's name, his parish and his age (tier B)"
+  },
+  {
    "head": "John DOWDLE",
    "headHref": "/people/john-dowdle/",
    "via": "a marriage in the register",
@@ -4745,6 +4785,22 @@
    "spouseHref": "/people/jane-sweet/",
    "born": "c. 1845",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): head and wife in the household of 1891 at Forward Cottage, Tiverton (GBC/1891/0012501333, opened, tier A: married, 46 and 45); the marriage itself is not found"
+  },
+  {
+   "head": "John TAYLOR",
+   "headHref": "/people/john-taylor-5/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Elizabeth CUTLAND",
+     "href": "/people/elizabeth-cutland-3/",
+     "dates": "b. c. 1848",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the return of 1851 at Tawstock (Findmypast GBC/1851/0009260819, opened, tier A) has Elizabeth Taylor, 3, born Tawstock, in the household of John Taylor, 39, born Horwood; that she is the wife of James Cutland (b. 1845), born at Tawstock about 1848, is by her forename, birth year and parish and by the Elizabeth Taylor of the marriage index of the December quarter of 1866 at Barnstaple (tier B); no record names her parents; her mother, Mary Taylor, is not entered (no death shown)"
+    }
+   ],
+   "born": "c. 1812"
   },
   {
    "head": "John TAYLOR",
@@ -8506,6 +8562,32 @@
    ]
   },
   {
+   "head": "Richard BENNETT",
+   "headHref": "/people/richard-bennett/",
+   "via": "parents named together",
+   "children": [
+    {
+     "name": "Elizabeth BENNETT",
+     "href": "/people/elizabeth-bennett/",
+     "dates": "b. 1852",
+     "via": "parents named together",
+     "note": "PROBABLE (tier B): the baptism of Elizabeth Bennett at Newton Tracey on 26 December 1852 names her father Richard Bennett and her mother Marianne (Findmypast GBPRS/DEV2/BAP/0257662, opened, tier A for the entry); that she is the wife of Richard Cutland in 1871 is by the birthplace (tier B)"
+    }
+   ],
+   "spouse": "Marianne BENNETT",
+   "spouseHref": "/people/marianne-bennett/"
+  },
+  {
+   "head": "Richard CUTLAND",
+   "headHref": "/people/richard-cutland/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Elizabeth BENNETT",
+   "spouseHref": "/people/elizabeth-bennett/",
+   "born": "1848",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): head and wife in the return of 1871 at Horwood Village (Findmypast GBC/1871/0005056417, opened, tier A); the marriage index of the March quarter of 1871 at Bideford names Richard Cutland alone, with two possible brides on the page (Elizabeth Bennett and one other, not named here); that the bride is Elizabeth Bennett, baptised at Newton Tracey on 26 December 1852, is by the wife's birthplace in the return (tier B)"
+  },
+  {
    "head": "Rodolfo B. LERENA Cardozo",
    "headHref": "/people/rodolfo-b-lerena-cardozo/",
    "via": "a marriage in the register",
@@ -9820,6 +9902,13 @@
    "headHref": "/people/william-marshall/",
    "via": "a marriage in the register",
    "children": [
+    {
+     "name": "William MARSHALL",
+     "href": "/people/william-marshall-2/",
+     "dates": "b. 1835",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the baptism of William at Worlingworth St Mary on 21 June 1835 (Findmypast GBPRS/B/220094501/1, opened, tier A) names his parents as William Marshall, labourer, and Maria; that they are the William Marshall and Maria Taylor who married there on 20 May 1834 is by their forenames, the parish and the order of the children (tier B); the baptism gives no maiden name"
+    },
     {
      "name": "John MARSHALL",
      "href": "/people/john-marshall/",

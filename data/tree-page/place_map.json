@@ -1266,13 +1266,30 @@
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  },
  "Tawstock, Devon": {
-  "name": null,
-  "lat": null,
-  "lon": null,
-  "country": null,
-  "iso": null,
+  "name": "Tawstock",
+  "lat": 51.04,
+  "lon": -4.05,
+  "country": "United Kingdom",
+  "iso": "GB",
   "atlas_id": null,
-  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
-  "suggest": []
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Horwood, Devon": {
+  "name": "Horwood",
+  "lat": 51.03,
+  "lon": -4.17,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Newton Tracey, Devon": {
+  "name": "Newton Tracey",
+  "lat": 51.04,
+  "lon": -4.12,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }
