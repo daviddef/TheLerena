@@ -994,9 +994,21 @@
    "eliza-bale",
    "james-bale",
    "john-taylor-5",
-   "honor-taylor"
+   "honor-taylor",
+   "elizabeth-king",
+   "sarah-ann-brayley",
+   "harriet-e-brayley",
+   "mary-phillips",
+   "joseph-phillips-3",
+   "ellen-phillips",
+   "harriet-phillips",
+   "emma-phillips",
+   "edith-phillips",
+   "frank-james",
+   "hannah-eliza-james",
+   "mary-sweet"
   ],
-  "count": 93
+  "count": 105
  },
  {
   "slug": "florida-uruguay",
@@ -1174,9 +1186,13 @@
    "sarah-marshall",
    "alfred-taylor",
    "william-marshall-2",
-   "james-weavers"
+   "james-weavers",
+   "arthur-george-taylor",
+   "caroline-taylor",
+   "william-taylor-7",
+   "emma-elizabeth-taylor"
   ],
-  "count": 75
+  "count": 79
  },
  {
   "slug": "flores",

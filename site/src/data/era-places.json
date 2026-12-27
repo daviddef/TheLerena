@@ -242,6 +242,7 @@
    "region": "buenos-aires"
   },
   "Lima, PERU": null,
+  "Llanstephan, Carmarthenshire": null,
   "Logrono": null,
   "Madrid": null,
   "Mal Abrigo, San Jose, Uruguay": null,
@@ -411,6 +412,11 @@
   "Shirwell, Devon": {
    "lat": 51.12,
    "lon": -4.0,
+   "region": "england"
+  },
+  "Sibton, Suffolk": {
+   "lat": 52.27,
+   "lon": 1.47,
    "region": "england"
   },
   "South Africa": null,

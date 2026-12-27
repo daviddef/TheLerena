@@ -1,14 +1,14 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 390,
+  "households": 393,
   "keptBack": 2,
-  "children": 889,
-  "withChildren": 288,
-  "withNone": 102,
-  "marriage": 297,
+  "children": 901,
+  "withChildren": 292,
+  "withNone": 101,
+  "marriage": 299,
   "together": 41,
-  "alone": 50,
+  "alone": 51,
   "tree": 2,
   "moreThanTwoParents": 1,
   "carryTheLine": 2
@@ -517,6 +517,33 @@
    "spouse": "Sabina SERENA",
    "spouseHref": "/people/sabina-lerena/",
    "note": "<span class=\"hh-lk\">the couple</span>Named together in the index entry. Exact-surname parent-pair query, father LERENA with mother LERENA, 38 results worldwide, 12 October 2026 - index-level."
+  },
+  {
+   "head": "Arthur George TAYLOR",
+   "headHref": "/people/arthur-george-taylor/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William TAYLOR",
+     "href": "/people/william-taylor-7/",
+     "dates": "b. c. 1877",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1881 at Shop Road, Worlingworth (Findmypast GBC/1881/0008597765, opened in round 35, tier A) has George Taylor, carpenter, his wife Caroline, born Sibton, a son of 4 and a daughter under one; the marriage index of the March quarter of 1878 offers the brides Mary Thorndike or Caroline Mutimer (the first name decides it)"
+    },
+    {
+     "name": "Emma Elizabeth TAYLOR",
+     "href": "/people/emma-elizabeth-taylor/",
+     "dates": "b. c. 1881",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the household of 1881 at Shop Road, Worlingworth (Findmypast GBC/1881/0008597765, opened in round 35, tier A) has George Taylor, carpenter, his wife Caroline, born Sibton, a son of 4 and a daughter under one; the marriage index of the March quarter of 1878 offers the brides Mary Thorndike or Caroline Mutimer (the first name decides it)"
+    }
+   ],
+   "spouse": "Caroline TAYLOR",
+   "spouseHref": "/people/caroline-taylor/",
+   "born": "1854",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the household of 1881 at Shop Road, Worlingworth (Findmypast GBC/1881/0008597765, opened in round 35, tier A) has George Taylor, carpenter, his wife Caroline, born Sibton, a son of 4 and a daughter under one; the marriage index of the March quarter of 1878 offers the brides Mary Thorndike or Caroline Mutimer (the first name decides it)"
   },
   {
    "head": "Arturo LERENA",
@@ -2572,16 +2599,6 @@
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad baptisms of 3 September 1891 (machine transcript, 26 Oct 2026)."
   },
   {
-   "head": "Elizabeth CUTLAND",
-   "headHref": "/people/elizabeth-cutland/",
-   "via": "a marriage in the register",
-   "children": [],
-   "spouse": "Joseph PHILLIPS",
-   "spouseHref": "/people/joseph-phillips/",
-   "born": "c. 1836",
-   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Instow marriage of 23 October 1859 (Findmypast GBPRS/DEV2/MAR/374/2, transcript opened, tier A): both of full age, her father James Cutland, his father Joseph Phillips; that her father is the James who married Catharine Brayley is by forename and place"
-  },
-  {
    "head": "Emilio Isidoro LERENA Recuero",
    "headHref": "/people/emilio-isidoro-lerena-recuero-2/",
    "via": "a marriage in the register",
@@ -3993,6 +4010,13 @@
      "dates": "b. 1837",
      "via": "a marriage in the register",
      "note": "PROBABLE (tier B): Worlingworth baptism naming Henry and Frances Taylor (entry 29596, 20 October 1837, opened, tier A); that they are the Henry Taylor baptised in 1812 and Frances Burrows, who married at Worlingworth on 24 December 1832 (Suffolk Marriage Index, opened, tier A), is by forenames and parish, and the household of 1851 (opened, tier A) is theirs"
+    },
+    {
+     "name": "Arthur George TAYLOR",
+     "href": "/people/arthur-george-taylor/",
+     "dates": "b. 1854",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): Worlingworth baptism of 21 April 1854 naming Henry (labourer) and Frances Taylor (Findmypast GBPRS/B/220104804/1, opened in round 35, tier A); the household of 1861 (Harry and Frances Tayler, with George, 7) and of 1881 (Henry, father of the head, George, carpenter) at Worlingworth (opened, tier A); the tie of the baptism to George is by the parents' names, the age and the parish"
     }
    ],
    "spouse": "Frances BURROWS",
@@ -4755,6 +4779,22 @@
   {
    "head": "John SWEET",
    "headHref": "/people/john-sweet/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Mary SWEET",
+     "href": "/people/mary-sweet/",
+     "dates": "b. c. 1874",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): daughter of the head in the household of 1901 at Churston Village (opened in round 35, tier A); that the head is the John Sweet of Forward Cottage, Tiverton, in 1891 is tier B"
+    }
+   ],
+   "born": "c. 1845"
+  },
+  {
+   "head": "John SWEET",
+   "headHref": "/people/john-sweet/",
    "via": "a marriage in the register",
    "children": [
     {
@@ -5083,6 +5123,65 @@
      "note": "PROBABLE (tier B): the Instow marriage act of 23 October 1859 names the groom's father as Joseph Phillips (tier A, the transcript opened); nothing else is known of him"
     }
    ]
+  },
+  {
+   "head": "Joseph PHILLIPS",
+   "headHref": "/people/joseph-phillips/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Mary PHILLIPS",
+     "href": "/people/mary-phillips/",
+     "dates": "b. c. 1867",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the households of 1881 and 1891 at Worlington, Instow (opened, tier A: the relationship is the return's own); that the head is the Joseph Phillips who married Elizabeth Cutland at Instow in 1859 is by the forename, the wife's birthplace and the place"
+    },
+    {
+     "name": "Joseph PHILLIPS",
+     "href": "/people/joseph-phillips-3/",
+     "dates": "b. c. 1869",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the households of 1881 and 1891 at Worlington, Instow (opened, tier A: the relationship is the return's own); that the head is the Joseph Phillips who married Elizabeth Cutland at Instow in 1859 is by the forename, the wife's birthplace and the place"
+    },
+    {
+     "name": "Ellen PHILLIPS",
+     "href": "/people/ellen-phillips/",
+     "dates": "b. c. 1871",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the households of 1881 and 1891 at Worlington, Instow (opened, tier A: the relationship is the return's own); that the head is the Joseph Phillips who married Elizabeth Cutland at Instow in 1859 is by the forename, the wife's birthplace and the place"
+    },
+    {
+     "name": "Harriet PHILLIPS",
+     "href": "/people/harriet-phillips/",
+     "dates": "b. c. 1873",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the households of 1881 and 1891 at Worlington, Instow (opened, tier A: the relationship is the return's own); that the head is the Joseph Phillips who married Elizabeth Cutland at Instow in 1859 is by the forename, the wife's birthplace and the place"
+    },
+    {
+     "name": "Emma PHILLIPS",
+     "href": "/people/emma-phillips/",
+     "dates": "b. c. 1875",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the households of 1881 and 1891 at Worlington, Instow (opened, tier A: the relationship is the return's own); that the head is the Joseph Phillips who married Elizabeth Cutland at Instow in 1859 is by the forename, the wife's birthplace and the place"
+    },
+    {
+     "name": "Edith PHILLIPS",
+     "href": "/people/edith-phillips/",
+     "dates": "b. c. 1880",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head and his wife in the households of 1881 and 1891 at Worlington, Instow (opened, tier A: the relationship is the return's own); that the head is the Joseph Phillips who married Elizabeth Cutland at Instow in 1859 is by the forename, the wife's birthplace and the place"
+    }
+   ],
+   "spouse": "Elizabeth CUTLAND",
+   "spouseHref": "/people/elizabeth-cutland/",
+   "born": "c. 1832",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): Instow marriage of 23 October 1859 (Findmypast GBPRS/DEV2/MAR/374/2, transcript opened, tier A): both of full age, her father James Cutland, his father Joseph Phillips; that her father is the James who married Catharine Brayley is by forename and place"
   },
   {
    "head": "Juan ALVAREZ",
@@ -9790,6 +9889,32 @@
    "spouseHref": "/people/g-m-williams/",
    "born": "1893",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the household of 1921 at Railway View, Kingswear (GBC/1921/RG15/10512/0035/01 and /02, opened, tier A: William Archibald Taylor, head, married, and Gertrude Mary Taylor, wife, born Exeter) and the Register of 1939 (TNA/R39/6915/6915E/009/14, opened, tier A: William A and Gertrud M, married); the marriage of June 1917 at Totnes (William A Taylor and Gertrude M Williams, initials only, tier B) gives her maiden name"
+  },
+  {
+   "head": "William BRAYLEY",
+   "headHref": "/people/william-brayley-2/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Sarah Ann BRAYLEY",
+     "href": "/people/sarah-ann-brayley/",
+     "dates": "b. 1835",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the daughter of William Brayley, a mason, and his wife Elizabeth in the returns of 1841 to 1861 at Bideford (opened in round 35, tier A); the baptism of 1835 names the parents by forename and trade (tier A); the tie of the household to the William baptised in 1811 is B-plus"
+    },
+    {
+     "name": "Harriet E. BRAYLEY",
+     "href": "/people/harriet-e-brayley/",
+     "dates": "b. c. 1854",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of William Brayley, a mason, and his wife Elizabeth in the returns of 1841 to 1861 at Bideford (opened in round 35, tier A); the baptism of 1835 names the parents by forename and trade (tier A); the tie of the household to the William baptised in 1811 is B-plus"
+    }
+   ],
+   "spouse": "Elizabeth KING",
+   "spouseHref": "/people/elizabeth-king/",
+   "born": "1811",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): Bideford marriage of 10 December 1832 (Findmypast GBPRS/M/514185515/1, opened in round 35, tier A for the act); the households of 1841 to 1861 at Bideford (opened, tier A) have William, a mason, with Elizabeth, wife, and a daughter baptised in 1835; that this William is the boy baptised at Westleigh in 1811 is by the names, the birthplace, the trade and the quarter of the town (no record names his father)"
   },
   {
    "head": "William BRAYLEY",
