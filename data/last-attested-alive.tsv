@@ -405,7 +405,7 @@ Kathleen Georgina TAYLOR	1870-11-04	1940-Feb-26	explicit death date on this pers
 William John TAYLOR	1870-11	1951-May-11	explicit death date on this person's row	DEATH
 Horace Archibald TAYLOR	1872-04-01	1934-Jan-18	explicit death date on this person's row	DEATH
 Isabella Temple TAYLOR ("Edie"; m. DALLING)	1874-09-10	1953-Dec	explicit death date on this person's row	DEATH
-Margaret Hellen Walker TAYLOR ("Maggie"; Helen in the baptism register; m. BELL)	1876-10-01	1903-Nov-22	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
+Margaret Hellen Walker TAYLOR ("Maggie"; Helen in the baptism register; m. BELL)	1876-10-01	1876-10-01	born_est only - a floor, not an attestation	BIRTH ONLY
 Irene TAYLOR ("Rene"; m. BURTON)	1879-02-01	1969-Mar-26	explicit death date on this person's row	DEATH
 Lucy Elizabeth TAYLOR (m. SWEET)	1881-08-04	1957-May-26	explicit death date on this person's row	DEATH
 Agnes Walker TAYLOR ("Aggie"; m. WOOD)	1889-08-03	1974-Apr-29	explicit death date on this person's row	DEATH
@@ -1570,7 +1570,7 @@ John BRAYLEY (bapt. 1797; son of John and Ann, Westleigh)	1797	1797	born_est onl
 Robert BRAYLEY (bapt. 1799; son of John and Ann, Westleigh)	1799	1799	born_est only - a floor, not an attestation	BIRTH ONLY
 Ann BRAYLEY (bapt. 1806; daughter of William and Peggy, Westleigh)	1806	1806	born_est only - a floor, not an attestation	BIRTH ONLY
 Margaret BRAYLEY (bapt. 1809; daughter of William and Peggy, Westleigh)	1809	1809	born_est only - a floor, not an attestation	BIRTH ONLY
-William BRAYLEY (bapt. 1811; probably the son of William and Peggy, Westleigh)	1811	1811-Dec-08	named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died	ALIVE AT
+William BRAYLEY (bapt. 1811; probably the son of William and Peggy, Westleigh)	1811	1811	born_est only - a floor, not an attestation	BIRTH ONLY
 Elizabeth BRAYLEY (1817-1818; daughter of William, mason, and Margaret, Bideford)	1817	1817	born_est only - a floor, not an attestation	BIRTH ONLY
 John BRAYLEY (sailor; m. Catherine Davey 1809, Westleigh)	-	-	born_est only - a floor, not an attestation	BIRTH ONLY
 Catherine DAVEY (m. John Brayley 1809; probably Katherine Dave bapt. Fremington 1776)	1776	1776	born_est only - a floor, not an attestation	BIRTH ONLY
@@ -1691,3 +1691,19 @@ John TAYLOR (b. c.1812, Horwood; farm labourer, Tawstock 1851; probably the fath
 Honor TAYLOR (b. c.1784, Horwood; widow and pauper, Tawstock 1851; mother of John Taylor, b. c.1812)	1784c	1784c	born_est only - a floor, not an attestation	BIRTH ONLY
 William MARSHALL (bapt. 1835; son of William and Maria, Worlingworth)	1835-05-27	1835-05-27	born_est only - a floor, not an attestation	BIRTH ONLY
 James WEAVERS (b. c.1836, Wilby; farmer of eleven acres; probably the second husband of Maria Marshall, née Taylor)	1836c	1908	explicit death date on this person's row	DEATH
+Elizabeth KING (b. c.1812, Llanstephan; wife of William Brayley, bapt. 1811; Bideford)	1812c	1812c	born_est only - a floor, not an attestation	BIRTH ONLY
+Arthur George TAYLOR (called George; bapt. 1854; son of Henry and Frances, Worlingworth; carpenter)	1854	1854	born_est only - a floor, not an attestation	BIRTH ONLY
+Sarah Ann BRAYLEY (b. 1835; daughter of William, mason, and Elizabeth; Bideford)	1835	1835	born_est only - a floor, not an attestation	BIRTH ONLY
+Harriet E. BRAYLEY (b. c.1854; daughter of William, mason, and Elizabeth; Bideford)	1854c	1854c	born_est only - a floor, not an attestation	BIRTH ONLY
+Mary PHILLIPS (b. c.1867, Bideford; daughter of Joseph and Elizabeth Phillips, 1891)	1867c	1867c	born_est only - a floor, not an attestation	BIRTH ONLY
+Joseph PHILLIPS (b. c.1869, Bideford; mason; son of Joseph and Elizabeth Phillips)	1869c	1869c	born_est only - a floor, not an attestation	BIRTH ONLY
+Ellen PHILLIPS (b. c.1871, Bideford; daughter of Joseph and Elizabeth Phillips, 1881)	1871c	1871c	born_est only - a floor, not an attestation	BIRTH ONLY
+Harriet PHILLIPS (b. c.1873, Instow; daughter of Joseph and Elizabeth Phillips, 1881)	1873c	1873c	born_est only - a floor, not an attestation	BIRTH ONLY
+Emma PHILLIPS (b. c.1875, Instow; daughter of Joseph and Elizabeth Phillips, 1881)	1875c	1875c	born_est only - a floor, not an attestation	BIRTH ONLY
+Edith PHILLIPS (b. c.1880, Instow; daughter of Joseph and Elizabeth Phillips)	1880c	1880c	born_est only - a floor, not an attestation	BIRTH ONLY
+Frank JAMES (b. c.1888, Instow; grandson of Joseph Phillips, 1891)	1888c	1888c	born_est only - a floor, not an attestation	BIRTH ONLY
+Hannah Eliza JAMES (b. c.1893, Instow; granddaughter of Joseph Phillips, 1901)	1893c	1893c	born_est only - a floor, not an attestation	BIRTH ONLY
+Mary SWEET (b. c.1874; daughter of John Sweet, Churston 1901)	1874c	1874c	born_est only - a floor, not an attestation	BIRTH ONLY
+Caroline TAYLOR (b. c.1855, Sibton; wife of Arthur George Taylor; probably born Mutimer)	1855c	1855c	born_est only - a floor, not an attestation	BIRTH ONLY
+William TAYLOR (b. c.1877, Worlingworth; son of George Taylor, carpenter, 1881)	1877c	1877c	born_est only - a floor, not an attestation	BIRTH ONLY
+Emma Elizabeth TAYLOR (b. c.1881, Worlingworth; daughter of George Taylor, carpenter, 1881)	1881c	1881c	born_est only - a floor, not an attestation	BIRTH ONLY

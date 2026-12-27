@@ -2753,9 +2753,9 @@
  {
   "name": "Margaret Hellen Walker TAYLOR (\"Maggie\"; Helen in the baptism register; m. BELL)",
   "born_est": "1876-10-01",
-  "last_attested_alive": "1903-Nov-22",
-  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
-  "tier": "ALIVE AT"
+  "last_attested_alive": "1876-10-01",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Irene TAYLOR (\"Rene\"; m. BURTON)",
@@ -10908,9 +10908,9 @@
  {
   "name": "William BRAYLEY (bapt. 1811; probably the son of William and Peggy, Westleigh)",
   "born_est": "1811",
-  "last_attested_alive": "1811-Dec-08",
-  "basis": "named on an act of that date and not marked as already dead - ALIVE AT, not a death: it is the last day this archive can SHOW the person living, and says nothing about when they died",
-  "tier": "ALIVE AT"
+  "last_attested_alive": "1811",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  },
  {
   "name": "Elizabeth BRAYLEY (1817-1818; daughter of William, mason, and Margaret, Bideford)",
@@ -11751,5 +11751,117 @@
   "last_attested_alive": "1908",
   "basis": "explicit death date on this person's row",
   "tier": "DEATH"
+ },
+ {
+  "name": "Elizabeth KING (b. c.1812, Llanstephan; wife of William Brayley, bapt. 1811; Bideford)",
+  "born_est": "1812c",
+  "last_attested_alive": "1812c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Arthur George TAYLOR (called George; bapt. 1854; son of Henry and Frances, Worlingworth; carpenter)",
+  "born_est": "1854",
+  "last_attested_alive": "1854",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Sarah Ann BRAYLEY (b. 1835; daughter of William, mason, and Elizabeth; Bideford)",
+  "born_est": "1835",
+  "last_attested_alive": "1835",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Harriet E. BRAYLEY (b. c.1854; daughter of William, mason, and Elizabeth; Bideford)",
+  "born_est": "1854c",
+  "last_attested_alive": "1854c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary PHILLIPS (b. c.1867, Bideford; daughter of Joseph and Elizabeth Phillips, 1891)",
+  "born_est": "1867c",
+  "last_attested_alive": "1867c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Joseph PHILLIPS (b. c.1869, Bideford; mason; son of Joseph and Elizabeth Phillips)",
+  "born_est": "1869c",
+  "last_attested_alive": "1869c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ellen PHILLIPS (b. c.1871, Bideford; daughter of Joseph and Elizabeth Phillips, 1881)",
+  "born_est": "1871c",
+  "last_attested_alive": "1871c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Harriet PHILLIPS (b. c.1873, Instow; daughter of Joseph and Elizabeth Phillips, 1881)",
+  "born_est": "1873c",
+  "last_attested_alive": "1873c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Emma PHILLIPS (b. c.1875, Instow; daughter of Joseph and Elizabeth Phillips, 1881)",
+  "born_est": "1875c",
+  "last_attested_alive": "1875c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Edith PHILLIPS (b. c.1880, Instow; daughter of Joseph and Elizabeth Phillips)",
+  "born_est": "1880c",
+  "last_attested_alive": "1880c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Frank JAMES (b. c.1888, Instow; grandson of Joseph Phillips, 1891)",
+  "born_est": "1888c",
+  "last_attested_alive": "1888c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Hannah Eliza JAMES (b. c.1893, Instow; granddaughter of Joseph Phillips, 1901)",
+  "born_est": "1893c",
+  "last_attested_alive": "1893c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary SWEET (b. c.1874; daughter of John Sweet, Churston 1901)",
+  "born_est": "1874c",
+  "last_attested_alive": "1874c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Caroline TAYLOR (b. c.1855, Sibton; wife of Arthur George Taylor; probably born Mutimer)",
+  "born_est": "1855c",
+  "last_attested_alive": "1855c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William TAYLOR (b. c.1877, Worlingworth; son of George Taylor, carpenter, 1881)",
+  "born_est": "1877c",
+  "last_attested_alive": "1877c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Emma Elizabeth TAYLOR (b. c.1881, Worlingworth; daughter of George Taylor, carpenter, 1881)",
+  "born_est": "1881c",
+  "last_attested_alive": "1881c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  }
 ]

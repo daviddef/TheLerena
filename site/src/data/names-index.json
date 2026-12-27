@@ -709,6 +709,11 @@
    "url": "/people/archibald-henry-dalling/"
   },
   {
+   "name": "Arthur George Taylor",
+   "aliases": [],
+   "url": "/people/arthur-george-taylor/"
+  },
+  {
    "name": "Arturo Lerena Garcia",
    "aliases": [],
    "url": "/people/arturo-lerena-garcia/"
@@ -1210,6 +1215,11 @@
    "name": "Carolina Juarez",
    "aliases": [],
    "url": "/people/carolina-juarez/"
+  },
+  {
+   "name": "Caroline Taylor",
+   "aliases": [],
+   "url": "/people/caroline-taylor/"
   },
   {
    "name": "Casilda Fernandez Alvarez",
@@ -2108,6 +2118,11 @@
    "url": "/people/edith-laramy/"
   },
   {
+   "name": "Edith Phillips",
+   "aliases": [],
+   "url": "/people/edith-phillips/"
+  },
+  {
    "name": "Edmund Taylor",
    "aliases": [],
    "url": "/people/edmund-taylor/"
@@ -2294,9 +2309,19 @@
    "url": "/people/elizabeth-bennett/"
   },
   {
+   "name": "Elizabeth King",
+   "aliases": [],
+   "url": "/people/elizabeth-king/"
+  },
+  {
    "name": "Ellen Kathleen Margaret Dalling",
    "aliases": [],
    "url": "/people/ellen-kathleen-margaret-dalling/"
+  },
+  {
+   "name": "Ellen Phillips",
+   "aliases": [],
+   "url": "/people/ellen-phillips/"
   },
   {
    "name": "Elmira Vaquero Lerena",
@@ -2412,6 +2437,11 @@
    "url": "/people/emilio-martini/"
   },
   {
+   "name": "Emma Elizabeth Taylor",
+   "aliases": [],
+   "url": "/people/emma-elizabeth-taylor/"
+  },
+  {
    "name": "Emma Lerena Recuero",
    "aliases": [],
    "url": "/people/emma-lerena-recuero/"
@@ -2427,6 +2457,11 @@
     "Emma María Cardozo"
    ],
    "url": "/people/emma-maria-cardozo/"
+  },
+  {
+   "name": "Emma Phillips",
+   "aliases": [],
+   "url": "/people/emma-phillips/"
   },
   {
    "name": "Emma Taylor",
@@ -2951,6 +2986,11 @@
    "url": "/people/francisco-ysaurrali/"
   },
   {
+   "name": "Frank James",
+   "aliases": [],
+   "url": "/people/frank-james/"
+  },
+  {
    "name": "Frederick Christian Chappell",
    "aliases": [],
    "url": "/people/frederick-christian-chappell/"
@@ -3171,6 +3211,11 @@
    "url": "/people/guzman-aguilar/"
   },
   {
+   "name": "Hannah Eliza James",
+   "aliases": [],
+   "url": "/people/hannah-eliza-james/"
+  },
+  {
    "name": "Hannah Taylor",
    "aliases": [
     "Harrot Taylor"
@@ -3186,6 +3231,11 @@
    "name": "Harriet Lanham",
    "aliases": [],
    "url": "/people/harriet-lanham/"
+  },
+  {
+   "name": "Harriet Phillips",
+   "aliases": [],
+   "url": "/people/harriet-phillips/"
   },
   {
    "name": "Harriet Reynolds",
@@ -5843,6 +5893,11 @@
    "url": "/people/mary-morrish/"
   },
   {
+   "name": "Mary Phillips",
+   "aliases": [],
+   "url": "/people/mary-phillips/"
+  },
+  {
    "name": "Mary Reed",
    "aliases": [],
    "url": "/people/mary-reed/"
@@ -5851,6 +5906,11 @@
    "name": "Mary Septima Taylor",
    "aliases": [],
    "url": "/people/mary-septima-taylor/"
+  },
+  {
+   "name": "Mary Sweet",
+   "aliases": [],
+   "url": "/people/mary-sweet/"
   },
   {
    "name": "Mateo Magarinos Veira",
@@ -6876,6 +6936,11 @@
     "Sara Juanicó Lenguas"
    ],
    "url": "/people/sara-juanico-lenguas/"
+  },
+  {
+   "name": "Sarah Ann Brayley",
+   "aliases": [],
+   "url": "/people/sarah-ann-brayley/"
   },
   {
    "name": "Sarah Jane Cutland",
@@ -8446,6 +8511,7 @@
    "url": "/people/?q=Joseph%20Phillips",
    "bearers": [
     "/people/joseph-phillips-2/",
+    "/people/joseph-phillips-3/",
     "/people/joseph-phillips/"
    ]
   },
@@ -9852,6 +9918,7 @@
     "/people/william-taylor-4/",
     "/people/william-taylor-5/",
     "/people/william-taylor-6/",
+    "/people/william-taylor-7/",
     "/people/william-taylor/"
    ]
   },
