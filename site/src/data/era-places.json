@@ -3,6 +3,11 @@
  "places": {
   "Adolfo Alsina, Buenos Aires, Argentina": null,
   "Africa": null,
+  "Alwington, Devon": {
+   "lat": 50.99,
+   "lon": -4.29,
+   "region": "england"
+  },
   "Andalusia, Spain (the 1812 padron says \"andaluz\"; CORDOVA LA LLANA is on his marriage act of 8 January 1791, not only on the trees)": null,
   "Ardleigh, Essex": {
    "lat": 51.92,
@@ -216,6 +221,11 @@
   "Halberton, Devon": {
    "lat": 50.92,
    "lon": -3.42,
+   "region": "england"
+  },
+  "Hatcham, London": {
+   "lat": 51.48,
+   "lon": -0.05,
    "region": "england"
   },
   "Holborn, London": {

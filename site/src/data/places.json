@@ -1061,9 +1061,33 @@
    "john-dalling-2",
    "elizabeth-dalling-2",
    "philip-dalling",
-   "mary-dalling"
+   "mary-dalling",
+   "henry-king",
+   "anne-king",
+   "thomas-west",
+   "ann-west",
+   "william-west",
+   "william-huxtable",
+   "mary-huxtable",
+   "thomas-heard",
+   "elizabeth-heard",
+   "joseph-heard",
+   "ellen-heard",
+   "alfred-thomas-oke",
+   "bertie-e-milsom",
+   "edward-wood",
+   "william-henry-wood",
+   "annie-wood",
+   "richard-quick-wood",
+   "william-ernest-wood",
+   "kate-burton",
+   "amelia-burton",
+   "fred-burton",
+   "florrie-burton",
+   "emma-dalling",
+   "lucy-dalling"
   ],
-  "count": 160
+  "count": 184
  },
  {
   "slug": "northam-devon",
@@ -1178,9 +1202,12 @@
    "harry-swan",
    "emma-swan",
    "george-swan",
-   "mary-ellen-swan"
+   "mary-ellen-swan",
+   "sarah-swan",
+   "james-swan",
+   "fanny-m-swan"
   ],
-  "count": 110
+  "count": 113
  },
  {
   "slug": "florida-uruguay",

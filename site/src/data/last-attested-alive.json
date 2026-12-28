@@ -12152,7 +12152,7 @@
   "tier": "BIRTH ONLY"
  },
  {
-  "name": "Elizabeth WEST (b. c.1848, Bideford; second wife of James Thomas West, 1891)",
+  "name": "Elizabeth WEST (b. c.1848, Bideford; probably born Heard, widow Milsom 1881; second wife of James Thomas West, 1891)",
   "born_est": "1848c",
   "last_attested_alive": "1848c",
   "basis": "born_est only - a floor, not an attestation",
@@ -12463,6 +12463,195 @@
   "name": "Mary DALLING (b. c.1850, Swimbridge; daughter of John and Sally Dalling, 1851)",
   "born_est": "1850c",
   "last_attested_alive": "1850c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Henry KING (father of Elizabeth King, bapt. 1813; Llanstephan, Carmarthenshire)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Anne KING (mother of Elizabeth King, bapt. 1813; Llanstephan, Carmarthenshire)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Thomas WEST (b. c.1821, Westleigh; tailor, Instow; husband of Ann Huxtable; father of James Thomas West)",
+  "born_est": "1821c",
+  "last_attested_alive": "1821c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ann WEST (b. c.1826, Fremington; born Huxtable; widow, poulterer, Bideford 1861; mother of James Thomas West)",
+  "born_est": "1826c",
+  "last_attested_alive": "1826c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William WEST (b. 1850, Instow; son of Thomas and Ann West; brother of James Thomas West)",
+  "born_est": "1850",
+  "last_attested_alive": "1850",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William HUXTABLE (b. c.1788, Instow; farm labourer; father of Ann West, 1851)",
+  "born_est": "1788c",
+  "last_attested_alive": "1788c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary HUXTABLE (b. c.1799, Fremington; wife of William Huxtable; mother of Ann West, 1851)",
+  "born_est": "1799c",
+  "last_attested_alive": "1799c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Thomas HEARD (b. c.1820, Alwington; coal merchant, farmer and grocer, Bideford 1881; father of Elizabeth Milsom)",
+  "born_est": "1820c",
+  "last_attested_alive": "1820c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Elizabeth HEARD (b. c.1820, Bideford; wife of Thomas Heard; mother of Elizabeth Milsom, 1881)",
+  "born_est": "1820c",
+  "last_attested_alive": "1820c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Joseph HEARD (b. c.1855, Bideford; son of Thomas and Elizabeth Heard, 1881)",
+  "born_est": "1855c",
+  "last_attested_alive": "1855c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ellen HEARD (b. c.1860, Bideford; assistant schoolmistress; daughter of Thomas and Elizabeth Heard, 1881)",
+  "born_est": "1860c",
+  "last_attested_alive": "1860c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Alfred Thomas OKE (b. c.1866, Bideford; draper's assistant; grandson of Thomas and Elizabeth Heard, 1881)",
+  "born_est": "1866c",
+  "last_attested_alive": "1866c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Bertie E. MILSOM (b. c.1871, Bideford; daughter of Elizabeth Milsom, later Elizabeth West; scholar 1881)",
+  "born_est": "1871c",
+  "last_attested_alive": "1871c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Sarah SWAN (b. c.1861, Earl Soham; daughter of John and Phoebe Swan, 1861 and 1871)",
+  "born_est": "1861c",
+  "last_attested_alive": "1861c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "James SWAN (b. c.1864, Earl Soham; son of John and Phoebe Swan, 1871)",
+  "born_est": "1864c",
+  "last_attested_alive": "1864c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Fanny M. SWAN (b. c.1865, Earl Soham; daughter of John and Phoebe Swan, 1871)",
+  "born_est": "1865c",
+  "last_attested_alive": "1865c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Edward WOOD (b. c.1885, South Pool; son of Peter and Ann Wood, 1891)",
+  "born_est": "1885c",
+  "last_attested_alive": "1885c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William Henry WOOD (b. 1888, South Pool; son of Peter and Ann Wood; baptised 29 April 1888)",
+  "born_est": "1888",
+  "last_attested_alive": "1888",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Annie WOOD (b. c.1870, South Pool; daughter of Peter and Ann Wood; baptised 30 January 1870)",
+  "born_est": "1870c",
+  "last_attested_alive": "1870c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Richard Quick WOOD (bapt. 1875, South Pool; son of Peter and Ann Wood)",
+  "born_est": "1875",
+  "last_attested_alive": "1875",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William Ernest WOOD (bapt. 1877, South Pool; son of Peter and Ann Wood)",
+  "born_est": "1877",
+  "last_attested_alive": "1877",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Kate BURTON (b. c.1889, Bermondsey; daughter of Henry and Mary A. Burton, 1901)",
+  "born_est": "1889c",
+  "last_attested_alive": "1889c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Amelia BURTON (b. c.1893, Hatcham; daughter of Henry and Mary A. Burton, 1901)",
+  "born_est": "1893c",
+  "last_attested_alive": "1893c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Fred BURTON (b. c.1894, Bermondsey; packer in a printer's; son of Henry and Mary A. Burton, 1911)",
+  "born_est": "1894c",
+  "last_attested_alive": "1894c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Florrie BURTON (b. c.1897, Bermondsey; shorthand typist; daughter of Henry and Mary A. Burton, 1911)",
+  "born_est": "1897c",
+  "last_attested_alive": "1897c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Emma DALLING (b. c.1855, Swimbridge; daughter of John and Sally Dalling, 1861)",
+  "born_est": "1855c",
+  "last_attested_alive": "1855c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Lucy DALLING (b. 1859, Swimbridge; daughter of John and Sally Dalling; baptised 14 August 1859)",
+  "born_est": "1859",
+  "last_attested_alive": "1859",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  }
