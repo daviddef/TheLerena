@@ -1302,6 +1302,11 @@
    "url": "/people/caroline-mutimer/"
   },
   {
+   "name": "Carry Oke",
+   "aliases": [],
+   "url": "/people/carry-oke/"
+  },
+  {
    "name": "Casilda Fernandez Alvarez",
    "aliases": [
     "Casilda Fernandez",
@@ -2452,6 +2457,11 @@
    "name": "Elizabeth Mutimer",
    "aliases": [],
    "url": "/people/elizabeth-mutimer/"
+  },
+  {
+   "name": "Elizabeth Oke",
+   "aliases": [],
+   "url": "/people/elizabeth-oke/"
   },
   {
    "name": "Elizabeth Purham",
@@ -3854,11 +3864,6 @@
    "name": "James Bale",
    "aliases": [],
    "url": "/people/james-bale/"
-  },
-  {
-   "name": "James Oke",
-   "aliases": [],
-   "url": "/people/james-oke/"
   },
   {
    "name": "James Swan",
@@ -7535,6 +7540,11 @@
    "url": "/people/susan-anderson/"
   },
   {
+   "name": "Susan Broom",
+   "aliases": [],
+   "url": "/people/susan-broom/"
+  },
+  {
    "name": "Susana Avelina Canale Lerena",
    "aliases": [
     "Susana Avelina Canale"
@@ -7608,6 +7618,11 @@
    "name": "Thomas Mutimer",
    "aliases": [],
    "url": "/people/thomas-mutimer/"
+  },
+  {
+   "name": "Thomas Oke",
+   "aliases": [],
+   "url": "/people/thomas-oke/"
   },
   {
    "name": "Thomas West",
@@ -8878,6 +8893,14 @@
    ]
   },
   {
+   "name": "Grace Oke",
+   "url": "/people/?q=Grace%20Oke",
+   "bearers": [
+    "/people/grace-oke-2/",
+    "/people/grace-oke/"
+   ]
+  },
+  {
    "name": "Gregorio Larena",
    "url": "/people/?q=Gregorio%20Larena",
    "bearers": [
@@ -8986,6 +9009,20 @@
     "/people/james-dalling-2/",
     "/people/james-dalling-3/",
     "/people/james-dalling/"
+   ]
+  },
+  {
+   "name": "James Oke",
+   "url": "/people/?q=James%20Oke",
+   "bearers": [
+    "/people/james-oke-2/",
+    "/people/james-oke/"
+   ],
+   "resolve": [
+    {
+     "near": "/people/mary-ann-branstone/",
+     "url": "/people/james-oke/"
+    }
    ]
   },
   {
@@ -9722,6 +9759,14 @@
    "url": "/people/?q=Martina%20Lerena",
    "bearers": [
     "/people/martina-lerena/"
+   ]
+  },
+  {
+   "name": "Mary Broom",
+   "url": "/people/?q=Mary%20Broom",
+   "bearers": [
+    "/people/mary-broom-2/",
+    "/people/mary-broom/"
    ]
   },
   {

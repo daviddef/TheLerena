@@ -3560,7 +3560,7 @@
   "date": "2026-12-28",
   "severity": "minor",
   "what_was_said": "That the first husband of Mary Ann Oke (later Branstone), and her marriage of about 1865, were not found, and that Alfred Thomas Oke was only 'probably' her son because 'no record says so' (the register notes on Mary Ann Branstone and Alfred Thomas Oke, thirty-eighth round).",
-  "what_is_true": "Both are found: Mary Ann Heard was married at Bideford in the June quarter of 1865 (volume 5B page 954) to John Prouse or, probably, James Oke, a young ostler of Salcombe who has his death registered at Bideford in the September quarter of 1866, aged 22; and the birth of Alfred T Oke in the March quarter of 1866 (volume 5B page 563) gives the mother's maiden name Heard, which ties the child to a Heard daughter. She was baptised on 22 June 1845, so she was born in 1845 or a little before, not about 1846; her death is on 29 January 1922.",
+  "what_is_true": "Both are found: Mary Ann Heard was married at Bideford in the June quarter of 1865 (volume 5B page 954) to John Prouse or, probably, James Oke, a young ostler (born at Sutcombe, which the transcript of 1861 prints Salcombe) who has his death registered at Bideford in the September quarter of 1866, aged 22; and the birth of Alfred T Oke in the March quarter of 1866 (volume 5B page 563) gives the mother's maiden name Heard, which ties the child to a Heard daughter. She was baptised on 22 June 1845, so she was born in 1845 or a little before, not about 1846; her death is on 29 January 1922.",
   "how_it_was_caught": "A list for the forename Mary* and the surname Heard, 1865 plus or minus 3, with the keyword Bideford (thirty-ninth round, 28 December 2026), and the births, deaths and probate indexes that followed it.",
   "retired": "",
   "who": "mary-ann-branstone;alfred-thomas-oke",
@@ -3614,6 +3614,79 @@
    [
     "/people/elizabeth-heard/",
     "Elizabeth HEARD (b. c.1820, Bideford; wife of Thomas Heard; mother of Elizabeth Milsom, 1881)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "severity": "minor",
+  "what_was_said": "That John Oke and James Oke, the two ostlers of Silver Street, Bideford, in the return of 1861, were born at Salcombe (the birthplace fields and notes of their register rows, and the Taylor page, thirty-ninth round).",
+  "what_is_true": "They were born at Sutcombe, a Devon parish near Bideford: the returns of 1871 and 1881 give John's birthplace as Sutcombe (the return of 1861 transcribes it Salcombe and the index of 1891 misreads it Eastcombe), and James was baptised at Sutcombe on 25 December 1843, the son of James and Grace Oke (Findmypast GBPRS/DEV/BAP/794634). The parents' marriage (James Oke and Grace Allin, Sutcombe, 30 December 1834) and the households of 1841 and 1851 are found. The names of the two register rows keep the word Salcombe as published; the birthplace fields, the notes and the page are corrected.",
+  "how_it_was_caught": "The search for James Oke's baptism with the parish Sutcombe in place of Salcombe, after John's returns of 1871 and 1881 were opened (fortieth round, 28 December 2026).",
+  "retired": "",
+  "who": "john-oke;james-oke",
+  "for": [
+   [
+    "/people/john-oke/",
+    "John OKE (b. c.1839, Salcombe; ostler; brother of James Oke; Silver Street, Bideford 1861)"
+   ],
+   [
+    "/people/james-oke/",
+    "James OKE (b. c.1844, Salcombe; ostler; probably the husband of Mary Ann Heard, m. 1865; Bideford)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "severity": "minor",
+  "what_was_said": "That the 'Emma, 16' in the household of the widow Caroline Taylor near the Swan at Worlingworth in 1901 might be Mary Ann Taylor written under the wrong forename, and that the question 'is not settled' (the register notes on Caroline Taylor, Emma Elizabeth Taylor and Mary Ann Taylor, the Taylor page, thirty-eighth and thirty-ninth rounds).",
+  "what_is_true": "Mary Ann is excluded: she is the nursemaid of 16 at the Rectory, Worlingworth, in the same return of 1901. The household near the Swan (Findmypast GBC/1901/0013117435) is the widow Caroline, 44, a daughter Emma, 16, and a daughter Caroline, 13; the Emma is probably Emma Elizabeth, baptised on 13 February 1881 and so 20, with a wrong age (tier B: the same mother and parish, and no other Emma Taylor of Worlingworth birth in the index of 1901).",
+  "how_it_was_caught": "Opening the household transcript from the list of the thirty-ninth round (fortieth round, 28 December 2026).",
+  "retired": "",
+  "who": "caroline-taylor;emma-elizabeth-taylor;mary-ann-taylor",
+  "for": [
+   [
+    "/people/caroline-taylor/",
+    "Caroline TAYLOR (b. c.1855, Sibton; wife of Arthur George Taylor; born Mutimer)"
+   ],
+   [
+    "/people/emma-elizabeth-taylor/",
+    "Emma Elizabeth TAYLOR (b. c.1881, Worlingworth; daughter of George Taylor, carpenter, 1881)"
+   ],
+   [
+    "/people/mary-ann-taylor/",
+    "Mary Ann TAYLOR (bapt. 1885, Worlingworth; daughter of George and Caroline Taylor)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "severity": "minor",
+  "what_was_said": "That Mary, the wife of John Broom the thatcher, was only a first name from the baptism of 1819, with no age, and 'is not entered' (the register notes on John Broom and Elizabeth Heard, the Taylor page, thirty-ninth round).",
+  "what_is_true": "Her own record is found: Mary Broom, aged 48, was buried at Bideford on 4 July 1845 (Findmypast GBPRS/DEV2/BUR/117019; tier B-plus for the tie), and she is the Mary of 45 in the household of John Broom, 50, in Meddon Street, Bideford, on 6 June 1841 (GBC/1841/0000678326), with Elizabeth, 20, Mary, 15, and Susan, 10. She is entered, with her daughters Mary and Susan. Her maiden name is not found. John Broom's death is registered at Bideford in the March quarter of 1861 (volume 5B page 379; tier B-plus).",
+  "how_it_was_caught": "A list of the Devon burials for a Mary born about 1790 plus or minus 10, with the keyword Devon, read by hand for Bideford, and the return of 1841 for the surname Broom (fortieth round, 28 December 2026).",
+  "retired": "",
+  "who": "john-broom;elizabeth-heard;mary-broom;mary-broom-2;susan-broom",
+  "for": [
+   [
+    "/people/john-broom/",
+    "John BROOM (b. c.1790, Bideford; labourer 1819, thatcher 1851; father of Elizabeth Heard, born Broom)"
+   ],
+   [
+    "/people/elizabeth-heard/",
+    "Elizabeth HEARD (b. c.1820, Bideford; wife of Thomas Heard; mother of Elizabeth Milsom, 1881)"
+   ],
+   [
+    "/people/mary-broom/",
+    "Mary BROOM (b. c.1797; wife of John Broom, thatcher; buried Bideford 1845)"
+   ],
+   [
+    "/people/mary-broom-2/",
+    "Mary BROOM (b. c.1826; daughter of John and Mary Broom, Meddon Street, Bideford 1841)"
+   ],
+   [
+    "/people/susan-broom/",
+    "Susan BROOM (b. c.1831; daughter of John and Mary Broom, Meddon Street, Bideford 1841)"
    ]
   ]
  }

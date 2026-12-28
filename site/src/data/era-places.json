@@ -442,11 +442,6 @@
    "lon": -60.65,
    "region": "santafe"
   },
-  "Salcombe, Devon": {
-   "lat": 50.24,
-   "lon": -3.77,
-   "region": "england"
-  },
   "Salto, Uruguay": {
    "lat": -31.39,
    "lon": -57.97,
@@ -554,6 +549,11 @@
    "region": "england"
   },
   "Suffolk": {
+   "region": "england"
+  },
+  "Sutcombe, Devon": {
+   "lat": 50.88,
+   "lon": -4.35,
    "region": "england"
   },
   "Swansea, Wales": null,
