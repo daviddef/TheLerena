@@ -316,11 +316,6 @@
    "url": "/people/alfred-taylor/"
   },
   {
-   "name": "Alfred Thomas Oke",
-   "aliases": [],
-   "url": "/people/alfred-thomas-oke/"
-  },
-  {
    "name": "Alfredo Costa",
    "aliases": [],
    "url": "/people/alfredo-costa/"
@@ -448,6 +443,11 @@
     "Aurora Juliana Pelaez"
    ],
    "url": "/people/amora-juliana-pelaez-lerena/"
+  },
+  {
+   "name": "Amy Elfriede Oke",
+   "aliases": [],
+   "url": "/people/amy-elfriede-oke/"
   },
   {
    "name": "Ana de Cubas",
@@ -2690,6 +2690,11 @@
    "url": "/people/ernest-bridges/"
   },
   {
+   "name": "Ernest Robert Solloway",
+   "aliases": [],
+   "url": "/people/ernest-robert-solloway/"
+  },
+  {
    "name": "Ernesto Benigno Lerena Cardozo",
    "aliases": [
     "Ernesto Benigno Lerena"
@@ -3851,6 +3856,11 @@
    "url": "/people/james-bale/"
   },
   {
+   "name": "James Oke",
+   "aliases": [],
+   "url": "/people/james-oke/"
+  },
+  {
    "name": "James Swan",
    "aliases": [],
    "url": "/people/james-swan/"
@@ -3941,6 +3951,11 @@
    "url": "/people/john-brailey/"
   },
   {
+   "name": "John Broom Heard",
+   "aliases": [],
+   "url": "/people/john-broom-heard/"
+  },
+  {
    "name": "John Davey",
    "aliases": [],
    "url": "/people/john-davey/"
@@ -3959,6 +3974,11 @@
    "name": "John Mutimer",
    "aliases": [],
    "url": "/people/john-mutimer/"
+  },
+  {
+   "name": "John Oke",
+   "aliases": [],
+   "url": "/people/john-oke/"
   },
   {
    "name": "John Sluman",
@@ -4287,6 +4307,11 @@
    "name": "Joseph West",
    "aliases": [],
    "url": "/people/joseph-west/"
+  },
+  {
+   "name": "Josephine Oke",
+   "aliases": [],
+   "url": "/people/josephine-oke/"
   },
   {
    "name": "Juan Agustin Lerena Fernandez",
@@ -5806,6 +5831,13 @@
    "url": "/people/maria-guillerma-giuria/"
   },
   {
+   "name": "Maria Heard",
+   "aliases": [
+    "María Heard"
+   ],
+   "url": "/people/maria-heard/"
+  },
+  {
    "name": "Maria Ines Larriera",
    "aliases": [
     "María Ines Larriera"
@@ -6506,6 +6538,11 @@
    "name": "Nieves Fernando Pelaez",
    "aliases": [],
    "url": "/people/nieves-fernando-pelaez/"
+  },
+  {
+   "name": "Norman John Solloway",
+   "aliases": [],
+   "url": "/people/norman-john-solloway/"
   },
   {
    "name": "Nuno Fernando Lerena",
@@ -7985,6 +8022,14 @@
    ]
   },
   {
+   "name": "Alfred Thomas Oke",
+   "url": "/people/?q=Alfred%20Thomas%20Oke",
+   "bearers": [
+    "/people/alfred-thomas-oke-2/",
+    "/people/alfred-thomas-oke/"
+   ]
+  },
+  {
    "name": "Alfredo Lerena",
    "url": "/people/?q=Alfredo%20Lerena",
    "bearers": [
@@ -8988,6 +9033,13 @@
     "/people/john-brayley-3/",
     "/people/john-brayley-4/",
     "/people/john-brayley/"
+   ]
+  },
+  {
+   "name": "John Broom",
+   "url": "/people/?q=John%20Broom",
+   "bearers": [
+    "/people/john-broom/"
    ]
   },
   {
@@ -10450,6 +10502,7 @@
    "url": "/people/?q=Thomas%20Heard",
    "bearers": [
     "/people/thomas-heard-2/",
+    "/people/thomas-heard-3/",
     "/people/thomas-heard/"
    ]
   },

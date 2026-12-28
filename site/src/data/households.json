@@ -1,12 +1,12 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 418,
+  "households": 422,
   "keptBack": 2,
-  "children": 1021,
-  "withChildren": 320,
+  "children": 1030,
+  "withChildren": 324,
   "withNone": 98,
-  "marriage": 321,
+  "marriage": 325,
   "together": 41,
   "alone": 54,
   "tree": 2,
@@ -426,6 +426,25 @@
     }
    ],
    "born": "c. 1843"
+  },
+  {
+   "head": "Alfred Thomas OKE",
+   "headHref": "/people/alfred-thomas-oke/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Alfred Thomas OKE",
+     "href": "/people/alfred-thomas-oke-2/",
+     "dates": "b. c. 1905",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the grandson of the head in the household of her son Alfred Thomas Oke and his wife Amy Elfriede at 8 Lime Grove in 1921 (opened in round 39, tier A for the return; the parents are by the household)"
+    }
+   ],
+   "spouse": "Amy Elfriede OKE",
+   "spouseHref": "/people/amy-elfriede-oke/",
+   "born": "c. 1866",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the 'son' and 'daughter-in-law' of the head in the household of five at 8 Lime Grove, Bideford, in 1921, with a grandson (opened in round 39, tier A)"
   },
   {
    "head": "Andrea Albina LERENA",
@@ -2800,6 +2819,25 @@
    "note": "<span class=\"hh-lk\">the couple</span>Florida civil birth acts of 1899-1903 (item 2 of DGS film 008165380, read at the plate 4 November 2026): acts no. 51 and no. 78."
   },
   {
+   "head": "Ernest Robert SOLLOWAY",
+   "headHref": "/people/ernest-robert-solloway/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Norman John SOLLOWAY",
+     "href": "/people/norman-john-solloway/",
+     "dates": "b. c. 1919",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of Ernest Robert Solloway and his wife Dorothy Ruth, 1921, born (as indexed) in 1919, three years after their marriage (opened in round 39, tier A for the return; the relationship to the head was not read)"
+    }
+   ],
+   "spouse": "Dorothy R. TUCKER",
+   "spouseHref": "/people/dorothy-r-tucker/",
+   "born": "c. 1885",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the marriage index of the September quarter of 1916 at Aston (volume 6D page 901) names Ernest R Solloway and Dorothy R Tucker, and the return of 1921 has the head Ernest Robert Solloway with a wife Dorothy Ruth, 27, born at Southampton (opened in round 39, tier A for the row and the return)"
+  },
+  {
    "head": "Esperanza Lucia LERENA Casavalle",
    "headHref": "/people/esperanza-lucia-lerena-casavalle/",
    "via": "a marriage in the register",
@@ -4849,6 +4887,25 @@
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the households of 1871 and 1881 (opened, tier A: the relationship is the return's own); a widower in 1891"
   },
   {
+   "head": "James OKE",
+   "headHref": "/people/james-oke/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Alfred Thomas OKE",
+     "href": "/people/alfred-thomas-oke/",
+     "dates": "b. c. 1866",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): the birth index of the March quarter of 1866 at Bideford gives the mother's maiden name Heard, between the marriage of Mary Ann Heard to an Oke (June quarter of 1865: Prouse or Oke) and the death of James Oke, 22, in the September quarter of 1866 (opened in round 39, tier A for each row)"
+    }
+   ],
+   "spouse": "Mary Ann BRANSTONE",
+   "spouseHref": "/people/mary-ann-branstone/",
+   "born": "c. 1844",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the marriage index of the June quarter of 1865 at Bideford names Mary Ann Heard on a page with two grooms, John Prouse and James Oke; the widowhood of 1891, the son of 1866 (mother's maiden name Heard) and the death of a James Oke of 22 in the September quarter of 1866 make Oke the groom (opened in round 39, tier A for each row)"
+  },
+  {
    "head": "James TAYLOR",
    "headHref": "/people/james-taylor/",
    "via": "a marriage in the register",
@@ -5229,6 +5286,30 @@
    "note": "<span class=\"hh-lk\">the couple</span>Westleigh, 7 December 1809 (register page read, tier A)"
   },
   {
+   "head": "John BROOM",
+   "headHref": "/people/john-broom/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Elizabeth HEARD",
+     "href": "/people/elizabeth-heard/",
+     "dates": "b. c. 1820",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): Elizabeth Broom's baptism of 23 May 1819 at Bideford names the father John, a labourer; the return of 1851 has the head John Broom, a thatcher and widower of 61, with his daughter Elizabeth Heard, 31 (opened in round 39, tier A for both; the tie of the baptism to this Elizabeth is tier B-plus)"
+    },
+    {
+     "name": "Maria BROOM",
+     "href": "/people/maria-broom/",
+     "dates": "b. c. 1836",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the 'daughter' of the head John Broom, a thatcher and widower, in the household of 1851 at Bideford, 15, a dressmaker's apprentice (opened in round 39, tier A: the relationship is the return's own word)"
+    }
+   ],
+   "born": "c. 1790"
+  },
+  {
    "head": "John CUTLAND",
    "headHref": "/people/john-cutland/",
    "via": "a marriage in the register",
@@ -5338,6 +5419,24 @@
    "spouseHref": "/people/eleanor-long/",
    "born": "1686",
    "note": "<span class=\"hh-lk\">the couple</span>Shirwell, 23 February 1706 (England Marriages index R_858943821, tier A)"
+  },
+  {
+   "head": "John OKE",
+   "headHref": "/people/john-oke/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Josephine OKE",
+     "href": "/people/josephine-oke/",
+     "dates": "b. 1861",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1861 at Silver Street (opened in round 39, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Anne S. OKE",
+   "spouseHref": "/people/anne-s-oke/",
+   "born": "c. 1839",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and wife of the household of four at Silver Street, Bideford, in 1861 (opened in round 39, tier A: 'wife' is the return's own word)"
   },
   {
    "head": "John REED",
@@ -5683,6 +5782,13 @@
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B): the daughter of the head in the household of 1901 at Southampton (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Sylvia TUCKER",
+     "href": "/people/sylvia-tucker/",
+     "dates": "b. 1903",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B-plus): the 'sister-in-law' of Ernest Robert Solloway in the return of 1921, born at Portland in May 1903, whose wife Dorothy R. Tucker is the daughter of John W. Tucker (the return of 1901 and the marriage index of 1916, opened in rounds 38 and 39, tier A for the entries); she could in law be a half-sister, and no record names her mother"
     }
    ],
    "spouse": "Fanny M. SWAN",
@@ -7725,22 +7831,6 @@
      "note": "Cordon, Montevideo, 6 March 1831 (DGS film 007713388, frame 687)."
     }
    ]
-  },
-  {
-   "head": "Mary Ann BRANSTONE",
-   "headHref": "/people/mary-ann-branstone/",
-   "via": "a parent on their own",
-   "children": [
-    {
-     "name": "Alfred Thomas OKE",
-     "href": "/people/alfred-thomas-oke/",
-     "dates": "b. c. 1866",
-     "via": "a parent on their own",
-     "short": false,
-     "note": "PROBABLE (tier B): the widow Mary Oke, the head's daughter, is in the house of Thomas Heard in 1891 and is Mary Ann Branstone in 1901 (opened in round 38, tier A); the grandson Alfred T Oke, 5, was in that house in 1871; no record says she is his mother"
-    }
-   ],
-   "born": "c. 1846"
   },
   {
    "head": "Mary Ann BRANSTONE",
@@ -10372,6 +10462,13 @@
    "via": "a marriage in the register",
    "children": [
     {
+     "name": "John Broom HEARD",
+     "href": "/people/john-broom-heard/",
+     "dates": "b. 1842",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B-plus): the baptism of 1842 names the father Thomas and the mother Elizabeth at Bideford (opened in round 39, tier A for the entry); the household of 1851 has John B Heard, grandson, with Thomas and Elizabeth Heard"
+    },
+    {
      "name": "Mary Ann BRANSTONE",
      "href": "/people/mary-ann-branstone/",
      "dates": "b. c. 1846",
@@ -10386,6 +10483,20 @@
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B): Elizabeth Milsom, widow, 33, is the daughter of the head Thomas Heard in the household of 1881 at Honestone Lane, Bideford (opened in round 37, tier A: the relationship is the return's own); that she is Elizabeth West is tier B"
+    },
+    {
+     "name": "Thomas HEARD",
+     "href": "/people/thomas-heard-3/",
+     "dates": "b. 1850",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B-plus): the baptism of 13 January 1850 names the father Thomas and the mother Elizabeth at Bideford (opened in round 39, tier A for the entry); the household of 1851 has a grandson Thomas Heard, 1"
+    },
+    {
+     "name": "Maria HEARD",
+     "href": "/people/maria-heard/",
+     "dates": "b. 1852",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B-plus): the baptism of 11 January 1852 names the father Thomas and the mother Elizabeth at Bideford (opened in round 39, tier A for the entry)"
     },
     {
      "name": "Joseph HEARD",
