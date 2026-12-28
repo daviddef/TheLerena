@@ -40,7 +40,7 @@
     "sitemap": "python3 node_modules/@daviddef/archive-kit/kit/tools/sitemap.py",
     "publish:index": "node -e \"require('fs').copyFileSync('src/data/searchindex.json','public/searchindex.json')\"",
     "check:lines": "python3 ../tools/build-lines.py --living-slugs && python3 node_modules/@daviddef/archive-kit/kit/tools/checklines.py --lines src/data/lerena-lines.json --dist dist --config standard.json --living \"$(python3 ../tools/build-lines.py --living-path)\" && python3 node_modules/@daviddef/archive-kit/kit/tools/checklines.py --selftest",
-    "check:pulse": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkpulse.py --dist dist",
+    "check:pulse": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkpulse.py --dist dist && node ../tools/pulse-living-test.mjs",
     "check:row-pages": "python3 node_modules/@daviddef/archive-kit/kit/tools/check_row_pages.py --dist dist",
     "check:book": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkbook.py --dist dist --book src/data/book.json",
     "check:story": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkfamilystory.py --story src/data/story.json --dist dist --person-base /people/ --living \"${AUTOLINK_LIVING:-${XDG_STATE_HOME:-$HOME/.local/state}/lerena/autolink-living.json}\" --strict && python3 node_modules/@daviddef/archive-kit/kit/tools/checkfamilystory.py --selftest",
@@ -80,7 +80,7 @@
     "check:snapshots": "python3 ../tools/snapshot_rows.py --check && python3 node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .. --check"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#dee78ac46b2c67aa5b3b21bd2908bfa8c9cd3a01",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#912f6b630da7bd4c64eeb7bd951d1af948c9d86c",
     "astro": "^5.18.2"
   },
   "devDependencies": {
