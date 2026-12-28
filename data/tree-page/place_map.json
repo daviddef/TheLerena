@@ -1472,5 +1472,86 @@
   "iso": "GB",
   "atlas_id": null,
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Morchard Bishop, Devon": {
+  "name": "Morchard Bishop",
+  "lat": 50.82,
+  "lon": -3.74,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Parham, Suffolk": {
+  "name": "Parham",
+  "lat": 52.23,
+  "lon": 1.39,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Cransford, Suffolk": {
+  "name": "Cransford",
+  "lat": 52.22,
+  "lon": 1.36,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Portland, Dorset": {
+  "name": "Portland",
+  "lat": 50.55,
+  "lon": -2.44,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Bournemouth, Hampshire": {
+  "name": "Bournemouth",
+  "lat": 50.72,
+  "lon": -1.88,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Southampton, Hampshire": {
+  "name": "Southampton",
+  "lat": 50.9,
+  "lon": -1.4,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Ipswich, Suffolk": {
+  "name": "Ipswich",
+  "lat": 52.06,
+  "lon": 1.16,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Laxfield, Suffolk": {
+  "name": "Laxfield",
+  "lat": 52.3,
+  "lon": 1.38,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "London": {
+  "name": "London",
+  "lat": 51.51,
+  "lon": -0.13,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": "london",
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }

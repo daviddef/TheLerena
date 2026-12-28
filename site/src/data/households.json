@@ -1,14 +1,14 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 409,
+  "households": 418,
   "keptBack": 2,
-  "children": 992,
-  "withChildren": 313,
-  "withNone": 96,
-  "marriage": 313,
+  "children": 1021,
+  "withChildren": 320,
+  "withNone": 98,
+  "marriage": 321,
   "together": 41,
-  "alone": 53,
+  "alone": 54,
   "tree": 2,
   "moreThanTwoParents": 1,
   "carryTheLine": 2
@@ -1561,6 +1561,24 @@
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad civil death act of Adelaida Gazo, 15 Jun 1900 (machine transcript, 27 Oct 2026)."
   },
   {
+   "head": "Charles John MILLSOM",
+   "headHref": "/people/charles-john-millsom/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Bertie E. MILSOM",
+     "href": "/people/bertie-e-milsom/",
+     "dates": "b. c. 1871",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): the birth index of the March quarter of 1871 at Bideford names the child Bertie Ellen MILLSOM with the mother's maiden name Heard (opened in round 38, tier A for the row); the groom of the marriage of Elizabeth Heard in the December quarter of 1870 is picked as Charles John Millsom by the child's surname"
+    }
+   ],
+   "spouse": "Elizabeth WEST",
+   "spouseHref": "/people/elizabeth-west/",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the marriage index of the December quarter of 1870 at Bideford (Elizabeth Heard, tier A for the row; the groom is picked by the child's surname) and the 'seaman wife' Elizabeth Milsom of 1871; that Elizabeth is the later Elizabeth West is tier B"
+  },
+  {
    "head": "Charles William BELL",
    "headHref": "/people/charles-william-bell/",
    "via": "a marriage in the register",
@@ -2735,22 +2753,6 @@
    "spouse": "Juana SANTAMARTA",
    "spouseHref": "/people/juana-santamarta/",
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad baptisms of 3 September 1891 (machine transcript, 26 Oct 2026)."
-  },
-  {
-   "head": "Elizabeth WEST",
-   "headHref": "/people/elizabeth-west/",
-   "via": "a parent on their own",
-   "children": [
-    {
-     "name": "Bertie E. MILSOM",
-     "href": "/people/bertie-e-milsom/",
-     "dates": "b. c. 1871",
-     "via": "a parent on their own",
-     "short": false,
-     "note": "PROBABLE (tier B): the granddaughter named Milsom in the house of the widow Elizabeth Milsom's parents in 1881 (opened in round 37, tier A); no record names the mother"
-    }
-   ],
-   "born": "c. 1848"
   },
   {
    "head": "Emilio Isidoro LERENA Recuero",
@@ -4129,12 +4131,44 @@
      "note": "PROBABLE (tier B): the daughter of the head in the household of 1881 (opened, tier A); that the 1901 sister is the girl of 1881 is by the age, the birthplace and the surname (tier B)"
     },
     {
+     "name": "Esther BURTON",
+     "href": "/people/esther-burton/",
+     "dates": "b. c. 1883",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1891 at Mile End Old Town (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Ada BURTON",
+     "href": "/people/ada-burton/",
+     "dates": "b. c. 1885",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1891 at Mile End Old Town (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Louisa BURTON",
+     "href": "/people/louisa-burton/",
+     "dates": "b. c. 1887",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1891 at Mile End Old Town (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
      "name": "Kate BURTON",
      "href": "/people/kate-burton/",
      "dates": "b. c. 1889",
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B): the child of the head in the household at 166 Guinness Buildings in 1901 (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Charles BURTON",
+     "href": "/people/charles-burton/",
+     "dates": "b. c. 1891",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1891 at Mile End Old Town (opened in round 38, tier A: the relationship is the return's own)"
     },
     {
      "name": "Amelia BURTON",
@@ -4840,6 +4874,41 @@
   },
   {
    "head": "James TAYLOR",
+   "headHref": "/people/james-taylor-5/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Margaret TAYLOR",
+     "href": "/people/margaret-taylor/",
+     "dates": "b. c. 1884",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1891 at Laxfield (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Laura J. TAYLOR",
+     "href": "/people/laura-j-taylor/",
+     "dates": "b. c. 1886",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1891 at Laxfield (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Alice TAYLOR",
+     "href": "/people/alice-taylor/",
+     "dates": "b. c. 1889",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1891 at Laxfield (opened in round 38, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Jane MARSHALL",
+   "spouseHref": "/people/jane-marshall/",
+   "born": "c. 1853",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the husband and wife of the household of 1891 at Laxfield, and the marriage index of the September quarter of 1883 at Hoxne (opened in round 38, tier A for the row)"
+  },
+  {
+   "head": "James TAYLOR",
    "headHref": "/people/james-taylor-3/",
    "via": "a marriage in the register",
    "children": [
@@ -5224,6 +5293,14 @@
      "note": "PROBABLE (tier B): the child of the head in the household of 1851 at Swimbridge (opened, tier A: the relationship is the return's own)"
     },
     {
+     "name": "William DALLING",
+     "href": "/people/william-dalling-2/",
+     "dates": "b. c. 1853",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the brother of Philip, probably the son of John and Sally of the household of 1851 (the return of 1871 is tier A for 'brother'; the parents are tier B)"
+    },
+    {
      "name": "Emma DALLING",
      "href": "/people/emma-dalling/",
      "dates": "b. c. 1855",
@@ -5587,6 +5664,33 @@
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): named as the parents of Robert Temple, baptised at Haddington on 10 January 1812 (tier A); no marriage of the pair is found, so this is the baptism's word only"
   },
   {
+   "head": "John W. TUCKER",
+   "headHref": "/people/john-w-tucker/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Eilleen G. TUCKER",
+     "href": "/people/eilleen-g-tucker/",
+     "dates": "b. c. 1890",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1901 at Southampton (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Dorothy R. TUCKER",
+     "href": "/people/dorothy-r-tucker/",
+     "dates": "b. c. 1894",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1901 at Southampton (opened in round 38, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Fanny M. SWAN",
+   "spouseHref": "/people/fanny-m-swan/",
+   "born": "c. 1867",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the husband and wife of the household of 1901 at Southampton (opened in round 38, tier A) and the marriage index of the March quarter of 1888 at Christchurch (tier A for the row; two brides on the page)"
+  },
+  {
    "head": "John Walker BRAILEY",
    "headHref": "/people/john-walker-brailey/",
    "via": "a marriage in the register",
@@ -5746,6 +5850,73 @@
     }
    ],
    "born": "1851"
+  },
+  {
+   "head": "Joseph HEARD",
+   "headHref": "/people/joseph-heard/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Thomas HEARD",
+     "href": "/people/thomas-heard-2/",
+     "dates": "b. c. 1878",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): a grandchild of the head in the household of Joseph Heard, the head's son, with his wife Eliza (opened in round 38, tier A for the return; the parents are by the household, tier B)"
+    },
+    {
+     "name": "Bertie HEARD",
+     "href": "/people/bertie-heard/",
+     "dates": "b. c. 1890",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): a grandchild of the head in the household of Joseph Heard, the head's son, with his wife Eliza (opened in round 38, tier A for the return; the parents are by the household, tier B)"
+    },
+    {
+     "name": "Alfred G. HEARD",
+     "href": "/people/alfred-g-heard/",
+     "dates": "b. c. 1891",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): a grandchild of the head in the household of Joseph Heard, the head's son, with his wife Eliza (opened in round 38, tier A for the return; the parents are by the household, tier B)"
+    },
+    {
+     "name": "Florence H. HEARD",
+     "href": "/people/florence-h-heard/",
+     "dates": "b. c. 1894",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): a grandchild of the head in the household of Joseph Heard, the head's son, with his wife Eliza (opened in round 38, tier A for the return; the parents are by the household, tier B)"
+    },
+    {
+     "name": "John H. HEARD",
+     "href": "/people/john-h-heard/",
+     "dates": "b. c. 1896",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): a grandchild of the head in the household of Joseph Heard, the head's son, with his wife Eliza (opened in round 38, tier A for the return; the parents are by the household, tier B)"
+    },
+    {
+     "name": "Frederick C. HEARD",
+     "href": "/people/frederick-c-heard/",
+     "dates": "b. c. 1897",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): a grandchild of the head in the household of Joseph Heard, the head's son, with his wife Eliza (opened in round 38, tier A for the return; the parents are by the household, tier B)"
+    },
+    {
+     "name": "Reginald T. HEARD",
+     "href": "/people/reginald-t-heard/",
+     "dates": "b. c. 1898",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): a grandchild of the head in the household of Joseph Heard, the head's son, with his wife Eliza (opened in round 38, tier A for the return; the parents are by the household, tier B)"
+    }
+   ],
+   "spouse": "Eliza HEARD",
+   "spouseHref": "/people/eliza-heard/",
+   "born": "c. 1855",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): 'son' and 'daughter-in-law' of the head in the households of 1891 and 1901 at 7 Market Place (opened in round 38, tier A)"
   },
   {
    "head": "Joseph PHILLIPS",
@@ -7556,6 +7727,48 @@
    ]
   },
   {
+   "head": "Mary Ann BRANSTONE",
+   "headHref": "/people/mary-ann-branstone/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Alfred Thomas OKE",
+     "href": "/people/alfred-thomas-oke/",
+     "dates": "b. c. 1866",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the widow Mary Oke, the head's daughter, is in the house of Thomas Heard in 1891 and is Mary Ann Branstone in 1901 (opened in round 38, tier A); the grandson Alfred T Oke, 5, was in that house in 1871; no record says she is his mother"
+    }
+   ],
+   "born": "c. 1846"
+  },
+  {
+   "head": "Mary Ann BRANSTONE",
+   "headHref": "/people/mary-ann-branstone/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "William BRANSTONE",
+   "spouseHref": "/people/william-branstone/",
+   "born": "c. 1846",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the couple in the household of 1901, and the marriage index of the December quarter of 1896 at Bideford, which names a Mary Ann Oke (opened in round 38, tier A for the row)"
+  },
+  {
+   "head": "Mary DALLING",
+   "headHref": "/people/mary-dalling-2/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "John SLUMAN",
+     "href": "/people/john-sluman/",
+     "dates": "b. c. 1886",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the stepson of the head, in the house of the head's wife Mary in 1891 (opened in round 38, tier A: 'stepson' is the return's own, so the wife is the mother by the return's relationship, tier B)"
+    }
+   ],
+   "born": "c. 1866"
+  },
+  {
    "head": "Matilde Feliciana LERENA Harrison",
    "headHref": "/people/matilde-feliciana-lerena-harrison/",
    "via": "a marriage in the register",
@@ -8810,6 +9023,33 @@
    "spouseHref": "/people/ann-wood/",
    "born": "c. 1843",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the household of 1891 (opened, tier A: the relationship is the return's own), and the parents named in the baptism of their son Alfred at South Pool in July 1882; the widow of the return of 1911"
+  },
+  {
+   "head": "Philip DALLING",
+   "headHref": "/people/philip-dalling/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "James DALLING",
+     "href": "/people/james-dalling-3/",
+     "dates": "b. c. 1869",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son of the head in the household of 1871 at Swimbridge (opened in round 38, tier A: the relationship is the return's own); the head is Philip, son of John and Sally, by tier B"
+    },
+    {
+     "name": "Philip DALLING",
+     "href": "/people/philip-dalling-2/",
+     "dates": "b. c. 1871",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son of the head in the household of 1871 at Swimbridge (opened in round 38, tier A: the relationship is the return's own); the head is Philip, son of John and Sally, by tier B"
+    }
+   ],
+   "spouse": "Sarah DALLING",
+   "spouseHref": "/people/sarah-dalling/",
+   "born": "c. 1847",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the household of 1871 at Swimbridge (opened in round 38, tier A); that the head is Philip, son of John and Sally Dalling, is tier B"
   },
   {
    "head": "Pierre Frederick LERENA",
@@ -10132,6 +10372,14 @@
    "via": "a marriage in the register",
    "children": [
     {
+     "name": "Mary Ann BRANSTONE",
+     "href": "/people/mary-ann-branstone/",
+     "dates": "b. c. 1846",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the households of 1891 and 1901 at 7 Market Place (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
      "name": "Elizabeth WEST",
      "href": "/people/elizabeth-west/",
      "dates": "b. c. 1848",
@@ -10818,6 +11066,16 @@
    "note": "<span class=\"hh-lk\">the couple</span>Westleigh, 5 April 1804 (banns 18 March 1802)"
   },
   {
+   "head": "William DALLING",
+   "headHref": "/people/william-dalling/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Mary DALLING",
+   "spouseHref": "/people/mary-dalling-2/",
+   "born": "c. 1868",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the head and his wife in the household of 1891 at 25 Fore Street, Northam (opened in round 38, tier A); that the head is William Dalling, b. c.1868, son of James, is tier B-plus"
+  },
+  {
    "head": "William DAVEY",
    "headHref": "/people/william-davey/",
    "via": "a marriage in the register",
@@ -10975,6 +11233,73 @@
    "spouseHref": "/people/christian-jewell/",
    "born": "1685",
    "note": "<span class=\"hh-lk\">the couple</span>Braunton, 11 February 1710 (Findmypast GBPRS/DEV2/MAR/35582/1, tier A)"
+  },
+  {
+   "head": "William SWAN",
+   "headHref": "/people/william-swan/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Minnie SWAN",
+     "href": "/people/minnie-swan/",
+     "dates": "b. c. 1888",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1891 (the head's tie to William Swan, b. c.1860, is tier B) (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Harry SWAN",
+     "href": "/people/harry-swan-2/",
+     "dates": "b. c. 1890",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1891 (the head's tie to William Swan, b. c.1860, is tier B) (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "George SWAN",
+     "href": "/people/george-swan-2/",
+     "dates": "b. c. 1892",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1901 (the head's tie to William Swan, b. c.1860, is tier B) (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Lizzie SWAN",
+     "href": "/people/lizzie-swan/",
+     "dates": "b. c. 1894",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1901 (the head's tie to William Swan, b. c.1860, is tier B) (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Flory SWAN",
+     "href": "/people/flory-swan/",
+     "dates": "b. c. 1896",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1901 (the head's tie to William Swan, b. c.1860, is tier B) (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Hilda SWAN",
+     "href": "/people/hilda-swan/",
+     "dates": "b. c. 1898",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1901 (the head's tie to William Swan, b. c.1860, is tier B) (opened in round 38, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Arthur F. SWAN",
+     "href": "/people/arthur-f-swan/",
+     "dates": "b. c. 1901",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1901 (the head's tie to William Swan, b. c.1860, is tier B) (opened in round 38, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Ann SWAN",
+   "spouseHref": "/people/ann-swan/",
+   "born": "c. 1860",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the husband and wife of the households of 1891 and 1901 (opened in round 38, tier A); that the husband is William Swan b. c.1860, son of John and Phoebe, is tier B"
   },
   {
    "head": "William TAYLOR",
