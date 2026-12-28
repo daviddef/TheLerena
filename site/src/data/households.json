@@ -1,14 +1,14 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 395,
+  "households": 409,
   "keptBack": 2,
-  "children": 932,
-  "withChildren": 300,
-  "withNone": 95,
-  "marriage": 301,
+  "children": 992,
+  "withChildren": 313,
+  "withNone": 96,
+  "marriage": 313,
   "together": 41,
-  "alone": 51,
+  "alone": 53,
   "tree": 2,
   "moreThanTwoParents": 1,
   "carryTheLine": 2
@@ -570,6 +570,27 @@
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B): the household of 1881 at Shop Road, Worlingworth (Findmypast GBC/1881/0008597765, opened in round 35, tier A) has George Taylor, carpenter, his wife Caroline, born Sibton, a son of 4 and a daughter under one; the marriage index of the March quarter of 1878 offers the brides Mary Thorndike or Caroline Mutimer (the first name decides it)"
+    },
+    {
+     "name": "Alice Elizabeth TAYLOR",
+     "href": "/people/alice-elizabeth-taylor/",
+     "dates": "b. 1882",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the baptism names the father George, a carpenter (or gardener), and the mother Caroline, at Worlingworth; the widow Caroline Taylor heads the household of 1891 with the three girls and George died in 1888 (opened in round 36, tier A for each record); that this George is Arthur George, called George, the carpenter of 1881, is by the name, the trade, the parish and the wife"
+    },
+    {
+     "name": "Mary Ann TAYLOR",
+     "href": "/people/mary-ann-taylor/",
+     "dates": "b. 1885",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the baptism names the father George, a carpenter (or gardener), and the mother Caroline, at Worlingworth; the widow Caroline Taylor heads the household of 1891 with the three girls and George died in 1888 (opened in round 36, tier A for each record); that this George is Arthur George, called George, the carpenter of 1881, is by the name, the trade, the parish and the wife"
+    },
+    {
+     "name": "Caroline TAYLOR",
+     "href": "/people/caroline-taylor-2/",
+     "dates": "b. 1887",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the baptism names the father George, a carpenter (or gardener), and the mother Caroline, at Worlingworth; the widow Caroline Taylor heads the household of 1891 with the three girls and George died in 1888 (opened in round 36, tier A for each record); that this George is Arthur George, called George, the carpenter of 1881, is by the name, the trade, the parish and the wife"
     }
    ],
    "spouse": "Caroline TAYLOR",
@@ -1950,6 +1971,65 @@
    "note": "<span class=\"hh-lk\">the couple</span>Santisima Trinidad marriage of 20 Feb 1884, index-level (read 17 Oct 2026): bride's parents 'Servando Santa Marina Gonzalez' and Estefania Lerena."
   },
   {
+   "head": "David BRIDGES",
+   "headHref": "/people/david-bridges/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Gladys BRIDGES",
+     "href": "/people/gladys-bridges/",
+     "dates": "b. c. 1908",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the return of 1921 at Worlingworth (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Arthur BRIDGES",
+     "href": "/people/arthur-bridges/",
+     "dates": "b. c. 1911",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the return of 1921 at Worlingworth (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Harry BRIDGES",
+     "href": "/people/harry-bridges/",
+     "dates": "b. c. 1913",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the return of 1921 at Worlingworth (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Vera BRIDGES",
+     "href": "/people/vera-bridges/",
+     "dates": "b. c. 1915",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the return of 1921 at Worlingworth (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Harold BRIDGES",
+     "href": "/people/harold-bridges/",
+     "dates": "b. c. 1916",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the return of 1921 at Worlingworth (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Ernest BRIDGES",
+     "href": "/people/ernest-bridges/",
+     "dates": "b. c. 1918",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the return of 1921 at Worlingworth (opened in round 36, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Emma Elizabeth TAYLOR",
+   "spouseHref": "/people/emma-elizabeth-taylor/",
+   "born": "c. 1883",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the marriage index of the December quarter of 1910 at Hartismere (volume 4A page 2055) and the returns of 1911 and 1921 (opened in round 36, tier A), which have David Bridges with his wife Emma and, in 1911, her mother Caroline Taylor, a widow, in the house"
+  },
+  {
    "head": "Domingo LERENA",
    "headHref": "/people/domingo-lerena/",
    "via": "a parent on their own",
@@ -2655,6 +2735,22 @@
    "spouse": "Juana SANTAMARTA",
    "spouseHref": "/people/juana-santamarta/",
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad baptisms of 3 September 1891 (machine transcript, 26 Oct 2026)."
+  },
+  {
+   "head": "Elizabeth WEST",
+   "headHref": "/people/elizabeth-west/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Bertie E. MILSOM",
+     "href": "/people/bertie-e-milsom/",
+     "dates": "b. c. 1871",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the granddaughter named Milsom in the house of the widow Elizabeth Milsom's parents in 1881 (opened in round 37, tier A); no record names the mother"
+    }
+   ],
+   "born": "c. 1848"
   },
   {
    "head": "Emilio Isidoro LERENA Recuero",
@@ -4012,6 +4108,65 @@
    "note": "<span class=\"hh-lk\">the couple</span>Northam, 30 August 1900"
   },
   {
+   "head": "Henry BURTON",
+   "headHref": "/people/henry-burton/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Emma BURTON",
+     "href": "/people/emma-burton/",
+     "dates": "b. c. 1874",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1881 at Camilla Road, Bermondsey (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Mary BURTON",
+     "href": "/people/mary-burton/",
+     "dates": "b. c. 1880",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1881 (opened, tier A); that the 1901 sister is the girl of 1881 is by the age, the birthplace and the surname (tier B)"
+    },
+    {
+     "name": "Kate BURTON",
+     "href": "/people/kate-burton/",
+     "dates": "b. c. 1889",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household at 166 Guinness Buildings in 1901 (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Amelia BURTON",
+     "href": "/people/amelia-burton/",
+     "dates": "b. c. 1893",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household at 166 Guinness Buildings in 1901 (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Fred BURTON",
+     "href": "/people/fred-burton/",
+     "dates": "b. c. 1894",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household at 166 Guinness Buildings in 1911 (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Florrie BURTON",
+     "href": "/people/florrie-burton/",
+     "dates": "b. c. 1897",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household at 166 Guinness Buildings in 1911 (opened in round 37, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Mary A. BURTON",
+   "spouseHref": "/people/mary-a-burton/",
+   "born": "c. 1852",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the households of 1881 and 1901 at Bermondsey (opened, tier A: the relationship is the return's own), 'years married 38' in 1911, and the marriage registered at St Olave in the December quarter of 1872 (an index row, the bride not named)"
+  },
+  {
    "head": "Henry DALLING",
    "headHref": "/people/henry-dalling/",
    "via": "a marriage in the register",
@@ -4064,6 +4219,24 @@
    "spouseHref": "/people/isabella-temple-taylor/",
    "born": "1880",
    "note": "<span class=\"hh-lk\">the couple</span>Northam, 10 September 1900"
+  },
+  {
+   "head": "Henry KING",
+   "headHref": "/people/henry-king/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Elizabeth KING",
+     "href": "/people/elizabeth-king/",
+     "dates": "b. c. 1812",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the baptism of Elizabeth King at Llanstephan on 17 March 1813 names the father Henry King (tier A for the entry, opened in round 37); that this Elizabeth is William Brayley's wife is tier B"
+    }
+   ],
+   "spouse": "Anne KING",
+   "spouseHref": "/people/anne-king/",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the parents named together on the baptism of Elizabeth King at Llanstephan on 17 March 1813 (tier A for the entry)"
   },
   {
    "head": "Henry TAYLOR",
@@ -4575,6 +4748,73 @@
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): head and wife in the households of 1871 at Millrow, Westleigh (Findmypast GBC/1871/0005055764) and of 1881 at Fremington (GBC/1881/0010236727), both opened, tier A; that the head is the son baptised at Instow in 1845 to James and Catharine is by name and the year and place of his birth (tier B); the marriage itself is not found (the Barnstaple marriage of the December quarter of 1866 is one of two brides on a page)"
   },
   {
+   "head": "James DALLING",
+   "headHref": "/people/james-dalling/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Eliza DALLING",
+     "href": "/people/eliza-dalling/",
+     "dates": "b. c. 1867",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Wear Giffard (opened, tier A: the relationship is the return's own); that the head is the father of Henry Dalling is by the infant Henry in the household and the widower's household of 1891 (tier B)"
+    },
+    {
+     "name": "William DALLING",
+     "href": "/people/william-dalling/",
+     "dates": "b. c. 1868",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Wear Giffard (opened, tier A: the relationship is the return's own); that the head is the father of Henry Dalling is by the infant Henry in the household and the widower's household of 1891 (tier B)"
+    },
+    {
+     "name": "Alfred DALLING",
+     "href": "/people/alfred-dalling/",
+     "dates": "b. c. 1870",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Wear Giffard (opened, tier A: the relationship is the return's own); that the head is the father of Henry Dalling is by the infant Henry in the household and the widower's household of 1891 (tier B)"
+    },
+    {
+     "name": "Ellen DALLING",
+     "href": "/people/ellen-dalling/",
+     "dates": "b. c. 1873",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Wear Giffard (opened, tier A: the relationship is the return's own); that the head is the father of Henry Dalling is by the infant Henry in the household and the widower's household of 1891 (tier B)"
+    },
+    {
+     "name": "James DALLING",
+     "href": "/people/james-dalling-2/",
+     "dates": "b. c. 1875",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Wear Giffard (opened, tier A: the relationship is the return's own); that the head is the father of Henry Dalling is by the infant Henry in the household and the widower's household of 1891 (tier B)"
+    },
+    {
+     "name": "Charles DALLING",
+     "href": "/people/charles-dalling/",
+     "dates": "b. c. 1877",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Wear Giffard (opened, tier A: the relationship is the return's own); that the head is the father of Henry Dalling is by the infant Henry in the household and the widower's household of 1891 (tier B)"
+    },
+    {
+     "name": "Louisa DALLING",
+     "href": "/people/louisa-dalling/",
+     "dates": "b. c. 1878",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Wear Giffard (opened, tier A: the relationship is the return's own); that the head is the father of Henry Dalling is by the infant Henry in the household and the widower's household of 1891 (tier B)"
+    }
+   ],
+   "spouse": "Elizabeth DALLING",
+   "spouseHref": "/people/elizabeth-dalling/",
+   "born": "c. 1842",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the households of 1871 and 1881 (opened, tier A: the relationship is the return's own); a widower in 1891"
+  },
+  {
    "head": "James TAYLOR",
    "headHref": "/people/james-taylor/",
    "via": "a marriage in the register",
@@ -4663,6 +4903,58 @@
    "spouse": "Lydia BROWS",
    "spouseHref": "/people/lydia-brows/",
    "born": "1784"
+  },
+  {
+   "head": "James Thomas WEST",
+   "headHref": "/people/james-thomas-west/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Joseph WEST",
+     "href": "/people/joseph-west/",
+     "dates": "b. c. 1887",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of James J West in 1891 (opened in round 36, tier A: the relationship is the return's own); the head is James Thomas West by birthplace, trade and age, tier B-plus"
+    }
+   ],
+   "born": "c. 1852"
+  },
+  {
+   "head": "James Thomas WEST",
+   "headHref": "/people/james-thomas-west/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Elizabeth WEST",
+   "spouseHref": "/people/elizabeth-west/",
+   "born": "c. 1852",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): wife and head in the household of 1891 at Bideford (opened in round 36, tier A for the return; the head is James Thomas West by his age, trade and birthplace, tier B-plus)"
+  },
+  {
+   "head": "James Thomas WEST",
+   "headHref": "/people/james-thomas-west/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William B. WEST",
+     "href": "/people/william-b-west/",
+     "dates": "b. 1871",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the son in the household of James T West in 1871 and 1881 (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Harriet M. WEST",
+     "href": "/people/harriet-m-west/",
+     "dates": "b. c. 1878",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the households of James West in 1881 and 1891 (opened in round 36, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Harriet E. BRAYLEY",
+   "spouseHref": "/people/harriet-e-brayley/",
+   "born": "c. 1852",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the marriage index of the March quarter of 1870 at Bideford (volume 5B page 805; the groom one of two the Marriage Finder offers) and the returns of 1871 and 1881 (opened in round 36, tier A), which have James T West, a joiner born at Instow, with Harriet E, born at Bideford, and a son"
   },
   {
    "head": "Jane BRAYLEY",
@@ -4887,6 +5179,72 @@
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the Instow marriage of 25 May 1862 (Findmypast GBPRS/DEV2/MAR/390/1, ref 3064A/PR/1/7, opened, tier A for the entry) names John Cutland, of full age, father James Cutland, and Eliza Bale, of full age, father James Bale; that the groom is the son of James and Catharine is by his father's name, his parish and his age (tier B)"
   },
   {
+   "head": "John DALLING",
+   "headHref": "/people/john-dalling/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "James DALLING",
+     "href": "/people/james-dalling/",
+     "dates": "b. c. 1842",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son of 9 in the household of John and Sally Dalling at Swimbridge in 1851 (opened, tier A: the relationship is the return's own); that the boy is the blacksmith James of 1871 to 1891 is by the age, the trade and the parish, the birthplace differing (Landkey, then Swimbridge)"
+    },
+    {
+     "name": "John DALLING",
+     "href": "/people/john-dalling-2/",
+     "dates": "b. c. 1844",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1851 at Swimbridge (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Elizabeth DALLING",
+     "href": "/people/elizabeth-dalling-2/",
+     "dates": "b. c. 1845",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1851 at Swimbridge (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Philip DALLING",
+     "href": "/people/philip-dalling/",
+     "dates": "b. c. 1847",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1851 at Swimbridge (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Mary DALLING",
+     "href": "/people/mary-dalling/",
+     "dates": "b. c. 1850",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1851 at Swimbridge (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Emma DALLING",
+     "href": "/people/emma-dalling/",
+     "dates": "b. c. 1855",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the house of Sally Dalling, wife of a blacksmith, at Swimbridge in 1861 (opened in round 37, tier A for the return); the head of schedule 115 is not found among the list rows, so the father rests on the baptism's father John and the trade (tier B)"
+    },
+    {
+     "name": "Lucy DALLING",
+     "href": "/people/lucy-dalling/",
+     "dates": "b. 1859",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the child in the house of Sally Dalling, wife of a blacksmith, at Swimbridge in 1861 (opened in round 37, tier A for the return); the head of schedule 115 is not found among the list rows, so the father rests on the baptism's father John and the trade (tier B)"
+    }
+   ],
+   "spouse": "Sally DALLING",
+   "spouseHref": "/people/sally-dalling/",
+   "born": "c. 1822",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the household of 1851 at Swimbridge (opened, tier A: the relationship is the return's own)"
+  },
+  {
    "head": "John DOWDLE",
    "headHref": "/people/john-dowdle/",
    "via": "a marriage in the register",
@@ -4921,6 +5279,89 @@
    "spouseHref": "/people/catherine-dowdle/",
    "born": "1712",
    "note": "<span class=\"hh-lk\">the couple</span>Braunton, 27 September 1736 (Findmypast GBPRS/DEV2/MAR/35819/1, tier A)"
+  },
+  {
+   "head": "John SWAN",
+   "headHref": "/people/john-swan/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William SWAN",
+     "href": "/people/william-swan/",
+     "dates": "b. c. 1860",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Earl Soham (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Sarah SWAN",
+     "href": "/people/sarah-swan/",
+     "dates": "b. c. 1861",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1861 and 1871 at Earl Soham (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "James SWAN",
+     "href": "/people/james-swan/",
+     "dates": "b. c. 1864",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1871 at Earl Soham (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Fanny M. SWAN",
+     "href": "/people/fanny-m-swan/",
+     "dates": "b. c. 1865",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1871 at Earl Soham (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Frederick SWAN",
+     "href": "/people/frederick-swan/",
+     "dates": "b. c. 1868",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Earl Soham (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Harry SWAN",
+     "href": "/people/harry-swan/",
+     "dates": "b. c. 1870",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Earl Soham (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Emma SWAN",
+     "href": "/people/emma-swan/",
+     "dates": "b. c. 1872",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Earl Soham (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "George SWAN",
+     "href": "/people/george-swan/",
+     "dates": "b. c. 1877",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Earl Soham (opened in round 36, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Mary Ellen SWAN",
+     "href": "/people/mary-ellen-swan/",
+     "dates": "b. c. 1881",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the household of 1881 at Earl Soham (opened in round 36, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Phoebe MARSHALL",
+   "spouseHref": "/people/phoebe-marshall/",
+   "born": "c. 1836",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): husband and wife in the household of 1881 at Earl Soham (opened in round 36, tier A); that the wife is Phoebe Marshall baptised at Worlingworth in 1839 is by her forename, her birthplace and her age (a year out) and by the one groom of the Hoxne marriage of 1859"
   },
   {
    "head": "John SWEET",
@@ -8307,6 +8748,70 @@
    "note": "<span class=\"hh-lk\">the couple</span>Flores civil marriage act no. 2 of 25 April 1894 (read at the plate 4 November 2026): 'Pedro Villanueva' and 'Fidelina Bravo' (civil marriage that legitimises)."
   },
   {
+   "head": "Peter WOOD",
+   "headHref": "/people/peter-wood/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Annie WOOD",
+     "href": "/people/annie-wood/",
+     "dates": "b. c. 1870",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the parents named on the baptism of 30 January 1870 and the daughter of the head in the household of 1871 at South Pool (opened in round 37, tier A for the entry and the return)"
+    },
+    {
+     "name": "George WOOD",
+     "href": "/people/george-wood/",
+     "dates": "b. c. 1873",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of 1891 (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Richard Quick WOOD",
+     "href": "/people/richard-quick-wood/",
+     "dates": "b. 1875",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the parents named on the baptism of 24 January 1875 (opened in round 37, tier A for the entry)"
+    },
+    {
+     "name": "William Ernest WOOD",
+     "href": "/people/william-ernest-wood/",
+     "dates": "b. 1877",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the parents named on the baptism of 22 July 1877 (opened in round 37, tier A for the entry)"
+    },
+    {
+     "name": "Arthur WOOD",
+     "href": "/people/arthur-wood/",
+     "dates": "b. c. 1880",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of 1891 (opened, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Edward WOOD",
+     "href": "/people/edward-wood/",
+     "dates": "b. c. 1885",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of 1891 at South Pool (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "William Henry WOOD",
+     "href": "/people/william-henry-wood/",
+     "dates": "b. 1888",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the parents named on the baptism of 29 April 1888 and the son of 3 in the household of 1891 (opened in round 37, tier A for the entry and the return)"
+    }
+   ],
+   "spouse": "Ann WOOD",
+   "spouseHref": "/people/ann-wood/",
+   "born": "c. 1843",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the household of 1891 (opened, tier A: the relationship is the return's own), and the parents named in the baptism of their son Alfred at South Pool in July 1882; the widow of the return of 1911"
+  },
+  {
    "head": "Pierre Frederick LERENA",
    "headHref": "/people/pierre-frederick-lerena/",
    "via": "a marriage in the register",
@@ -9622,6 +10127,41 @@
    ]
   },
   {
+   "head": "Thomas HEARD",
+   "headHref": "/people/thomas-heard/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Elizabeth WEST",
+     "href": "/people/elizabeth-west/",
+     "dates": "b. c. 1848",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): Elizabeth Milsom, widow, 33, is the daughter of the head Thomas Heard in the household of 1881 at Honestone Lane, Bideford (opened in round 37, tier A: the relationship is the return's own); that she is Elizabeth West is tier B"
+    },
+    {
+     "name": "Joseph HEARD",
+     "href": "/people/joseph-heard/",
+     "dates": "b. c. 1855",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son of the head in the household of 1881 (opened in round 37, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Ellen HEARD",
+     "href": "/people/ellen-heard/",
+     "dates": "b. c. 1860",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1881 (opened in round 37, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Elizabeth HEARD",
+   "spouseHref": "/people/elizabeth-heard/",
+   "born": "c. 1820",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the household of 1881 at Honestone Lane, Bideford (opened in round 37, tier A)"
+  },
+  {
    "head": "Thomas MUTIMER",
    "headHref": "/people/thomas-mutimer/",
    "via": "a marriage in the register",
@@ -9632,7 +10172,7 @@
      "dates": "b. c. 1855",
      "via": "a marriage in the register",
      "short": false,
-     "note": "PROBABLE (tier B): the christening at Worlingworth on 23 March 1856 names Thomas Mutimer as the father of a Caroline, and the return of 1861 has the household of Thomas Mutimer with a daughter Caroline of 5 born at Sibton (both opened on FamilySearch, tier A); that the girl is the bride of the index of 1878 is tier B"
+     "note": "CONFIRMED (tier A-minus, round 36): the return of 1891 at Finkle Street, Worlingworth (Findmypast GBC/1891/0010700985, opened, tier A) has in the house of Thomas and Caroline Mutimer 'Emma Tayler, granddaughter, 10' (Emma Elizabeth Taylor, baptised 1881 to Arthur George and Caroline Taylor), and the return of 1911 (GBC/1911/RG14/10750/0147/2) has Caroline Taylor, widow, 56, born Sibton, as the mother-in-law of Emma's husband; no record writes the word daughter. Earlier: the christening of 23 March 1856 at Worlingworth, a Caroline to Thomas Mutimer and Caroline (FamilySearch, tier A)."
     },
     {
      "name": "Thomas W. MUTIMER",
@@ -9649,12 +10189,70 @@
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B): the son in the household of Thomas Mutimer in 1861 (opened on FamilySearch, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Elizabeth MUTIMER",
+     "href": "/people/elizabeth-mutimer/",
+     "dates": "b. c. 1862",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the households of 1871 and 1881 at Worlingworth (opened in round 36, tier A: the relationship is the return's own); that the head is the Thomas Mutimer of 1861 is by the names, the birthplaces and the household (tier B)"
+    },
+    {
+     "name": "John MUTIMER",
+     "href": "/people/john-mutimer/",
+     "dates": "b. c. 1864",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the households of 1871 and 1881 at Worlingworth (opened in round 36, tier A: the relationship is the return's own); that the head is the Thomas Mutimer of 1861 is by the names, the birthplaces and the household (tier B)"
+    },
+    {
+     "name": "Mary Ann MUTIMER",
+     "href": "/people/mary-ann-mutimer/",
+     "dates": "b. c. 1866",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the households of 1871 and 1881 at Worlingworth (opened in round 36, tier A: the relationship is the return's own); that the head is the Thomas Mutimer of 1861 is by the names, the birthplaces and the household (tier B)"
+    },
+    {
+     "name": "Charles MUTIMER",
+     "href": "/people/charles-mutimer/",
+     "dates": "b. c. 1869",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child of the head in the households of 1871 and 1881 at Worlingworth (opened in round 36, tier A: the relationship is the return's own); that the head is the Thomas Mutimer of 1861 is by the names, the birthplaces and the household (tier B)"
     }
    ],
    "spouse": "Caroline MUTIMER",
    "spouseHref": "/people/caroline-mutimer/",
    "born": "c. 1827",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): husband and wife, head and wife, in the household of 1861 at Fingate Street, Worlingworth (opened on FamilySearch, tier A: the relationship is the return's own)"
+  },
+  {
+   "head": "Thomas WEST",
+   "headHref": "/people/thomas-west/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "William WEST",
+     "href": "/people/william-west/",
+     "dates": "b. 1850",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the grandson of 1 in the household of 1851, with the lodger Thomas West, the husband of the head's daughter Ann (opened in round 37, tier A for the return)"
+    },
+    {
+     "name": "James Thomas WEST",
+     "href": "/people/james-thomas-west/",
+     "dates": "b. c. 1852",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the baptism of James Thomas West at Instow on 21 December 1851 names the father Thomas West, a tailor, and the mother Anne (tier A for the entry, opened in round 37); the household of 1861 has the widow Ann West with sons William and James, born at Instow (tier A); that the baptised child is the joiner is tier B"
+    }
+   ],
+   "spouse": "Ann WEST",
+   "spouseHref": "/people/ann-west/",
+   "born": "c. 1821",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): banns at Instow on 11 March 1849 (tier A for the entry) and the household of 1851 (tier A), where Ann is the wife of the lodger Thomas West and the daughter of the head"
   },
   {
    "head": "Tomas LLERENA",
@@ -10156,9 +10754,8 @@
     {
      "name": "Harriet E. BRAYLEY",
      "href": "/people/harriet-e-brayley/",
-     "dates": "b. c. 1854",
+     "dates": "b. 1852",
      "via": "a marriage in the register",
-     "short": false,
      "note": "PROBABLE (tier B): the daughter of William Brayley, a mason, and his wife Elizabeth in the returns of 1841 to 1861 at Bideford (opened in round 35, tier A); the baptism of 1835 names the parents by forename and trade (tier A); the tie of the household to the William baptised in 1811 is B-plus"
     }
    ],
@@ -10257,6 +10854,25 @@
    "spouse": "Agnes OATWAY",
    "spouseHref": "/people/agnes-oatway/",
    "note": "<span class=\"hh-lk\">the couple</span>Fremington, 18 December 1769 (banns 5 November; Findmypast transcripts, tier A)"
+  },
+  {
+   "head": "William HUXTABLE",
+   "headHref": "/people/william-huxtable/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Ann WEST",
+     "href": "/people/ann-west/",
+     "dates": "b. c. 1826",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head in the household of 1851 at Instow (opened in round 37, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Mary HUXTABLE",
+   "spouseHref": "/people/mary-huxtable/",
+   "born": "c. 1788",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the household of 1851 at Instow (opened in round 37, tier A)"
   },
   {
    "head": "William John TAYLOR",
