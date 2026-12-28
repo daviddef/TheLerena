@@ -392,6 +392,11 @@
    "lon": -56.85,
    "region": "uruguay"
   },
+  "Plymouth, Devon": {
+   "lat": 50.37,
+   "lon": -4.14,
+   "region": "england"
+  },
   "Porongos, Flores, Uruguay": {
    "lat": -33.6,
    "lon": -56.85,
@@ -436,6 +441,11 @@
    "lat": -32.95,
    "lon": -60.65,
    "region": "santafe"
+  },
+  "Salcombe, Devon": {
+   "lat": 50.24,
+   "lon": -3.77,
+   "region": "england"
   },
   "Salto, Uruguay": {
    "lat": -31.39,

@@ -1553,5 +1553,23 @@
   "iso": "GB",
   "atlas_id": "london",
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Salcombe, Devon": {
+  "name": "Salcombe",
+  "lat": 50.24,
+  "lon": -3.77,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Plymouth, Devon": {
+  "name": "Plymouth",
+  "lat": 50.37,
+  "lon": -4.14,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": "plymouth",
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }
