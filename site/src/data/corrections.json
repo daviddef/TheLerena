@@ -3426,5 +3426,69 @@
     "Thomas MUTIMER (b. c.1827, Wilby; farm labourer, Worlingworth 1861; father of Caroline Mutimer)"
    ]
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "severity": "minor",
+  "what_was_said": "That Bertie E. Milsom, the daughter of Elizabeth Milsom (later Elizabeth West), was 'NOT in the household of 1891' because she would have been a step-daughter in James Thomas West's house (the register note on Bertie E. Milsom, round 37).",
+  "what_is_true": "She is in the return of 1891, but in her GRANDPARENTS' house: Bertie Milsom, granddaughter, single, 20, born at Bideford, at 7 Market Place, Bideford, in the household of Thomas Heard, with his wife, their widowed daughter Mary Oke and their son Joseph's family (Findmypast GBC/1891/0012593873). Her full name is Bertie Ellen, registered in the March quarter of 1871 with the mother's maiden name Heard (BMD/B/1871/1/AZ/000487/156); the return of 1871 has her as Bertha E.",
+  "how_it_was_caught": "Opening the 1891 return of Thomas Heard's house (Findmypast, thirty-eighth round, 28 December 2026), which holds a granddaughter named Milsom, and the birth index for the child.",
+  "retired": "",
+  "who": "bertie-e-milsom",
+  "for": [
+   [
+    "/people/bertie-e-milsom/",
+    "Bertie E. MILSOM (b. c.1871, Bideford; daughter of Elizabeth Milsom, later Elizabeth West; scholar 1881)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "severity": "minor",
+  "what_was_said": "That Ada Burton, 16, a visitor at 169 Guinness Buildings, Bermondsey, in 1901 was 'not tied to the family and not entered' (the register notes on Henry Burton and Henry Albert Burton, the people file of round 36 and the Taylor page of the thirty-seventh round).",
+  "what_is_true": "She is probably Ada, the daughter of Henry and Mary A. Burton: the return of 5 April 1891 at 19 Rhodeswell Road, Mile End Old Town, has a daughter Ada, 6, born at Bermondsey, and the girl of 1901, a cane chair binder of 16 born at Bermondsey, bears the same name and birth year in a house two schedules from her parents' (tier B: no record says she is their daughter in 1901). She is now entered, probable.",
+  "how_it_was_caught": "The 1891 return of the Burton household, found in the thirty-eighth round by the forename Kate and a birth year (28 December 2026), which names an Ada of the right age and birthplace.",
+  "retired": "",
+  "who": "ada-burton;henry-burton",
+  "for": [
+   [
+    "/people/ada-burton/",
+    "Ada BURTON (b. c.1885, Bermondsey; cane chair binder; daughter of Henry and Mary A. Burton, 1891; visitor 1901)"
+   ],
+   [
+    "/people/henry-burton/",
+    "Henry BURTON (b. c.1852, Tudeley; brewery labourer; father of Henry Albert Burton)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "severity": "minor",
+  "what_was_said": "That the household of Henry and Mary A. Burton in 1891 was not found 'under bur*ton with Bermondsey, Southwark, Tudeley, Tunbridge, Kent or Surrey' and might spell the surname otherwise (the register notes on Henry Burton and Henry Albert Burton and the Taylor page, thirty-fifth to thirty-seventh rounds).",
+  "what_is_true": "It is found, under the right spelling: 19 Rhodeswell Road, Mile End Old Town, on 5 April 1891, Henry Burton, 39, a beer retailer born at Tudeley, with his wife Mary, 37, and seven children (Findmypast GBC/1891/0002706449). The household had moved from Bermondsey, so every search that used Bermondsey, Southwark or a Kent word as the place keyword missed it; it was found with the forename Kate, the birth year 1889 and no place word.",
+  "how_it_was_caught": "A list with no place keyword (thirty-eighth round, 28 December 2026): of nine girls named Kate Burton born in 1889 one was at Mile End Old Town.",
+  "retired": "",
+  "who": "henry-burton",
+  "for": [
+   [
+    "/people/henry-burton/",
+    "Henry BURTON (b. c.1852, Tudeley; brewery labourer; father of Henry Albert Burton)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "severity": "minor",
+  "what_was_said": "That Ann West, the widow of Thomas West, was not found after 1861, and that the list of the returns of 1871 and later for a West of the forename Ann born about 1826 returned only the household of 1861 (the register note on Ann West, thirty-seventh round).",
+  "what_is_true": "She is in the returns of 1871, 1881 and 1891 at Honestone Lane, Bideford (a poulterer, a widow, with a granddaughter Elizabeth A West from 1881), and died at Bideford in the March quarter of 1893, aged 67 (volume 5B page 380). She did not remarry. The earlier list had used the keyword Burrington, the birthplace of the 1861 return, and her later returns give her birthplace as Fremington.",
+  "how_it_was_caught": "A list with the keyword Bideford and no birthplace word (thirty-eighth round, 28 December 2026).",
+  "retired": "",
+  "who": "ann-west",
+  "for": [
+   [
+    "/people/ann-west/",
+    "Ann WEST (b. c.1826, Fremington; born Huxtable; widow, poulterer, Bideford 1861; mother of James Thomas West)"
+   ]
+  ]
  }
 ]

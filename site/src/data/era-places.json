@@ -46,6 +46,11 @@
    "lon": 26.21,
    "region": "orange-free-state"
   },
+  "Bournemouth, Hampshire": {
+   "lat": 50.72,
+   "lon": -1.88,
+   "region": "england"
+  },
   "Braunton, Devon": {
    "lat": 51.11,
    "lon": -4.16,
@@ -152,6 +157,11 @@
    "region": "uruguay"
   },
   "Corrientes": null,
+  "Cransford, Suffolk": {
+   "lat": 52.22,
+   "lon": 1.36,
+   "region": "england"
+  },
   "Crediton, Devon": {
    "lat": 50.79,
    "lon": -3.65,
@@ -253,6 +263,11 @@
    "lon": -4.18,
    "region": "england"
   },
+  "Ipswich, Suffolk": {
+   "lat": 52.06,
+   "lon": 1.16,
+   "region": "england"
+  },
   "Islas de Canarias": null,
   "Islington, London": {
    "lat": 51.54,
@@ -286,9 +301,19 @@
    "lon": -4.03,
    "region": "england"
   },
+  "Laxfield, Suffolk": {
+   "lat": 52.3,
+   "lon": 1.38,
+   "region": "england"
+  },
   "Lima, PERU": null,
   "Llanstephan, Carmarthenshire": null,
   "Logrono": null,
+  "London": {
+   "lat": 51.51,
+   "lon": -0.13,
+   "region": "england"
+  },
   "Madrid": null,
   "Mal Abrigo, San Jose, Uruguay": null,
   "Mendoza": null,
@@ -319,6 +344,11 @@
    "lon": -56.19,
    "region": "uruguay"
   },
+  "Morchard Bishop, Devon": {
+   "lat": 50.82,
+   "lon": -3.74,
+   "region": "england"
+  },
   "Navarrete, Logrono, Spain": null,
   "Newton Tracey, Devon": {
    "lat": 51.04,
@@ -336,6 +366,11 @@
    "region": "england"
   },
   "Paraguay": null,
+  "Parham, Suffolk": {
+   "lat": 52.23,
+   "lon": 1.39,
+   "region": "england"
+  },
   "Parkham, Devon": {
    "lat": 50.99,
    "lon": -4.38,
@@ -361,6 +396,11 @@
    "lat": -33.6,
    "lon": -56.85,
    "region": "uruguay"
+  },
+  "Portland, Dorset": {
+   "lat": 50.55,
+   "lon": -2.44,
+   "region": "england"
   },
   "Pulham, Norfolk": {
    "lat": 52.42,
@@ -473,6 +513,11 @@
   "South Pool, Devon": {
    "lat": 50.24,
    "lon": -3.76,
+   "region": "england"
+  },
+  "Southampton, Hampshire": {
+   "lat": 50.9,
+   "lon": -1.4,
    "region": "england"
   },
   "Southwark, London": {
