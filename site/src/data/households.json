@@ -1,14 +1,14 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 422,
+  "households": 429,
   "keptBack": 2,
-  "children": 1030,
-  "withChildren": 324,
-  "withNone": 98,
-  "marriage": 325,
+  "children": 1046,
+  "withChildren": 330,
+  "withNone": 99,
+  "marriage": 331,
   "together": 41,
-  "alone": 54,
+  "alone": 55,
   "tree": 2,
   "moreThanTwoParents": 1,
   "carryTheLine": 2
@@ -386,6 +386,31 @@
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad parish marriage book Sept 1911 - Apr 1923 (machine transcript, 29 Oct 2026)."
   },
   {
+   "head": "Alfred DALLING",
+   "headHref": "/people/alfred-dalling/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Alfred John DALLING",
+     "href": "/people/alfred-john-dalling/",
+     "dates": "b. 1896",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the son in the household of Alfred Dalling at Bideford in 1901 (opened in round 6, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Beatrice A. DALLING",
+     "href": "/people/beatrice-a-dalling/",
+     "dates": "b. 1897",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the daughter in the household of Alfred Dalling at Bideford in 1901 and 1911 (opened in round 6, tier A: the relationship is the return's own)"
+    }
+   ],
+   "spouse": "Emma DALLING",
+   "spouseHref": "/people/emma-dalling-2/",
+   "born": "c. 1870",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the wife in the households of Alfred Dalling at Bideford in 1901 and 1911 (opened in round 6, tier A: the relationship is the return's own), and 'Al and Emma' on the wreath at the funeral of James Dalling in July 1915 (OCR)"
+  },
+  {
    "head": "Alfred Sidney WOOD",
    "headHref": "/people/alfred-sidney-wood/",
    "via": "a marriage in the register",
@@ -577,17 +602,15 @@
     {
      "name": "William TAYLOR",
      "href": "/people/william-taylor-7/",
-     "dates": "b. c. 1877",
+     "dates": "b. 1877",
      "via": "a marriage in the register",
-     "short": false,
      "note": "PROBABLE (tier B): the household of 1881 at Shop Road, Worlingworth (Findmypast GBC/1881/0008597765, opened in round 35, tier A) has George Taylor, carpenter, his wife Caroline, born Sibton, a son of 4 and a daughter under one; the marriage index of the March quarter of 1878 offers the brides Mary Thorndike or Caroline Mutimer (the first name decides it)"
     },
     {
      "name": "Emma Elizabeth TAYLOR",
      "href": "/people/emma-elizabeth-taylor/",
-     "dates": "b. c. 1881",
+     "dates": "b. 1880",
      "via": "a marriage in the register",
-     "short": false,
      "note": "PROBABLE (tier B): the household of 1881 at Shop Road, Worlingworth (Findmypast GBC/1881/0008597765, opened in round 35, tier A) has George Taylor, carpenter, his wife Caroline, born Sibton, a son of 4 and a daughter under one; the marriage index of the March quarter of 1878 offers the brides Mary Thorndike or Caroline Mutimer (the first name decides it)"
     },
     {
@@ -1611,6 +1634,13 @@
      "note": "PROBABLE (tier B): the daughter in the household of Charles William Bell in the return of 1911 (opened, tier A: the relationship is the return's own)"
     },
     {
+     "name": "Stanley E. G. BELL",
+     "href": "/people/stanley-e-g-bell/",
+     "dates": "b. 1906",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B): the son in the household of Charles William Bell at 30 Oliver Yard, Uckfield, in 1921 (opened in round 41, tier A: the relationship is the return's own)"
+    },
+    {
      "name": "Harold C. W. BELL",
      "href": "/people/harold-c-w-bell/",
      "dates": "b. c. 1907",
@@ -2015,9 +2045,8 @@
     {
      "name": "Gladys BRIDGES",
      "href": "/people/gladys-bridges/",
-     "dates": "b. c. 1908",
+     "dates": "b. 1908",
      "via": "a marriage in the register",
-     "short": false,
      "note": "PROBABLE (tier B): the child of the head in the return of 1921 at Worlingworth (opened in round 36, tier A: the relationship is the return's own)"
     },
     {
@@ -2063,7 +2092,7 @@
    ],
    "spouse": "Emma Elizabeth TAYLOR",
    "spouseHref": "/people/emma-elizabeth-taylor/",
-   "born": "c. 1883",
+   "born": "1883",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the marriage index of the December quarter of 1910 at Hartismere (volume 4A page 2055) and the returns of 1911 and 1921 (opened in round 36, tier A), which have David Bridges with his wife Emma and, in 1911, her mother Caroline Taylor, a widow, in the house"
   },
   {
@@ -2774,6 +2803,22 @@
    "note": "<span class=\"hh-lk\">the couple</span>Trinidad baptisms of 3 September 1891 (machine transcript, 26 Oct 2026)."
   },
   {
+   "head": "Elizabeth CLOKE",
+   "headHref": "/people/elizabeth-cloke/",
+   "via": "a parent on their own",
+   "children": [
+    {
+     "name": "Emma DALLING",
+     "href": "/people/emma-dalling-2/",
+     "dates": "b. c. 1870",
+     "via": "a parent on their own",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): Elizabeth Cloke, a widow of 68 born at Hartland, is written the mother-in-law of Alfred Dalling, whose wife Emma, 31, is also born at Hartland, in the household at Bideford in 1901 (opened in round 6, tier A: the relationship is the return's own; whose mother she is, is the inference)"
+    }
+   ],
+   "born": "c. 1833"
+  },
+  {
    "head": "Emilio Isidoro LERENA Recuero",
    "headHref": "/people/emilio-isidoro-lerena-recuero-2/",
    "via": "a marriage in the register",
@@ -2829,7 +2874,7 @@
      "dates": "b. c. 1919",
      "via": "a marriage in the register",
      "short": false,
-     "note": "PROBABLE (tier B): the child in the household of Ernest Robert Solloway and his wife Dorothy Ruth, 1921, born (as indexed) in 1919, three years after their marriage (opened in round 39, tier A for the return; the relationship to the head was not read)"
+     "note": "PROBABLE (tier B): the child in the household of Ernest Robert Solloway and his wife Dorothy Ruth, 1921, born (as indexed) in 1919, three years after their marriage (opened in round 39, tier A for the return; the relationship to the head was not read); the birth index of the June quarter of 1919 at Hartismere gives the mother's maiden name Tucker (round 40, tier A for the row)"
     }
    ],
    "spouse": "Dorothy R. TUCKER",
@@ -4298,6 +4343,14 @@
    "via": "a marriage in the register",
    "children": [
     {
+     "name": "George KING",
+     "href": "/people/george-king/",
+     "dates": "b. c. 1808",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): the burial of George King, 15, at Llanstephan on 13 December 1823 (tier A for the entry); a George King was baptised there in 1809, and Henry King and Anne Philipps married there on 1 October 1808 (round 41)"
+    },
+    {
      "name": "Elizabeth KING",
      "href": "/people/elizabeth-king/",
      "dates": "b. c. 1812",
@@ -4887,6 +4940,66 @@
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the head and his wife in the households of 1871 and 1881 (opened, tier A: the relationship is the return's own); a widower in 1891"
   },
   {
+   "head": "James DALLING",
+   "headHref": "/people/james-dalling/",
+   "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Emma Jane DALLING",
+   "spouseHref": "/people/emma-jane-dalling/",
+   "born": "c. 1842",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the wife in the household of James Dalling at Bone Hill Cottage, Northam, in 1911 (opened in round 41, tier A: the relationship is the return's own), and the widow of his funeral in July 1915; the marriage index of the September quarter of 1897 offers her as Emma Jane Hearn or Florence Cox (tier B)"
+  },
+  {
+   "head": "James OKE",
+   "headHref": "/people/james-oke-2/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Elizabeth OKE",
+     "href": "/people/elizabeth-oke/",
+     "dates": "b. c. 1835",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of James and Grace Oke at Sutcombe in 1841, 6 (opened in round 40, tier A; 1841 prints no relationship)"
+    },
+    {
+     "name": "Thomas OKE",
+     "href": "/people/thomas-oke/",
+     "dates": "b. c. 1836",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the child in the household of James and Grace Oke at Sutcombe in 1841, 5 (opened in round 40, tier A; 1841 prints no relationship)"
+    },
+    {
+     "name": "John OKE",
+     "href": "/people/john-oke/",
+     "dates": "b. c. 1839",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): John Oke, 3, is in the household of James and Grace Oke at Sutcombe in 1841 (opened in round 40, tier A), a farm servant of 12 born at Sutcombe in 1851, and the Bideford ostler gives Sutcombe in 1871 and 1881 (no document names his parents)"
+    },
+    {
+     "name": "James OKE",
+     "href": "/people/james-oke/",
+     "dates": "b. c. 1844",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): the baptism of James Oke at Sutcombe on 25 December 1843 names the father James and the mother Grace; the household of 1841 and 1851 has James and Grace Oke with a John of 3 and a James of 7 (opened in round 40, tier A; no document names the parents of the Bideford brothers)"
+    },
+    {
+     "name": "Grace OKE",
+     "href": "/people/grace-oke-2/",
+     "dates": "b. 1846",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B-plus): the daughter of the head James Oke in the household of 1851 at Hollands Lane, Sutcombe (opened in round 40, tier A: the relationship is the return's own); the baptism of 1846 names the father James and the mother Grace (a list row, tier B)"
+    }
+   ],
+   "spouse": "Grace OKE",
+   "spouseHref": "/people/grace-oke/",
+   "born": "c. 1805",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier A for the marriage entry, B-plus for the tie): James Oke married Grace Allin at Sutcombe on 30 December 1834 (opened in round 40); the household of 1841 and 1851 has James and Grace Oke, husband and wife"
+  },
+  {
    "head": "James OKE",
    "headHref": "/people/james-oke/",
    "via": "a marriage in the register",
@@ -5291,14 +5404,6 @@
    "via": "a parent on their own",
    "children": [
     {
-     "name": "Elizabeth HEARD",
-     "href": "/people/elizabeth-heard/",
-     "dates": "b. c. 1820",
-     "via": "a parent on their own",
-     "short": false,
-     "note": "PROBABLE (tier B-plus): Elizabeth Broom's baptism of 23 May 1819 at Bideford names the father John, a labourer; the return of 1851 has the head John Broom, a thatcher and widower of 61, with his daughter Elizabeth Heard, 31 (opened in round 39, tier A for both; the tie of the baptism to this Elizabeth is tier B-plus)"
-    },
-    {
      "name": "Maria BROOM",
      "href": "/people/maria-broom/",
      "dates": "b. c. 1836",
@@ -5308,6 +5413,41 @@
     }
    ],
    "born": "c. 1790"
+  },
+  {
+   "head": "John BROOM",
+   "headHref": "/people/john-broom/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Elizabeth HEARD",
+     "href": "/people/elizabeth-heard/",
+     "dates": "b. c. 1820",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): Elizabeth Broom's baptism of 23 May 1819 at Bideford names the father John, a labourer; the return of 1851 has the head John Broom, a thatcher and widower of 61, with his daughter Elizabeth Heard, 31 (opened in round 39, tier A for both; the tie of the baptism to this Elizabeth is tier B-plus)"
+    },
+    {
+     "name": "Mary BROOM",
+     "href": "/people/mary-broom-2/",
+     "dates": "b. c. 1826",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the girl of 15 in the household of John Broom and Mary Broom, Meddon Street, Bideford, 1841 (opened in round 40, tier A; 1841 prints no relationships)"
+    },
+    {
+     "name": "Susan BROOM",
+     "href": "/people/susan-broom/",
+     "dates": "b. c. 1831",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the girl of 10 in the household of John Broom and Mary Broom, Meddon Street, Bideford, 1841 (opened in round 40, tier A; 1841 prints no relationships)"
+    }
+   ],
+   "spouse": "Mary BROOM",
+   "spouseHref": "/people/mary-broom/",
+   "born": "c. 1790",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the Mary of the household of 1841 in Meddon Street, Bideford, with John Broom, 50 and 45 (opened in round 40, tier A; 1841 prints no relationship), the mother named by Elizabeth Broom's baptism of 1819, and a widower John Broom in 1851 after her burial in July 1845"
   },
   {
    "head": "John CUTLAND",
@@ -5431,6 +5571,22 @@
      "dates": "b. 1861",
      "via": "a marriage in the register",
      "note": "PROBABLE (tier B): the daughter of the head in the household of 1861 at Silver Street (opened in round 39, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Carry OKE",
+     "href": "/people/carry-oke/",
+     "dates": "b. c. 1864",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter of the head John Oake (Oke) in the household of 1871 at Bideford (opened in round 40, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "John J. OKE",
+     "href": "/people/john-j-oke/",
+     "dates": "b. c. 1866",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son of the head John Oake (Oke) in the households of 1871 and 1881 at Bideford (opened in round 40, tier A: the relationship is the return's own)"
     }
    ],
    "spouse": "Anne S. OKE",
@@ -10457,6 +10613,24 @@
    ]
   },
   {
+   "head": "Thomas ALLIN",
+   "headHref": "/people/thomas-allin/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Grace OKE",
+     "href": "/people/grace-oke/",
+     "dates": "b. c. 1810",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): the baptism of Grace Allin at Sutcombe on 10 June 1810 names the father Thomas and the mother Elizabeth (tier A for the entry, opened in round 41); that this Grace is the wife of James Oke is tier B-plus (age and parish; the marriage names only 'Grace Allin')"
+    }
+   ],
+   "spouse": "Elizabeth ALLIN",
+   "spouseHref": "/people/elizabeth-allin/",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the parents named together on the baptism of Grace Allin at Sutcombe on 10 June 1810 (tier A for the entry, opened in round 41)"
+  },
+  {
    "head": "Thomas HEARD",
    "headHref": "/people/thomas-heard/",
    "via": "a marriage in the register",
@@ -11097,6 +11271,25 @@
    "spouseHref": "/people/g-m-williams/",
    "born": "1893",
    "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the household of 1921 at Railway View, Kingswear (GBC/1921/RG15/10512/0035/01 and /02, opened, tier A: William Archibald Taylor, head, married, and Gertrude Mary Taylor, wife, born Exeter) and the Register of 1939 (TNA/R39/6915/6915E/009/14, opened, tier A: William A and Gertrud M, married); the marriage of June 1917 at Totnes (William A Taylor and Gertrude M Williams, initials only, tier B) gives her maiden name"
+  },
+  {
+   "head": "William BLOMFIELD",
+   "headHref": "/people/william-blomfield/",
+   "via": "a marriage in the register",
+   "children": [
+    {
+     "name": "Caroline MUTIMER",
+     "href": "/people/caroline-mutimer/",
+     "dates": "b. c. 1831",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): the baptism of Caroline Bloomfield at Worlingworth on 4 September 1831 names the father William, a labourer, and the mother Mary (tier A for the entry), and the household of 1841 has William, 45, Mary, 35 and a Caroline of 9 (opened in round 41, tier A; 1841 prints no relationships); that this Caroline is Caroline Mutimer is tier B-plus (the age of 89 years 10 months in June 1921 against a birth on 8 August 1831)"
+    }
+   ],
+   "spouse": "Mary BLOMFIELD",
+   "spouseHref": "/people/mary-blomfield/",
+   "born": "c. 1796",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the parents named together on the baptism of Caroline Bloomfield at Worlingworth on 4 September 1831, and the head and the woman of 35 in the household of 1841 (opened in round 41, tier A; 1841 prints no relationships)"
   },
   {
    "head": "William BRAYLEY",

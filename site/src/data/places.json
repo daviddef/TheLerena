@@ -1128,9 +1128,18 @@
    "john-j-oke",
    "mary-broom",
    "mary-broom-2",
-   "susan-broom"
+   "susan-broom",
+   "thomas-allin",
+   "elizabeth-allin",
+   "george-king",
+   "emma-jane-dalling",
+   "stanley-e-g-bell",
+   "emma-dalling-2",
+   "alfred-john-dalling",
+   "beatrice-a-dalling",
+   "elizabeth-cloke"
   ],
-  "count": 227
+  "count": 236
  },
  {
   "slug": "northam-devon",
@@ -1267,9 +1276,11 @@
    "laura-j-taylor",
    "alice-taylor",
    "ernest-robert-solloway",
-   "norman-john-solloway"
+   "norman-john-solloway",
+   "william-blomfield",
+   "mary-blomfield"
   ],
-  "count": 132
+  "count": 134
  },
  {
   "slug": "florida-uruguay",
