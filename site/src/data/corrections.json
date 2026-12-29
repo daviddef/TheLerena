@@ -3761,5 +3761,89 @@
     "John OKE (b. c.1839, Salcombe; ostler; brother of James Oke; Silver Street, Bideford 1861)"
    ]
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "severity": "minor",
+  "what_was_said": "That Martha, William, Charles and Betsy Blomfield, children of William and Mary of Worlingworth, were born about 1830, 1834, 1836 and 1840 (the birth fields and notes of their register rows, and the Taylor page, forty-first and forty-second rounds: estimates from the returns of 1841 and 1851).",
+  "what_is_true": "Their baptism entries give the dates: Martha was born on 22 February 1829 (baptised 22 March 1829), William on 17 December 1833 (baptised 12 January 1834), Charles on 2 November 1835 (baptised 29 November 1835) and Betsy on 1 November 1840 (baptised 2 November 1840), each the child of William, a labourer, and Mary (the entries tier A; the tie to the household of 1841 tier B-plus). So William was born in 1833 and not in 1834, Charles in 1835 and not in 1836, and Martha in February 1829. The ages of the returns were right within the year (Charles was 15 on 30 March 1851) and the estimates of 'c.' were the arithmetic. The titles of the rows keep the words 'b. c.1830', 'b. c.1834', 'b. c.1836' and 'b. c.1840' as published; the birth fields and the notes are corrected.",
+  "how_it_was_caught": "The four baptism transcripts, opened by clicking from lists of the Suffolk Baptism Index for Worlingworth (forty-third round, 29 December 2026).",
+  "retired": "",
+  "who": "martha-blomfield;william-blomfield-2;charles-blomfield;betsy-blomfield",
+  "for": [
+   [
+    "/people/martha-blomfield/",
+    "Martha BLOMFIELD (b. c.1830; daughter of William and Mary Blomfield, Worlingworth 1841)"
+   ],
+   [
+    "/people/william-blomfield-2/",
+    "William BLOMFIELD (b. c.1834; son of William and Mary Blomfield, Worlingworth 1841)"
+   ],
+   [
+    "/people/charles-blomfield/",
+    "Charles BLOMFIELD (b. c.1836; son of William and Mary Blomfield, Worlingworth 1841 and 1851)"
+   ],
+   [
+    "/people/betsy-blomfield/",
+    "Betsy BLOMFIELD (b. c.1840; daughter of William and Mary Blomfield, Worlingworth 1841 and 1851)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "severity": "minor",
+  "what_was_said": "That Annie Oke, the wife of John Oke the ostler of Bideford, is 'not found after 1891' and 'in no return of 1901 or 1911' (the register note on Anne S. Oke, and the Taylor page, forty-first and forty-second rounds: 'no woman of her age and forename is in the 1911 lists at Bideford').",
+  "what_is_true": "She is in the return of 1911 as ANNIE OKE, a boarder, a widow of 72, born at Plymouth, at 22 Reform Street, Barnstaple, in the household of a John Oke of 43 born at Bideford (Findmypast GBC/1911/RG14/13319/0245/3), and a death notice in the North Devon Journal of 9 May 1912 gives Anna Eliza Oke, died at Barnstaple on 29 April 1912, age 70, with the spouse John Oke; the index row is Annie E Oke, registered at Barnstaple in April to June 1912 (volume 5B page 513). The row 'an Annie E Oke, born 1842, registered at Barnstaple in 1912, is another woman' of the forty-second round is therefore withdrawn: it is she (the returns, the notice and the row; tier A for each, tier B-plus for the tie: the ages 72, 70 and 28 in 1861 do not agree, and the middle initial is S in 1861 and E in 1912).",
+  "how_it_was_caught": "The list of the 1911 census run with the keyword Devon and not Bideford, and the all-sets list for Ann* Oke in 1912, opened by clicking (forty-third round, 29 December 2026).",
+  "retired": "",
+  "who": "anne-s-oke",
+  "for": [
+   [
+    "/people/anne-s-oke/",
+    "Anne S. OKE (b. c.1833, Plymouth; wife of John Oke; Silver Street, Bideford 1861)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "severity": "minor",
+  "what_was_said": "That a third child of the Bell household at 154 Flat, Union Street, Southwark, in 1911 'is not named in the transcript and is not entered' (the register notes on Eileen M. Bell and Harold C. W. Bell), and that the third child 'was not found' in that return (the note on Charles William Bell); and that Hilda F Bell of the 1939 Register at Uckfield might be a sister of Stanley E. G. Bell, 'a sister, a sister-in-law or a niece would all fit' (the note on Stanley E. G. Bell, forty-second round).",
+  "what_is_true": "The return of 1911 names all three children on schedule 130: Eileen M., Harold C. W. and 'Stanley E C', 4, born at Islington (the index reads the G of Stanley E. G. as a C), and the mother's own row counts three children born and three living. The household is therefore exactly three children, and Hilda F Bell, born on 19 December 1903 (Hilda Florence Bell, whose death is registered at Hastings and Rother in April to June 1982), is not a child of Charles William and Margaret Bell (tier B-plus, an inference from the returns): a sister is withdrawn as a possibility. Her relation to Stanley is stated by no record, and she is not entered.",
+  "how_it_was_caught": "The 1911 household's transcript for Stanley, opened by clicking from a list (forty-third round, 29 December 2026).",
+  "retired": "",
+  "who": "eileen-m-bell;harold-c-w-bell;charles-william-bell;stanley-e-g-bell",
+  "for": [
+   [
+    "/people/eileen-m-bell/",
+    "Eileen M. BELL (b. c.1905, Southwark; daughter of Charles William and Margaret Bell, 1911)"
+   ],
+   [
+    "/people/harold-c-w-bell/",
+    "Harold C. W. BELL (b. c.1907, Islington; son of Charles William and Margaret Bell, 1911)"
+   ],
+   [
+    "/people/charles-william-bell/",
+    "Charles William BELL"
+   ],
+   [
+    "/people/stanley-e-g-bell/",
+    "Stanley E. G. BELL (b. c.1906, Islington; son of Charles William and Margaret Bell, 1921)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "severity": "minor",
+  "what_was_said": "That the death of David Bridges, the husband of Emma Elizabeth Taylor of Worlingworth, was not found (the register note on David Bridges, forty-first round: 'his death is not found (tier B, with a control)').",
+  "what_is_true": "A David Bridges, age 76, is registered at Bury St Edmunds in July to September 1960 (volume 4B page 802; index birth year 1884): he fits a man born on 28 September 1883 exactly (tier A for the row; tier B-plus for the tie: the district is not Hartismere and the index gives no residence). The three lists of the forty-first round had been bound to the forename and missed the row.",
+  "how_it_was_caught": "A list of the deaths index for the surname Bridg* alone, with a birth year and the keyword Suffolk and no forename, read page by page (forty-third round, 29 December 2026).",
+  "retired": "",
+  "who": "david-bridges",
+  "for": [
+   [
+    "/people/david-bridges/",
+    "David BRIDGES (b. c.1883, Great Glemham; farm labourer; m. Emma Elizabeth Taylor 1910; Worlingworth)"
+   ]
+  ]
  }
 ]

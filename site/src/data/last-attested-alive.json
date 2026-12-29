@@ -12069,8 +12069,8 @@
  },
  {
   "name": "Kathleen Alice SWEET (b. 1910, Churston; daughter of William Norrish and Lucy Elizabeth Sweet)",
-  "born_est": "1910",
-  "last_attested_alive": "1910",
+  "born_est": "1910-01-19",
+  "last_attested_alive": "1910-01-19",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
@@ -13203,22 +13203,22 @@
  },
  {
   "name": "Martha BLOMFIELD (b. c.1830; daughter of William and Mary Blomfield, Worlingworth 1841)",
-  "born_est": "1830c",
-  "last_attested_alive": "1830c",
+  "born_est": "1829-02-22",
+  "last_attested_alive": "1829-02-22",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
  {
   "name": "William BLOMFIELD (b. c.1834; son of William and Mary Blomfield, Worlingworth 1841)",
-  "born_est": "1834c",
-  "last_attested_alive": "1834c",
+  "born_est": "1833-12-17",
+  "last_attested_alive": "1833-12-17",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
  {
   "name": "Charles BLOMFIELD (b. c.1836; son of William and Mary Blomfield, Worlingworth 1841 and 1851)",
-  "born_est": "1836c",
-  "last_attested_alive": "1836c",
+  "born_est": "1835-11-02",
+  "last_attested_alive": "1835-11-02",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
@@ -13231,8 +13231,8 @@
  },
  {
   "name": "Betsy BLOMFIELD (b. c.1840; daughter of William and Mary Blomfield, Worlingworth 1841 and 1851)",
-  "born_est": "1840c",
-  "last_attested_alive": "1840c",
+  "born_est": "1840-11-01",
+  "last_attested_alive": "1840-11-01",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
@@ -13240,6 +13240,118 @@
   "name": "Charlotte BLOMFIELD (b. c.1801, Horham; second wife of William Blomfield, m. 1857; probably the widow Charlotte Wright of 1851)",
   "born_est": "1801c",
   "last_attested_alive": "1801c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Charlotte BLOMFIELD (b. 11 November 1825; daughter of William and Mary Blomfield; baptised Worlingworth 1825)",
+  "born_est": "1825-11-11",
+  "last_attested_alive": "1825-11-11",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Samuel BLOMFIELD (b. 22 August 1827; son of William and Mary Blomfield; baptised Worlingworth 1827)",
+  "born_est": "1827-08-22",
+  "last_attested_alive": "1827-08-22",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William BANTHORPE (b. c.1836, Dennington; agricultural labourer; husband of Letitia Blomfield, m. 1859)",
+  "born_est": "1836c",
+  "last_attested_alive": "1836c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Elizabeth BANTHORPE (b. c.1862, Dennington; daughter of William and Letitia Banthorpe, 1871)",
+  "born_est": "1862c",
+  "last_attested_alive": "1862c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William BANTHORPE (b. c.1864, Dennington; son of William and Letitia Banthorpe, 1871)",
+  "born_est": "1864c",
+  "last_attested_alive": "1864c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Frederic BANTHORPE (b. c.1866, Dennington; son of William and Letitia Banthorpe, 1871)",
+  "born_est": "1866c",
+  "last_attested_alive": "1866c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Ellen BANTHORPE (b. c.1868, Dennington; daughter of William and Letitia Banthorpe, 1871)",
+  "born_est": "1868c",
+  "last_attested_alive": "1868c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Emma BANTHORPE (b. c.1870, Dennington; daughter of William and Letitia Banthorpe, 1871)",
+  "born_est": "1870c",
+  "last_attested_alive": "1870c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Samuel Leonard BLAKE (b. 13 March 1906; plumber and gas fitter; husband of Kathleen Alice Sweet; Plymouth 1939)",
+  "born_est": "1906-03-13",
+  "last_attested_alive": "1906-03-13",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Eliza OKE (b. c.1870, Barnstaple; wife of John Oke, butcher's groom; Barnstaple 1911)",
+  "born_est": "1870c",
+  "last_attested_alive": "1870c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Bertie OKE (b. c.1895, Barnstaple; son of John and Eliza Oke, 1911)",
+  "born_est": "1895c",
+  "last_attested_alive": "1895c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Josephine OKE (b. c.1911, Barnstaple; daughter of John and Eliza Oke, 1911)",
+  "born_est": "1911c",
+  "last_attested_alive": "1911c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Samuel ALLIN (bapt. 7 February 1796, Sutcombe; son of Thomas and Elizabeth Allin)",
+  "born_est": "1796c",
+  "last_attested_alive": "1796c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William ALLIN (bapt. 20 May 1798, Sutcombe; son of Thomas and Elizabeth Allin)",
+  "born_est": "1798c",
+  "last_attested_alive": "1798c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary ALLIN (bapt. 23 March 1800, Sutcombe; daughter of Thomas and Elizabeth Allin)",
+  "born_est": "1800c",
+  "last_attested_alive": "1800c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Thomas ALLIN (bapt. 23 May 1802, Sutcombe; son of Thomas and Elizabeth Allin)",
+  "born_est": "1802c",
+  "last_attested_alive": "1802c",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  }

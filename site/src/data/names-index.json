@@ -653,6 +653,11 @@
    "url": "/people/anne-reed/"
   },
   {
+   "name": "Annie Oke",
+   "aliases": [],
+   "url": "/people/anne-s-oke/"
+  },
+  {
    "name": "Annie Wood",
    "aliases": [],
    "url": "/people/annie-wood/"
@@ -1022,6 +1027,11 @@
    "name": "Bertie Heard",
    "aliases": [],
    "url": "/people/bertie-heard/"
+  },
+  {
+   "name": "Bertie Oke",
+   "aliases": [],
+   "url": "/people/bertie-oke/"
   },
   {
    "name": "Betsy Blomfield",
@@ -1542,11 +1552,6 @@
    "name": "Charles William Burton",
    "aliases": [],
    "url": "/people/charles-william-burton/"
-  },
-  {
-   "name": "Charlotte Blomfield",
-   "aliases": [],
-   "url": "/people/charlotte-blomfield/"
   },
   {
    "name": "Charlotte Taylor",
@@ -2454,9 +2459,19 @@
    "url": "/people/eliza-heard/"
   },
   {
+   "name": "Eliza Oke",
+   "aliases": [],
+   "url": "/people/eliza-oke/"
+  },
+  {
    "name": "Elizabeth Allin",
    "aliases": [],
    "url": "/people/elizabeth-allin/"
+  },
+  {
+   "name": "Elizabeth Banthorpe",
+   "aliases": [],
+   "url": "/people/elizabeth-banthorpe/"
   },
   {
    "name": "Elizabeth Bennett",
@@ -2497,6 +2512,11 @@
    "name": "Elizabeth West",
    "aliases": [],
    "url": "/people/elizabeth-west/"
+  },
+  {
+   "name": "Ellen Banthorpe",
+   "aliases": [],
+   "url": "/people/ellen-banthorpe/"
   },
   {
    "name": "Ellen Heard",
@@ -2630,6 +2650,11 @@
    "name": "Emily Cutland",
    "aliases": [],
    "url": "/people/emily-cutland/"
+  },
+  {
+   "name": "Emma Banthorpe",
+   "aliases": [],
+   "url": "/people/emma-banthorpe/"
   },
   {
    "name": "Emma Burton",
@@ -3239,6 +3264,11 @@
    "name": "Freda Dalling",
    "aliases": [],
    "url": "/people/freda-dalling/"
+  },
+  {
+   "name": "Frederic Banthorpe",
+   "aliases": [],
+   "url": "/people/frederic-banthorpe/"
   },
   {
    "name": "Frederick Christian Chappell",
@@ -4349,11 +4379,6 @@
    "url": "/people/joseph-west/"
   },
   {
-   "name": "Josephine Oke",
-   "aliases": [],
-   "url": "/people/josephine-oke/"
-  },
-  {
    "name": "Juan Agustin Lerena Fernandez",
    "aliases": [
     "Juan Agustin Lerena",
@@ -4941,7 +4966,10 @@
   },
   {
    "name": "Kathleen Alice Sweet",
-   "aliases": [],
+   "aliases": [
+    "Kathleen A Blake",
+    "Kathleen Alice Blake"
+   ],
    "url": "/people/kathleen-alice-sweet/"
   },
   {
@@ -5065,7 +5093,9 @@
   },
   {
    "name": "Letitia Blomfield",
-   "aliases": [],
+   "aliases": [
+    "Letitia Banthorpe"
+   ],
    "url": "/people/letitia-blomfield/"
   },
   {
@@ -6264,6 +6294,11 @@
    "url": "/people/martina-del-carmen-bidondo/"
   },
   {
+   "name": "Mary Allin",
+   "aliases": [],
+   "url": "/people/mary-allin/"
+  },
+  {
    "name": "Mary Ann Branstone",
    "aliases": [],
    "url": "/people/mary-ann-branstone/"
@@ -7395,14 +7430,29 @@
    "url": "/people/salvador-angulo/"
   },
   {
+   "name": "Samuel Allin",
+   "aliases": [],
+   "url": "/people/samuel-allin/"
+  },
+  {
    "name": "Samuel Baglow",
    "aliases": [],
    "url": "/people/samuel-baglow/"
   },
   {
+   "name": "Samuel Blomfield",
+   "aliases": [],
+   "url": "/people/samuel-blomfield/"
+  },
+  {
    "name": "Samuel Jewell",
    "aliases": [],
    "url": "/people/samuel-jewell/"
+  },
+  {
+   "name": "Samuel Leonard Blake",
+   "aliases": [],
+   "url": "/people/samuel-leonard-blake/"
   },
   {
    "name": "Samuel White",
@@ -7660,11 +7710,6 @@
    "url": "/people/teresa-maria-eva-lerena-pelaez/"
   },
   {
-   "name": "Thomas Allin",
-   "aliases": [],
-   "url": "/people/thomas-allin/"
-  },
-  {
    "name": "Thomas Davey",
    "aliases": [],
    "url": "/people/thomas-davey/"
@@ -7890,6 +7935,11 @@
     "Viviano Eliseo Lerena"
    ],
    "url": "/people/viviano-eliseo-lerena-beloqui/"
+  },
+  {
+   "name": "William Allin",
+   "aliases": [],
+   "url": "/people/william-allin/"
   },
   {
    "name": "William Archibald Taylor",
@@ -8435,6 +8485,14 @@
    "bearers": [
     "/people/charles-dalling-2/",
     "/people/charles-dalling/"
+   ]
+  },
+  {
+   "name": "Charlotte Blomfield",
+   "url": "/people/?q=Charlotte%20Blomfield",
+   "bearers": [
+    "/people/charlotte-blomfield-2/",
+    "/people/charlotte-blomfield/"
    ]
   },
   {
@@ -9257,6 +9315,14 @@
     "/people/joseph-phillips-2/",
     "/people/joseph-phillips-3/",
     "/people/joseph-phillips/"
+   ]
+  },
+  {
+   "name": "Josephine Oke",
+   "url": "/people/?q=Josephine%20Oke",
+   "bearers": [
+    "/people/josephine-oke-2/",
+    "/people/josephine-oke/"
    ]
   },
   {
@@ -10633,6 +10699,14 @@
    ]
   },
   {
+   "name": "Thomas Allin",
+   "url": "/people/?q=Thomas%20Allin",
+   "bearers": [
+    "/people/thomas-allin-2/",
+    "/people/thomas-allin/"
+   ]
+  },
+  {
    "name": "Thomas Heard",
    "url": "/people/?q=Thomas%20Heard",
    "bearers": [
@@ -10676,6 +10750,14 @@
      "near": "/people/rosa-casavalle/",
      "url": "/people/vitalino-yndalecio-lerena/"
     }
+   ]
+  },
+  {
+   "name": "William Banthorpe",
+   "url": "/people/?q=William%20Banthorpe",
+   "bearers": [
+    "/people/william-banthorpe-2/",
+    "/people/william-banthorpe/"
    ]
   },
   {
