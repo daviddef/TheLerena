@@ -11,6 +11,14 @@ produced a run of false positives the first time this was written.
 import os, pathlib, re, sys
 from collections import defaultdict
 
+# What's new v3: /whats-new/ draws only the newest period inline; its older days live in
+# whats-new-older/<key>.json and are put into the page in a browser. The calendar's squares link to
+# those days (#d2026-09-08), so an id check on the page's own HTML says "no such id" for every one.
+# The Kit's wnolder reads the page's #wn-data block and gives back the ids in those files.
+# (Run from the repo root, as deploy.yml does: `python3 tools/check-links.py`.)
+sys.path.insert(0, "site/node_modules/@daviddef/archive-kit/kit/tools")
+import wnolder
+
 ROOT = "site/dist"
 # *** THE BASE IS READ FROM THE BUILD CONFIG, NOT WRITTEN HERE. ***
 # This used to be BASE = "/TheLerena". On 12 October 2026 the archive moved to its own domain with
@@ -29,7 +37,7 @@ def _read_base():
 
 BASE = _read_base()
 EXAMINED = 0  # internal links actually tested; a pass over zero is not a pass
-ASSET = (".css", ".js", ".png", ".jpg", ".jpeg", ".svg", ".xml", ".ico", ".webp", ".json", ".pdf")
+ASSET = (".css", ".js", ".png", ".jpg", ".jpeg", ".svg", ".xml", ".ico", ".webp", ".json", ".pdf", ".atom")
 
 pages, ids = set(), defaultdict(set)
 html_files = []
@@ -47,6 +55,8 @@ for fp in html_files:
     page = "/" if rel == "." else "/" + rel.replace("\\", "/") + "/"
     for m in re.finditer(r'\bid="([^"]+)"', s):
         ids[page].add(m.group(1))
+    if 'id="wn-data"' in s:
+        ids[page] |= wnolder.older_ids(ROOT, s, BASE)
 
 bad = []
 for fp in html_files:
