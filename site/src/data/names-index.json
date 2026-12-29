@@ -299,6 +299,11 @@
    "url": "/people/alfred-dalling/"
   },
   {
+   "name": "Alfred John Dalling",
+   "aliases": [],
+   "url": "/people/alfred-john-dalling/"
+  },
+  {
    "name": "Alfred Marshall",
    "aliases": [],
    "url": "/people/alfred-marshall/"
@@ -2439,9 +2444,19 @@
    "url": "/people/eliza-heard/"
   },
   {
+   "name": "Elizabeth Allin",
+   "aliases": [],
+   "url": "/people/elizabeth-allin/"
+  },
+  {
    "name": "Elizabeth Bennett",
    "aliases": [],
    "url": "/people/elizabeth-bennett/"
+  },
+  {
+   "name": "Elizabeth Cloke",
+   "aliases": [],
+   "url": "/people/elizabeth-cloke/"
   },
   {
    "name": "Elizabeth Heard",
@@ -2617,14 +2632,14 @@
    "url": "/people/emma-burton/"
   },
   {
-   "name": "Emma Dalling",
-   "aliases": [],
-   "url": "/people/emma-dalling/"
-  },
-  {
    "name": "Emma Elizabeth Taylor",
    "aliases": [],
    "url": "/people/emma-elizabeth-taylor/"
+  },
+  {
+   "name": "Emma Jane Dalling",
+   "aliases": [],
+   "url": "/people/emma-jane-dalling/"
   },
   {
    "name": "Emma Lerena Recuero",
@@ -3261,6 +3276,11 @@
    "name": "Pedro Lenguas",
    "aliases": [],
    "url": "/people/general-don-pedro-lenguas/"
+  },
+  {
+   "name": "George King",
+   "aliases": [],
+   "url": "/people/george-king/"
   },
   {
    "name": "George Reed",
@@ -6257,6 +6277,11 @@
    "url": "/people/mary-anne-taylor/"
   },
   {
+   "name": "Mary Blomfield",
+   "aliases": [],
+   "url": "/people/mary-blomfield/"
+  },
+  {
    "name": "Mary Brayley",
    "aliases": [],
    "url": "/people/mary-brayley/"
@@ -7610,6 +7635,11 @@
    "url": "/people/teresa-maria-eva-lerena-pelaez/"
   },
   {
+   "name": "Thomas Allin",
+   "aliases": [],
+   "url": "/people/thomas-allin/"
+  },
+  {
    "name": "Thomas Davey",
    "aliases": [],
    "url": "/people/thomas-davey/"
@@ -7840,6 +7870,11 @@
    "name": "William Archibald Taylor",
    "aliases": [],
    "url": "/people/william-archibald-taylor/"
+  },
+  {
+   "name": "William Blomfield",
+   "aliases": [],
+   "url": "/people/william-blomfield/"
   },
   {
    "name": "William Branstone",
@@ -8567,6 +8602,20 @@
     "/people/emilio-isidoro-lerena-recuero/",
     "/people/emilio-lerena-2/",
     "/people/emilio-lerena/"
+   ]
+  },
+  {
+   "name": "Emma Dalling",
+   "url": "/people/?q=Emma%20Dalling",
+   "bearers": [
+    "/people/emma-dalling-2/",
+    "/people/emma-dalling/"
+   ],
+   "resolve": [
+    {
+     "near": "/people/alfred-dalling/",
+     "url": "/people/emma-dalling-2/"
+    }
    ]
   },
   {

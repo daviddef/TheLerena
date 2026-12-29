@@ -11852,15 +11852,15 @@
  },
  {
   "name": "William TAYLOR (b. c.1877, Worlingworth; son of George Taylor, carpenter, 1881)",
-  "born_est": "1877c",
-  "last_attested_alive": "1877c",
+  "born_est": "1877-05-27",
+  "last_attested_alive": "1877-05-27",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
  {
   "name": "Emma Elizabeth TAYLOR (b. c.1881, Worlingworth; daughter of George Taylor, carpenter, 1881)",
-  "born_est": "1881c",
-  "last_attested_alive": "1881c",
+  "born_est": "1880-11-21",
+  "last_attested_alive": "1880-11-21",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
@@ -12188,36 +12188,36 @@
  },
  {
   "name": "Alice Elizabeth TAYLOR (bapt. 1882, Worlingworth; daughter of George and Caroline Taylor)",
-  "born_est": "1882",
-  "last_attested_alive": "1882",
+  "born_est": "1882-08-20",
+  "last_attested_alive": "1882-08-20",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
  {
   "name": "Mary Ann TAYLOR (bapt. 1885, Worlingworth; daughter of George and Caroline Taylor)",
-  "born_est": "1885",
-  "last_attested_alive": "1885",
+  "born_est": "1885-03-13",
+  "last_attested_alive": "1885-03-13",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
  {
   "name": "Caroline TAYLOR (bapt. 1887, Worlingworth; daughter of George and Caroline Taylor)",
-  "born_est": "1887",
-  "last_attested_alive": "1887",
+  "born_est": "1887-09-21",
+  "last_attested_alive": "1887-09-21",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
  {
   "name": "David BRIDGES (b. c.1883, Great Glemham; farm labourer; m. Emma Elizabeth Taylor 1910; Worlingworth)",
-  "born_est": "1883c",
-  "last_attested_alive": "1883c",
+  "born_est": "1883-09-28",
+  "last_attested_alive": "1883-09-28",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
  {
   "name": "Gladys BRIDGES (b. c.1908, Worlingworth; daughter of David and Emma Bridges)",
-  "born_est": "1908c",
-  "last_attested_alive": "1908c",
+  "born_est": "1908-08-03",
+  "last_attested_alive": "1908-08-03",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  },
@@ -12952,9 +12952,9 @@
  {
   "name": "Anne S. OKE (b. c.1833, Plymouth; wife of John Oke; Silver Street, Bideford 1861)",
   "born_est": "1833c",
-  "last_attested_alive": "1833c",
-  "basis": "born_est only - a floor, not an attestation",
-  "tier": "BIRTH ONLY"
+  "last_attested_alive": "1905",
+  "basis": "explicit death date on this person's row",
+  "tier": "DEATH"
  },
  {
   "name": "Josephine OKE (b. 1861, Bideford; daughter of John and Anne S. Oke, 1861)",
@@ -13086,6 +13086,83 @@
   "name": "Susan BROOM (b. c.1831; daughter of John and Mary Broom, Meddon Street, Bideford 1841)",
   "born_est": "1831c",
   "last_attested_alive": "1831c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Thomas ALLIN (father of Grace Allin, bapt. Sutcombe 1810)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Elizabeth ALLIN (wife of Thomas Allin; mother of Grace Allin, bapt. Sutcombe 1810)",
+  "born_est": "-",
+  "last_attested_alive": "-",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "George KING (b. c.1808; buried Llanstephan 1823, aged 15; probably son of Henry and Anne King)",
+  "born_est": "1808c",
+  "last_attested_alive": "1808c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "William BLOMFIELD (b. c.1796; labourer, Worlingworth; probably father of Caroline Bloomfield, bapt. 1831)",
+  "born_est": "1796c",
+  "last_attested_alive": "1796c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Mary BLOMFIELD (b. c.1806; wife of William Blomfield, Worlingworth 1841; probably mother of Caroline Bloomfield, bapt. 1831)",
+  "born_est": "1806c",
+  "last_attested_alive": "1806c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Emma Jane DALLING (b. c.1853, Appledore; second wife of James Dalling, blacksmith, m. 1897; probably born Hearn)",
+  "born_est": "1853c",
+  "last_attested_alive": "1853c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Stanley E. G. BELL (b. c.1906, Islington; son of Charles William and Margaret Bell, 1921)",
+  "born_est": "1906",
+  "last_attested_alive": "1906",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Emma DALLING (b. c.1870, Hartland; wife of Alfred Dalling; Bideford 1901)",
+  "born_est": "1870c",
+  "last_attested_alive": "1870c",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Alfred John DALLING (b. c.1896, Bideford; son of Alfred and Emma Dalling, 1901)",
+  "born_est": "1896",
+  "last_attested_alive": "1896",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Beatrice A. DALLING (b. c.1897, Bideford; eldest daughter of Alfred and Emma Dalling; d. 1914, aged 17)",
+  "born_est": "1897",
+  "last_attested_alive": "1897",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Elizabeth CLOKE (b. c.1833, Hartland; widow, 68 in 1901; mother-in-law of Alfred Dalling)",
+  "born_est": "1833c",
+  "last_attested_alive": "1833c",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
  }

@@ -20925,5 +20925,571 @@
    ]
   ],
   "nobody": true
+ },
+ {
+  "src": "Findmypast, British newspaper death notices of Bideford, 1873: the death of William Brayley's wife Elizabeth",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the notices; the row tie tier B-plus): the North Devon Advertiser of 7 March 1873 carries a death notice naming William Brayley as the husband, and the Devon Post of 8 March prints (machine-made text) 'February 27th, at Cold Harbour, Bideford, the beloved wife of Mr. William Brayley'. She died on 27 February 1873; the index row of the March quarter of 1873 (age 63) is hers and the row of the December quarter of 1871 (age 58) is another woman's. The age of 63 puts her birth three or four years before the baptism of 1813 at Llanstephan, which stays probable.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/elizabeth-king/",
+    "Elizabeth King"
+   ],
+   [
+    "/people/william-brayley-2/",
+    "William Brayley"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, Carmarthenshire marriages and burials of Llanstephan: Henry King and Anne Philipps, and George King",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the two entries; the ties tier B-plus): Henry King and Anne Philipps (as the Welsh transcript spells it) married at Llanstephan on 1 October 1808, which gives Elizabeth King's parents the mother's maiden name; George King, aged 15, was buried at Llanstephan on 13 December 1823, probably their son. No baptism of Anne Philipps at Llanstephan in 1775-95 is found (a list row of a Radnorshire burial of 1783 is not hers).",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/henry-king/",
+    "Henry King"
+   ],
+   [
+    "/people/anne-king/",
+    "Anne King"
+   ],
+   [
+    "/people/george-king/",
+    "George King"
+   ],
+   [
+    "/people/elizabeth-king/",
+    "Elizabeth King"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, Devon baptisms of Sutcombe: Grace Allin, 1810",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the entry; the tie to the wife of James Oke tier B-plus): Grace Allin was baptised at Sutcombe on 10 June 1810, the daughter of Thomas and Elizabeth, which fits her age of 41 in 1851 exactly; the other Grace of the list (baptised 29 December 1806, to William and Elizabeth of Billhole) would have been 44 or 45. A Thomas Allin of 50 in the village in 1841 is a possible father only and is not entered.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/grace-oke/",
+    "Grace Oke"
+   ],
+   [
+    "/people/thomas-allin/",
+    "Thomas Allin"
+   ],
+   [
+    "/people/elizabeth-allin/",
+    "Elizabeth Allin"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, Devon marriages and banns of Bideford, 1818: John Broom and Mary Farley",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the banns of 28 June and the marriage of 2 August 1818; the tie to the thatcher tier B-plus): John Broom and Mary Farley, both of Bideford. Mary Broom's maiden name is Farley; their daughter Elizabeth (Mrs Heard) was baptised nine months later. Mary Farley's own baptism is not found (a list for Farl*, 1797 plus or minus 3, at Bideford gave no person).",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/mary-broom/",
+    "Mary Broom"
+   ],
+   [
+    "/people/john-broom/",
+    "John Broom"
+   ],
+   [
+    "/people/elizabeth-heard/",
+    "Elizabeth Heard"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, Devon burials: John Broom's burial in 1861",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Nothing found (a nil with controls): no John Broom is among the Devon burials at Bideford in 1861 under Broom*, Bro*m*, Br*m* or the forename alone; the same set returns Mary Broom of 1845 and John Cann of 1861 at Bideford. The one John Broom of the age in the list is a man born in 1790 buried at Upottery in 1862 (not tied).",
+  "when": "2026-12-29",
+  "outcome": "nothing",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "nobody": true
+ },
+ {
+  "src": "Findmypast, censuses of 1901 and the death index: Annie Oke after 1891",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Nothing found (a nil whose control failed, so it is not reliable): no Annie or John Oke in the 1901 list for Bideford; the one Ann M of the age, Ann M Oatway, a monthly nurse born at Bideford, is another woman. The death index returns no row, but it also fails to return John Oke's burial of 1905.",
+  "when": "2026-12-29",
+  "outcome": "nothing",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "nobody": true
+ },
+ {
+  "src": "Findmypast, Devon burials and the death index: Elizabeth West after June 1921",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Nothing found (new terms, with a limit on the control): no burial at Bideford in 1920-40 under Eliz* West, and the death index with the keyword Devon has only an Elizabeth A West of 1930 at Honiton and an Emma J West of 1927 at Plymouth, neither tied. She is left alive on 19 June 1921, with no later date.",
+  "when": "2026-12-29",
+  "outcome": "nothing",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "nobody": true
+ },
+ {
+  "src": "Findmypast, Worlingworth school admission registers and the 1939 Register: the Taylor children and the Bridges family",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the entries): birth dates for William Taylor (27 May 1877, who has no baptism), Emma (21 November 1880), Elizabeth (20 August 1882), Annie (13 March 1885, so Mary Ann was called Annie) and Caroline (21 September 1887), and for Gladys Bridges (3 August 1908); the 1939 Register has Emma E Bridges (born 21 November 1880, the same date as the school's Emma) and David Bridges (28 September 1883) in one house at Worlingworth. David's death is not found.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "suffolk",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/william-taylor-7/",
+    "William Taylor"
+   ],
+   [
+    "/people/emma-elizabeth-taylor/",
+    "Emma Elizabeth Taylor"
+   ],
+   [
+    "/people/alice-elizabeth-taylor/",
+    "Alice Elizabeth Taylor"
+   ],
+   [
+    "/people/mary-ann-taylor/",
+    "Mary Ann Taylor"
+   ],
+   [
+    "/people/caroline-taylor-2/",
+    "Caroline Taylor"
+   ],
+   [
+    "/people/gladys-bridges/",
+    "Gladys Bridges"
+   ],
+   [
+    "/people/david-bridges/",
+    "David Bridges"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, censuses of 1841 and 1921 and the death index: Caroline Mutimer, Thomas Mutimer and the Bloomfield question",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the records; the tie tier B-plus): Thomas Mutimer died in the December quarter of 1911 aged 84 and Caroline in the June quarter of 1922 aged 90; in 1921 Caroline, a widow of 89 years 10 months, is in the house of her son Charles, a farm horseman of 50, at Worlingworth. The age puts her birth in August-September 1831, which fits the Caroline Bloomfield baptised on 4 September 1831, daughter of William and Mary (the household of 1841 has a Caroline of 9); the farmer of 22 of 1851 would have been 92 or 93. Her probable parents are entered; the five other children of the household are held out.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "suffolk",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/caroline-mutimer/",
+    "Caroline Mutimer"
+   ],
+   [
+    "/people/thomas-mutimer/",
+    "Thomas Mutimer"
+   ],
+   [
+    "/people/charles-mutimer/",
+    "Charles Mutimer"
+   ],
+   [
+    "/people/william-blomfield/",
+    "William Blomfield"
+   ],
+   [
+    "/people/mary-blomfield/",
+    "Mary Blomfield"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, censuses and army records: William Taylor born 1877 in 1891, and John William and Fanny Maria Tucker after 1901",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Nothing found (with controls): no William Taylor born 1877 with a Worlingworth birthplace in the census of 1891 or the army service records; no Tucker of the Earl Soham birth in 1911 or 1921; no Fanny M Tucker in the 1939 Register (a woman alive and not known dead would be closed), and the Four Marks John Tucker of 1939 was not opened. David Bridges's death is not found either.",
+  "when": "2026-12-29",
+  "outcome": "nothing",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "suffolk",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "nobody": true
+ },
+ {
+  "src": "Findmypast, census of 1911 at Kingswear: Agnes Taylor, a parlourmaid",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the record; the tie tier B-plus): Agnes Taylor, a parlourmaid of 21 born at Northam, at Ridley House, Kingswear, on 2 April 1911: the only Agnes Taylor of 1889-90 with a Northam birthplace in the index. The transcript prints no 'Walker' and no parent.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "devon",
+   "findmypast",
+   "round41",
+   "later-line"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/agnes-walker-taylor/",
+    "Agnes Walker Taylor"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, census of 1921 at Uckfield: Stanley E G Bell",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A): a son of 15 years 1 month, born at Islington, at school, in the household of Charles William Bell at 30 Oliver Yard, Uckfield, with Margaret, Eileen M. and Harold C. W.: the household of 1921 is three children, and the third child is found.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "devon",
+   "findmypast",
+   "round41",
+   "later-line"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/stanley-e-g-bell/",
+    "Stanley E. G. Bell"
+   ],
+   [
+    "/people/margaret-hellen-walker-taylor/",
+    "Margaret Hellen Walker Taylor"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, Devon burials: Elizabeth Dalling's burial at Weare Giffard, 1882",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the entry): Elizabeth Dalling, 46, was buried at Weare Giffard on 18 June 1882, which agrees with the death-index row of the June quarter of 1882 at Torrington and with her age of 44 in 1881; no second Elizabeth Dalling of that age is buried there in 1881-83.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/elizabeth-dalling/",
+    "Elizabeth Dalling"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, death index, Devon burials and the North Devon Gazette: the death and funeral of James Dalling, blacksmith, 1915",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the rows and the text as read): James Dalling died on 9 July 1915 (the breastplate in the funeral report) and was buried at Northam on 13 July, aged 72; the report names the widow, Alfred, Jim, Eliza, Charlie and Harry, his brother P. Dalling and a sister Mrs Squires, and the wreaths of Al and Emma, Harry and Edie, Jim, and Charlie and Lucy: so he is Henry Dalling's father (tier A-minus) and Philip Dalling's brother. The followers with no birth year are not entered.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/james-dalling/",
+    "James Dalling"
+   ],
+   [
+    "/people/henry-dalling/",
+    "Henry Dalling"
+   ],
+   [
+    "/people/philip-dalling/",
+    "Philip Dalling"
+   ],
+   [
+    "/people/alfred-dalling/",
+    "Alfred Dalling"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, marriage index of 1897 and 1900 and the census of 1911: James Dalling's second marriage and his widow",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the rows and the returns; the maiden name tier B): in 1911 James Dalling, 69, a blacksmith, and Emma Jane, 58, born at Appledore, 'married 13 years' and with no children of the marriage, are at Bone Hill Cottage, Northam; the marriage index of the September quarter of 1897 at Bideford offers James Dalling a bride, Florence Cox or Emma Jane Hearn (the funeral names Hearn mourners beside the widow), and that of the December quarter of 1900 another James Dalling, probably his son Jim. Emma Jane's death is probably the one registered in the March quarter of 1927 at Bideford, aged 74.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/emma-jane-dalling/",
+    "Emma Jane Dalling"
+   ],
+   [
+    "/people/james-dalling/",
+    "James Dalling"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, censuses of 1901 and 1911 and the death index of 1914: Alfred Dalling's household of Meddon Street, Bideford (read in round 6, entered in round 41)",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Found (tier A for the returns): Alfred Dalling, an agricultural labourer, his wife Emma (born at Hartland), the children Alfred John and Beatrice A. and his mother-in-law Elizabeth Cloke, a widow of 68 born at Hartland, at Bideford in 1901; the eldest daughter died in May 1914 (the index row of the June quarter, aged 17). The younger children of the household of 1911 are held out (list rows only).",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "brayley",
+   "devon",
+   "findmypast",
+   "round41"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/alfred-dalling/",
+    "Alfred Dalling"
+   ],
+   [
+    "/people/emma-dalling-2/",
+    "Emma Dalling"
+   ],
+   [
+    "/people/alfred-john-dalling/",
+    "Alfred John Dalling"
+   ],
+   [
+    "/people/beatrice-a-dalling/",
+    "Beatrice A. Dalling"
+   ],
+   [
+    "/people/elizabeth-cloke/",
+    "Elizabeth Cloke"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, Torquay Times of 10 January 1936: Sidney William Henry Wood, and his death in the index",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "A candidate only (tier B: OCR, the school illegible; the tie is by the full name): a Sidney William Henry Wood is among the South Devon successful candidates for entry as an apprentice to the Royal Air Force, a boy born in the March quarter of 1920 being 15; no death for a Sidney W H Wood born 1919-21 is in the index to 2007.",
+  "when": "2026-12-29",
+  "outcome": "yield",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "devon",
+   "findmypast",
+   "round41",
+   "later-line"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "for": [
+   [
+    "/people/sidney-william-henry-wood/",
+    "Sidney William Henry Wood"
+   ]
+  ]
+ },
+ {
+  "src": "Findmypast, newspapers: the weddings of Wood and Taylor (1918) and Bell and Taylor (1903), with a control",
+  "url": "https://www.findmypast.com.au/search/results",
+  "what": "Nothing found, under new terms and with a control that passed (the notice of the Sweet and Taylor wedding of 1909 prints in the Western Evening Herald of 4 May 1909, a second paper that carries north Devon marriage columns): no report of either wedding in the Devon titles for 'sergeant taylor northam', 'dittisham' or 'pancras taylor northam' in the windows tried.",
+  "when": "2026-12-29",
+  "outcome": "nothing",
+  "walked": false,
+  "tags": [
+   "taylor",
+   "devon",
+   "findmypast",
+   "round41",
+   "later-line"
+  ],
+  "ev": [
+   [
+    "/taylor/#s-findmypast-december-2026",
+    "The Taylor page: what Findmypast and FamilySearch added, December 2026"
+   ]
+  ],
+  "nobody": true
  }
 ]
