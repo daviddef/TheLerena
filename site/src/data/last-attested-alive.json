@@ -13354,5 +13354,12 @@
   "last_attested_alive": "1802c",
   "basis": "born_est only - a floor, not an attestation",
   "tier": "BIRTH ONLY"
+ },
+ {
+  "name": "Hilda Florence BELL (b. 19 December 1903; single in the household of Stanley E. G. Bell, Uckfield 1939; death registered 1982)",
+  "born_est": "1903-12-19",
+  "last_attested_alive": "1903-12-19",
+  "basis": "born_est only - a floor, not an attestation",
+  "tier": "BIRTH ONLY"
  }
 ]

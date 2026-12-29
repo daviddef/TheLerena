@@ -61,6 +61,11 @@
    "lon": -1.88,
    "region": "england"
   },
+  "Bradford, Devon": {
+   "lat": 50.84,
+   "lon": -4.3,
+   "region": "england"
+  },
   "Braunton, Devon": {
    "lat": 51.11,
    "lon": -4.16,
@@ -225,6 +230,11 @@
   "Fremington, Devon": {
    "lat": 51.07,
    "lon": -4.13,
+   "region": "england"
+  },
+  "Fressingfield, Suffolk": {
+   "lat": 52.35,
+   "lon": 1.29,
    "region": "england"
   },
   "Georgeham, Devon": {
@@ -650,6 +660,11 @@
   "Wilby, Suffolk": {
    "lat": 52.33,
    "lon": 1.28,
+   "region": "england"
+  },
+  "Willisham, Suffolk": {
+   "lat": 52.12,
+   "lon": 1.07,
    "region": "england"
   },
   "Worlingworth, Suffolk": {
