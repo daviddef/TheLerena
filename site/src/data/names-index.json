@@ -1024,6 +1024,11 @@
    "url": "/people/bertie-heard/"
   },
   {
+   "name": "Betsy Blomfield",
+   "aliases": [],
+   "url": "/people/betsy-blomfield/"
+  },
+  {
    "name": "Betsy Cutland",
    "aliases": [],
    "url": "/people/betsy-cutland/"
@@ -1509,14 +1514,14 @@
    "url": "/people/cesario-francisco-del-carmen-gonzalez-lerena/"
   },
   {
+   "name": "Charles Blomfield",
+   "aliases": [],
+   "url": "/people/charles-blomfield/"
+  },
+  {
    "name": "Charles Burton",
    "aliases": [],
    "url": "/people/charles-burton/"
-  },
-  {
-   "name": "Charles Dalling",
-   "aliases": [],
-   "url": "/people/charles-dalling/"
   },
   {
    "name": "Charles John Millsom",
@@ -1537,6 +1542,11 @@
    "name": "Charles William Burton",
    "aliases": [],
    "url": "/people/charles-william-burton/"
+  },
+  {
+   "name": "Charlotte Blomfield",
+   "aliases": [],
+   "url": "/people/charlotte-blomfield/"
   },
   {
    "name": "Charlotte Taylor",
@@ -2489,11 +2499,6 @@
    "url": "/people/elizabeth-west/"
   },
   {
-   "name": "Ellen Dalling",
-   "aliases": [],
-   "url": "/people/ellen-dalling/"
-  },
-  {
    "name": "Ellen Heard",
    "aliases": [],
    "url": "/people/ellen-heard/"
@@ -3231,6 +3236,11 @@
    "url": "/people/fred-burton/"
   },
   {
+   "name": "Freda Dalling",
+   "aliases": [],
+   "url": "/people/freda-dalling/"
+  },
+  {
    "name": "Frederick Christian Chappell",
    "aliases": [],
    "url": "/people/frederick-christian-chappell/"
@@ -3366,6 +3376,11 @@
    "name": "Gladys Bridges",
    "aliases": [],
    "url": "/people/gladys-bridges/"
+  },
+  {
+   "name": "Gladys Dalling",
+   "aliases": [],
+   "url": "/people/gladys-dalling/"
   },
   {
    "name": "Gladys Helen Taylor",
@@ -5049,6 +5064,11 @@
    "url": "/people/leopoldo-servando-gonzalez-lerena/"
   },
   {
+   "name": "Letitia Blomfield",
+   "aliases": [],
+   "url": "/people/letitia-blomfield/"
+  },
+  {
    "name": "Linda Maria Lerena Harrison",
    "aliases": [
     "Linda Maria Lerena",
@@ -6227,6 +6247,11 @@
     "Mario Fernández"
    ],
    "url": "/people/mario-fernandez/"
+  },
+  {
+   "name": "Martha Blomfield",
+   "aliases": [],
+   "url": "/people/martha-blomfield/"
   },
   {
    "name": "Martin Perez",
@@ -7872,11 +7897,6 @@
    "url": "/people/william-archibald-taylor/"
   },
   {
-   "name": "William Blomfield",
-   "aliases": [],
-   "url": "/people/william-blomfield/"
-  },
-  {
    "name": "William Branstone",
    "aliases": [],
    "url": "/people/william-branstone/"
@@ -7945,6 +7965,11 @@
    "name": "Willmote Joans",
    "aliases": [],
    "url": "/people/willmote-joans/"
+  },
+  {
+   "name": "Winifred Dalling",
+   "aliases": [],
+   "url": "/people/winifred-dalling/"
   },
   {
    "name": "Isaac Filomeno",
@@ -8405,6 +8430,14 @@
    ]
   },
   {
+   "name": "Charles Dalling",
+   "url": "/people/?q=Charles%20Dalling",
+   "bearers": [
+    "/people/charles-dalling-2/",
+    "/people/charles-dalling/"
+   ]
+  },
+  {
    "name": "Cipriano Lerena",
    "url": "/people/?q=Cipriano%20Lerena",
    "bearers": [
@@ -8563,6 +8596,14 @@
    "bearers": [
     "/people/ellen-cutland-2/",
     "/people/ellen-cutland/"
+   ]
+  },
+  {
+   "name": "Ellen Dalling",
+   "url": "/people/?q=Ellen%20Dalling",
+   "bearers": [
+    "/people/ellen-dalling-2/",
+    "/people/ellen-dalling/"
    ]
   },
   {
@@ -10635,6 +10676,14 @@
      "near": "/people/rosa-casavalle/",
      "url": "/people/vitalino-yndalecio-lerena/"
     }
+   ]
+  },
+  {
+   "name": "William Blomfield",
+   "url": "/people/?q=William%20Blomfield",
+   "bearers": [
+    "/people/william-blomfield-2/",
+    "/people/william-blomfield/"
    ]
   },
   {

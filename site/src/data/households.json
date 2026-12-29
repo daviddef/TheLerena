@@ -1,12 +1,12 @@
 {
  "_note": "Made by tools/build-households.py from site/src/data/people.json and direct-line.json; never typed. Only people the lines page may list are named; a household with a parent who may not be named is counted in `keptBack` and is not here.",
  "counts": {
-  "households": 429,
+  "households": 430,
   "keptBack": 2,
-  "children": 1046,
+  "children": 1056,
   "withChildren": 330,
-  "withNone": 99,
-  "marriage": 331,
+  "withNone": 100,
+  "marriage": 332,
   "together": 41,
   "alone": 55,
   "tree": 2,
@@ -403,6 +403,46 @@
      "dates": "b. 1897",
      "via": "a marriage in the register",
      "note": "PROBABLE (tier B): the daughter in the household of Alfred Dalling at Bideford in 1901 and 1911 (opened in round 6, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Gladys DALLING",
+     "href": "/people/gladys-dalling/",
+     "dates": "b. c. 1902",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the household of Alfred Dalling at 38 Meddon Street, Bideford, in 1911 (opened in round 42, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Ellen DALLING",
+     "href": "/people/ellen-dalling-2/",
+     "dates": "b. c. 1904",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the household of Alfred Dalling at 38 Meddon Street, Bideford, in 1911 (opened in round 42, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Charles DALLING",
+     "href": "/people/charles-dalling-2/",
+     "dates": "b. c. 1906",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the son in the household of Alfred Dalling at 38 Meddon Street, Bideford, in 1911 (opened in round 42, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Winifred DALLING",
+     "href": "/people/winifred-dalling/",
+     "dates": "b. c. 1909",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the household of Alfred Dalling at 38 Meddon Street, Bideford, in 1911 (opened in round 42, tier A: the relationship is the return's own)"
+    },
+    {
+     "name": "Freda DALLING",
+     "href": "/people/freda-dalling/",
+     "dates": "b. c. 1910",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the daughter in the household of Alfred Dalling at 38 Meddon Street, Bideford, in 1911 (opened in round 42, tier A: the relationship is the return's own)"
     }
    ],
    "spouse": "Emma DALLING",
@@ -10628,7 +10668,7 @@
    ],
    "spouse": "Elizabeth ALLIN",
    "spouseHref": "/people/elizabeth-allin/",
-   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B): the parents named together on the baptism of Grace Allin at Sutcombe on 10 June 1810 (tier A for the entry, opened in round 41)"
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the parents named together on the baptism of Grace Allin at Sutcombe on 10 June 1810 (tier A for the entry, opened in round 41), and the marriage of Thomas Allin and Elisabeth Allin at Sutcombe on 23 September 1795 (banns 16 August 1795; tier A for the entries, opened in round 42): the only marriage of a Thomas and an Elizabeth there in the lists"
   },
   {
    "head": "Thomas HEARD",
@@ -11276,7 +11316,25 @@
    "head": "William BLOMFIELD",
    "headHref": "/people/william-blomfield/",
    "via": "a marriage in the register",
+   "children": [],
+   "spouse": "Charlotte BLOMFIELD",
+   "spouseHref": "/people/charlotte-blomfield/",
+   "born": "c. 1796",
+   "note": "<span class=\"hh-lk\">the couple</span>PROBABLE (tier B-plus): the wife of William Blomfield, 65, in the household at Southolt Road, Worlingworth, in 1861 (opened in round 42, tier A: the relationship is the return's own), and a Charlotte Wright marrying in the Hoxne district in the March quarter of 1857, a page on which William Bloomfield is one of two possible grooms (volume 4A page 691; tier A for the row)"
+  },
+  {
+   "head": "William BLOMFIELD",
+   "headHref": "/people/william-blomfield/",
+   "via": "a marriage in the register",
    "children": [
+    {
+     "name": "Martha BLOMFIELD",
+     "href": "/people/martha-blomfield/",
+     "dates": "b. c. 1830",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the baptism index for Worlingworth lists a Martha of 1829, a daughter of William and Mary (a list row), and a Martha, 10, is in the household of William Blomfield, 45, and Mary, 35, in 1841 (opened in round 41, tier A; 1841 prints no relationships)"
+    },
     {
      "name": "Caroline MUTIMER",
      "href": "/people/caroline-mutimer/",
@@ -11284,6 +11342,37 @@
      "via": "a marriage in the register",
      "short": false,
      "note": "PROBABLE (tier B-plus): the baptism of Caroline Bloomfield at Worlingworth on 4 September 1831 names the father William, a labourer, and the mother Mary (tier A for the entry), and the household of 1841 has William, 45, Mary, 35 and a Caroline of 9 (opened in round 41, tier A; 1841 prints no relationships); that this Caroline is Caroline Mutimer is tier B-plus (the age of 89 years 10 months in June 1921 against a birth on 8 August 1831)"
+    },
+    {
+     "name": "William BLOMFIELD",
+     "href": "/people/william-blomfield-2/",
+     "dates": "b. c. 1834",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B): the baptism index for Worlingworth lists a William of 1834, a son of William and Mary (a list row), and a William, 7, is in the household of William Blomfield, 45, and Mary, 35, in 1841 (opened in round 41, tier A; 1841 prints no relationships)"
+    },
+    {
+     "name": "Charles BLOMFIELD",
+     "href": "/people/charles-blomfield/",
+     "dates": "b. c. 1836",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): Charles Blomfield, 15, is written the SON of William Blomfield, a widower of 57, at Senecal Hall, Worlingworth, in 1851 (opened in round 42, tier A: the relationship is the return's own), and a Charles, 5, is in the household of 1841"
+    },
+    {
+     "name": "Letitia BLOMFIELD",
+     "href": "/people/letitia-blomfield/",
+     "dates": "b. 1838",
+     "via": "a marriage in the register",
+     "note": "PROBABLE (tier B-plus): the baptism of Letitia Blomfield at Worlingworth on 13 January 1839 names the father William, a labourer (opened in round 42, tier A for the entry); the household of 1841 has a Letitia, 2"
+    },
+    {
+     "name": "Betsy BLOMFIELD",
+     "href": "/people/betsy-blomfield/",
+     "dates": "b. c. 1840",
+     "via": "a marriage in the register",
+     "short": false,
+     "note": "PROBABLE (tier B-plus): Betsy Blomfield, 10, is written the DAUGHTER of William Blomfield, a widower of 57, at Senecal Hall, Worlingworth, in 1851 (opened in round 42, tier A: the relationship is the return's own), and a Betsy, under 1, is in the household of 1841"
     }
    ],
    "spouse": "Mary BLOMFIELD",

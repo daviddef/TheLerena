@@ -3708,5 +3708,58 @@
     "William BRAYLEY (bapt. 1811; probably the son of William and Peggy, Westleigh)"
    ]
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "severity": "minor",
+  "what_was_said": "That Thomas Allin, the head of the household of fifty at Sutcombe in 1841 (with Susanna, fifty-five, and Grace Vanstone, twenty), was a possible father of Grace Allin, baptised there on 10 June 1810 to Thomas and Elizabeth, and that Elizabeth Allin's surname was her husband's, a wife's name and not a maiden name (the register notes on Thomas Allin, Elizabeth Allin and Grace Oke, and the Taylor page, forty-first round).",
+  "what_is_true": "He is not her father. That Thomas married Susanna Norcoutt (Norcott) at Sutcombe on 21 February 1809 and the couple are the Susan Allin buried there on 22 May 1866, aged 82, and the Thomas Allin buried on 1 June 1869, aged 84 (the entries tier A; the tie of the burials to the pair of 1841 tier B-plus); his wife in June 1810, sixteen months after the wedding, was Susanna, not an Elizabeth. The marriage that fits Grace's parents is Thomas Allin and Elisabeth Allin at Sutcombe on 23 September 1795, banns 16 August 1795 (tier A for the entries, B-plus for the tie), and the transcript prints the bride's surname as Allin too, so she was an Allin by birth. The household of 1841 is not entered and is not kin shown.",
+  "how_it_was_caught": "The marriage and banns of 1809, the burials of 1866 and 1869 and the marriage of 1795, opened by clicking from result lists (forty-second round, 29 December 2026).",
+  "retired": "",
+  "who": "thomas-allin;elizabeth-allin;grace-oke",
+  "for": [
+   [
+    "/people/thomas-allin/",
+    "Thomas ALLIN (father of Grace Allin, bapt. Sutcombe 1810)"
+   ],
+   [
+    "/people/elizabeth-allin/",
+    "Elizabeth ALLIN (wife of Thomas Allin; mother of Grace Allin, bapt. Sutcombe 1810)"
+   ],
+   [
+    "/people/grace-oke/",
+    "Grace OKE (b. c.1810, Sutcombe; born Allin; wife of James Oke, m. 1834; mother of John and James Oke)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "severity": "minor",
+  "what_was_said": "That Mary Blomfield, the wife of William Blomfield of Worlingworth, was born about 1806 (the birth field and note of her register row and the Taylor page, forty-first round: the age of 35 in the return of 1841).",
+  "what_is_true": "She was born about 1802 and was buried at Worlingworth St Mary on 6 February 1842, aged 40 (National Burial Index, the entry tier A; the tie to William's wife tier B-plus, as the transcript names no husband). The age of 35 in 1841 is the clerk's rounding; the return of 1851 has William a widower. The title of her row keeps the words 'b. c.1806' as published; the birth field and the notes are corrected.",
+  "how_it_was_caught": "The burial transcript, opened by clicking from a list of the Bloomfield burials of Worlingworth (forty-second round, 29 December 2026).",
+  "retired": "",
+  "who": "mary-blomfield",
+  "for": [
+   [
+    "/people/mary-blomfield/",
+    "Mary BLOMFIELD (b. c.1806; wife of William Blomfield, Worlingworth 1841; probably mother of Caroline Bloomfield, bapt. 1831)"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "severity": "minor",
+  "what_was_said": "That John Oke's death was not found in the death index (the register note on John Oke, rounds 40 and 41: 'no death-index row for him was found'), a nil that the control of round 41 had already failed.",
+  "what_is_true": "A John Oke, age 60 (index birth year 1845), has his death registered at Bideford in the March quarter of 1905, volume 5B page 378 (tier A for the row; tier B-plus for the tie: the only John Oke who died at Bideford that year, and the burial of 9 March 1905 fits the quarter). The control had failed because it asked for a birth year of 1840 plus or minus 2 and the index prints 1845; the age of 60 disagrees with the burial's 64 and the returns by four or five years.",
+  "how_it_was_caught": "A list of the deaths for the surname Oke in 1905 with no forename and no birth year, opened by clicking (forty-second round, 29 December 2026).",
+  "retired": "",
+  "who": "john-oke",
+  "for": [
+   [
+    "/people/john-oke/",
+    "John OKE (b. c.1839, Salcombe; ostler; brother of James Oke; Silver Street, Bideford 1861)"
+   ]
+  ]
  }
 ]
