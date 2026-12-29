@@ -348,7 +348,9 @@
   },
   {
    "name": "Alice Elizabeth Taylor",
-   "aliases": [],
+   "aliases": [
+    "Alice Elizabeth Page"
+   ],
    "url": "/people/alice-elizabeth-taylor/"
   },
   {
@@ -604,6 +606,11 @@
    "name": "Anibal Marino Pelaez",
    "aliases": [],
    "url": "/people/anibal-marino-pelaez/"
+  },
+  {
+   "name": "Ann Allin",
+   "aliases": [],
+   "url": "/people/ann-allin/"
   },
   {
    "name": "Ann Brayley",
@@ -1317,6 +1324,11 @@
    "url": "/people/carolina-juarez/"
   },
   {
+   "name": "Caroline Blomfield",
+   "aliases": [],
+   "url": "/people/caroline-blomfield/"
+  },
+  {
    "name": "Caroline Mutimer",
    "aliases": [],
    "url": "/people/caroline-mutimer/"
@@ -1707,6 +1719,11 @@
    "name": "Custodio Cardozo",
    "aliases": [],
    "url": "/people/custodio-cardozo/"
+  },
+  {
+   "name": "Cyril Jack Page",
+   "aliases": [],
+   "url": "/people/cyril-jack-page/"
   },
   {
    "name": "Dalmira Vaquero Lerena",
@@ -3318,6 +3335,11 @@
    "url": "/people/general-don-pedro-lenguas/"
   },
   {
+   "name": "George Banthorpe",
+   "aliases": [],
+   "url": "/people/george-banthorpe/"
+  },
+  {
    "name": "George King",
    "aliases": [],
    "url": "/people/george-king/"
@@ -3538,6 +3560,11 @@
    "url": "/people/harold-bridges/"
   },
   {
+   "name": "Harriet Blomfield",
+   "aliases": [],
+   "url": "/people/harriet-blomfield/"
+  },
+  {
    "name": "Harriet Lanham",
    "aliases": [],
    "url": "/people/harriet-lanham/"
@@ -3556,6 +3583,11 @@
    "name": "Harriet Taylor",
    "aliases": [],
    "url": "/people/harriet-taylor/"
+  },
+  {
+   "name": "Harriett Blomfield",
+   "aliases": [],
+   "url": "/people/harriett-blomfield/"
   },
   {
    "name": "Harry Bridges",
@@ -3643,6 +3675,11 @@
     "Hilario Barros"
    ],
    "url": "/people/hilario-barros-llerena/"
+  },
+  {
+   "name": "Hilda Alexandra Page",
+   "aliases": [],
+   "url": "/people/hilda-alexandra-page/"
   },
   {
    "name": "Hilda Florence Bell",
@@ -3767,6 +3804,11 @@
    "name": "Irene Caceres",
    "aliases": [],
    "url": "/people/irene-caceres/"
+  },
+  {
+   "name": "Irene Harvey",
+   "aliases": [],
+   "url": "/people/irene-harvey/"
   },
   {
    "name": "Irene Lerena Harrison",
@@ -3936,6 +3978,11 @@
    "url": "/people/james-bale/"
   },
   {
+   "name": "James Banthorpe",
+   "aliases": [],
+   "url": "/people/james-banthorpe/"
+  },
+  {
    "name": "James Swan",
    "aliases": [],
    "url": "/people/james-swan/"
@@ -4021,6 +4068,11 @@
    "url": "/people/joaquina-margarita-del-carmen-bidondo/"
   },
   {
+   "name": "John Banthorpe",
+   "aliases": [],
+   "url": "/people/john-banthorpe/"
+  },
+  {
    "name": "John Brailey",
    "aliases": [],
    "url": "/people/john-brailey/"
@@ -4041,6 +4093,11 @@
    "url": "/people/john-dowdle/"
   },
   {
+   "name": "John Harvey",
+   "aliases": [],
+   "url": "/people/john-harvey/"
+  },
+  {
    "name": "John Marshall",
    "aliases": [],
    "url": "/people/john-marshall/"
@@ -4054,6 +4111,11 @@
    "name": "John Oke",
    "aliases": [],
    "url": "/people/john-oke/"
+  },
+  {
+   "name": "John Page",
+   "aliases": [],
+   "url": "/people/john-page/"
   },
   {
    "name": "John Sluman",
@@ -4074,6 +4136,11 @@
    "name": "John Temple",
    "aliases": [],
    "url": "/people/john-temple/"
+  },
+  {
+   "name": "John Thomas Harvey",
+   "aliases": [],
+   "url": "/people/john-thomas-harvey/"
   },
   {
    "name": "John Walker Brailey",
@@ -5099,6 +5166,7 @@
   {
    "name": "Letitia Blomfield",
    "aliases": [
+    "Kitty Banthorpe",
     "Letitia Banthorpe"
    ],
    "url": "/people/letitia-blomfield/"
@@ -5464,6 +5532,11 @@
    "url": "/people/marcos-de-leon-gonzalez/"
   },
   {
+   "name": "Margarette Mason",
+   "aliases": [],
+   "url": "/people/margaret-allin/"
+  },
+  {
    "name": "Margaret Brayley",
    "aliases": [],
    "url": "/people/margaret-brayley/"
@@ -5639,6 +5712,13 @@
     "María Bernarda González"
    ],
    "url": "/people/maria-bernarda-gonzalez/"
+  },
+  {
+   "name": "Maria Blomfield",
+   "aliases": [
+    "María Blomfield"
+   ],
+   "url": "/people/maria-blomfield/"
   },
   {
    "name": "Maria Broom",
@@ -6304,6 +6384,11 @@
    "url": "/people/mary-allin/"
   },
   {
+   "name": "Mary Ann Banthorpe",
+   "aliases": [],
+   "url": "/people/mary-ann-banthorpe/"
+  },
+  {
    "name": "Mary Ann Branstone",
    "aliases": [],
    "url": "/people/mary-ann-branstone/"
@@ -6323,7 +6408,9 @@
   },
   {
    "name": "Mary Ann Taylor",
-   "aliases": [],
+   "aliases": [
+    "Annie Harvey"
+   ],
    "url": "/people/mary-ann-taylor/"
   },
   {
@@ -6375,6 +6462,11 @@
    "name": "Mary Huxtable",
    "aliases": [],
    "url": "/people/mary-huxtable/"
+  },
+  {
+   "name": "Mary J Allin",
+   "aliases": [],
+   "url": "/people/mary-j-allin/"
   },
   {
    "name": "Mary Jane Bridges",
@@ -6633,6 +6725,11 @@
    "name": "Nieves Fernando Pelaez",
    "aliases": [],
    "url": "/people/nieves-fernando-pelaez/"
+  },
+  {
+   "name": "Norah Harvey",
+   "aliases": [],
+   "url": "/people/norah-harvey/"
   },
   {
    "name": "Norman John Solloway",
@@ -7445,11 +7542,6 @@
    "url": "/people/samuel-baglow/"
   },
   {
-   "name": "Samuel Blomfield",
-   "aliases": [],
-   "url": "/people/samuel-blomfield/"
-  },
-  {
    "name": "Samuel Jewell",
    "aliases": [],
    "url": "/people/samuel-jewell/"
@@ -7782,6 +7874,11 @@
     "Troilana Seña"
    ],
    "url": "/people/troilana-sena/"
+  },
+  {
+   "name": "Tryphena Mason",
+   "aliases": [],
+   "url": "/people/tryphena-mason/"
   },
   {
    "name": "Umpiano Manuel Perdomo",
@@ -9676,6 +9773,13 @@
    ]
   },
   {
+   "name": "Margaret Allin",
+   "url": "/people/?q=Margaret%20Allin",
+   "bearers": [
+    "/people/margaret-allin-2/"
+   ]
+  },
+  {
    "name": "Margarita Lerena",
    "url": "/people/?q=Margarita%20Lerena",
    "bearers": [
@@ -10533,6 +10637,14 @@
    "bearers": [
     "/people/salvador-lerena-2/",
     "/people/salvador-lerena/"
+   ]
+  },
+  {
+   "name": "Samuel Blomfield",
+   "url": "/people/?q=Samuel%20Blomfield",
+   "bearers": [
+    "/people/samuel-blomfield-2/",
+    "/people/samuel-blomfield/"
    ]
   },
   {
