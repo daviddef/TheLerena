@@ -1,11 +1,11 @@
 {
- "individuals": 1887,
- "kept": 1448,
+ "individuals": 1898,
+ "kept": 1459,
  "living": 341,
  "living_policy": "omit",
  "undated_dropped": 264,
  "birth_year_estimated": 315,
- "death_year_estimated": 1493,
+ "death_year_estimated": 1505,
  "placed_from_relative": 155,
  "dropped_unplaced": 96,
  "unresolved_places": {
@@ -40,11 +40,11 @@
  },
  "focus": "mary-ann-hellen-brayley",
  "adapter": {
-  "people_in_register": 1890,
+  "people_in_register": 1901,
   "living_not_drawn": 2,
   "noindex_not_drawn": 1,
-  "offered_to_converter": 1887,
-  "drawn": 1448,
+  "offered_to_converter": 1898,
+  "drawn": 1459,
   "not_drawn_possibly_living_or_undated_without_a_death": 341,
   "not_drawn_no_birth_year_even_from_kin": 2,
   "not_drawn_no_place_of_their_own_or_a_relatives": 96,
@@ -52,15 +52,15 @@
   "bpe_flagged": 155,
   "drawn_at_a_country_only": 286,
   "sex_from_the_register": 601,
-  "sex_unknown_total": 1286,
-  "sex_unknown_drawn": 893,
+  "sex_unknown_total": 1297,
+  "sex_unknown_drawn": 904,
   "sex_how": {
    "named as a father in the register": 287,
    "named as a mother in the register": 290,
    "the title Don in the register's name": 11,
    "the title Dona in the register's name": 13
   },
-  "people_with_a_circa_birth_year": 665,
+  "people_with_a_circa_birth_year": 675,
   "place_strings_standing_in_for_a_department_or_section": [
    "Artigas, Uruguay",
    "Canelones",
@@ -96,6 +96,6 @@
   "undrawn_cards": 442,
   "undrawn_dead_unplaced": 359,
   "undrawn_living_style": 83,
-  "in_tree_json_total": 1890
+  "in_tree_json_total": 1901
  }
 }
