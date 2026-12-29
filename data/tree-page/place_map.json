@@ -1652,5 +1652,41 @@
   "iso": "GB",
   "atlas_id": null,
   "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Holsworthy, Devon": {
+  "name": "Holsworthy",
+  "lat": 50.81,
+  "lon": -4.35,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Cookbury, Devon": {
+  "name": "Cookbury",
+  "lat": 50.81,
+  "lon": -4.25,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Creeting, Suffolk": {
+  "name": "Creeting",
+  "lat": 52.15,
+  "lon": 1.08,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
+ },
+ "Radwinter, Essex": {
+  "name": "Radwinter",
+  "lat": 52.03,
+  "lon": 0.3,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point (hand); country by the Atlas's geo.country_of"
  }
 }

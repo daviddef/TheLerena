@@ -608,11 +608,6 @@
    "url": "/people/anibal-marino-pelaez/"
   },
   {
-   "name": "Ann Allin",
-   "aliases": [],
-   "url": "/people/ann-allin/"
-  },
-  {
    "name": "Ann Brayley",
    "aliases": [],
    "url": "/people/ann-brayley/"
@@ -661,7 +656,10 @@
   },
   {
    "name": "Annie Oke",
-   "aliases": [],
+   "aliases": [
+    "Annie Eliza Oke",
+    "Annie Eliza Worth"
+   ],
    "url": "/people/anne-s-oke/"
   },
   {
@@ -958,6 +956,11 @@
     "Baudilio Silvestre Lerena"
    ],
    "url": "/people/baudilio-silvestre-lerena-cardozo/"
+  },
+  {
+   "name": "Beatrice Ellen Sherman",
+   "aliases": [],
+   "url": "/people/beatrice-ellen-sherman/"
   },
   {
    "name": "Beatriz Eliza del Corazon de Jesus Abella Lerena",
@@ -1451,6 +1454,14 @@
    "url": "/people/cayetano-gonzalez/"
   },
   {
+   "name": "Cecil Andrew Sherman",
+   "aliases": [
+    "C Andrew Sherman",
+    "Cecil Sherman"
+   ],
+   "url": "/people/cecil-andrew-sherman/"
+  },
+  {
    "name": "Cecilia Socorro Fernandez Lerena",
    "aliases": [
     "Cecilia Socorro Fernandez",
@@ -1564,6 +1575,13 @@
    "name": "Charles William Burton",
    "aliases": [],
    "url": "/people/charles-william-burton/"
+  },
+  {
+   "name": "Charlotte Elizabeth Banthorpe",
+   "aliases": [
+    "Charlotte Denny"
+   ],
+   "url": "/people/charlotte-elizabeth-banthorpe/"
   },
   {
    "name": "Charlotte Taylor",
@@ -1748,6 +1766,11 @@
    "name": "Damaso Perera",
    "aliases": [],
    "url": "/people/damaso-perera/"
+  },
+  {
+   "name": "Daniel Allin",
+   "aliases": [],
+   "url": "/people/daniel-allin/"
   },
   {
    "name": "David Bridges",
@@ -2481,13 +2504,10 @@
    "url": "/people/eliza-oke/"
   },
   {
-   "name": "Elizabeth Allin",
-   "aliases": [],
-   "url": "/people/elizabeth-allin/"
-  },
-  {
    "name": "Elizabeth Banthorpe",
-   "aliases": [],
+   "aliases": [
+    "Elizabeth Meadows"
+   ],
    "url": "/people/elizabeth-banthorpe/"
   },
   {
@@ -2544,6 +2564,11 @@
    "name": "Ellen Kathleen Margaret Dalling",
    "aliases": [],
    "url": "/people/ellen-kathleen-margaret-dalling/"
+  },
+  {
+   "name": "Ellen Mary Meadows",
+   "aliases": [],
+   "url": "/people/ellen-mary-meadows/"
   },
   {
    "name": "Ellen Phillips",
@@ -2670,7 +2695,9 @@
   },
   {
    "name": "Emma Banthorpe",
-   "aliases": [],
+   "aliases": [
+    "Emma Sherman"
+   ],
    "url": "/people/emma-banthorpe/"
   },
   {
@@ -2765,6 +2792,11 @@
    "name": "Ernest Robert Solloway",
    "aliases": [],
    "url": "/people/ernest-robert-solloway/"
+  },
+  {
+   "name": "Ernest William Meadows",
+   "aliases": [],
+   "url": "/people/ernest-william-meadows/"
   },
   {
    "name": "Ernesto Benigno Lerena Cardozo",
@@ -2938,6 +2970,13 @@
    "url": "/people/ezequiela-paven/"
   },
   {
+   "name": "Fanny Allin",
+   "aliases": [
+    "Fanny Sanders"
+   ],
+   "url": "/people/fanny-allin/"
+  },
+  {
    "name": "Fanny Helen Jefferys",
    "aliases": [
     "Fanny H Taylor",
@@ -3014,6 +3053,11 @@
     "Félix Illa"
    ],
    "url": "/people/felix-illa/"
+  },
+  {
+   "name": "Fenton C Banthorpe",
+   "aliases": [],
+   "url": "/people/fenton-c-banthorpe/"
   },
   {
    "name": "Fermin Carlos de Yeregui",
@@ -5167,7 +5211,9 @@
    "name": "Letitia Blomfield",
    "aliases": [
     "Kitty Banthorpe",
-    "Letitia Banthorpe"
+    "Letitia Banthorpe",
+    "Lettia Banthorpe",
+    "Letty Banthorpe"
    ],
    "url": "/people/letitia-blomfield/"
   },
@@ -6364,6 +6410,11 @@
    "url": "/people/mario-fernandez/"
   },
   {
+   "name": "Martha Allin",
+   "aliases": [],
+   "url": "/people/martha-allin/"
+  },
+  {
    "name": "Martha Blomfield",
    "aliases": [],
    "url": "/people/martha-blomfield/"
@@ -6447,6 +6498,11 @@
    "name": "Mary Cutland",
    "aliases": [],
    "url": "/people/mary-cutland/"
+  },
+  {
+   "name": "Mary E Allin",
+   "aliases": [],
+   "url": "/people/mary-e-allin/"
   },
   {
    "name": "Mary Ellen Swan",
@@ -7060,6 +7116,11 @@
    "url": "/people/petronila-escobar/"
   },
   {
+   "name": "Philip H Allin",
+   "aliases": [],
+   "url": "/people/philip-h-allin/"
+  },
+  {
    "name": "Phoebe Marshall",
    "aliases": [],
    "url": "/people/phoebe-marshall/"
@@ -7241,6 +7302,13 @@
     "Regina De León"
    ],
    "url": "/people/regina-de-leon/"
+  },
+  {
+   "name": "Reginald Blomfield",
+   "aliases": [
+    "Reginald Bloomfield"
+   ],
+   "url": "/people/reginald-blomfield/"
   },
   {
    "name": "Rene Felix Lerena Fernandez",
@@ -7918,6 +7986,11 @@
    "url": "/people/vera-bridges/"
   },
   {
+   "name": "Vera E Sherman",
+   "aliases": [],
+   "url": "/people/vera-e-sherman/"
+  },
+  {
    "name": "Vicenta Lavina",
    "aliases": [],
    "url": "/people/vicenta-lavina/"
@@ -8284,6 +8357,20 @@
     {
      "near": "/people/honorio-alvarez/",
      "url": "/people/anastasia-lerena/"
+    }
+   ]
+  },
+  {
+   "name": "Ann Allin",
+   "url": "/people/?q=Ann%20Allin",
+   "bearers": [
+    "/people/ann-allin-2/",
+    "/people/ann-allin/"
+   ],
+   "resolve": [
+    {
+     "near": "/people/daniel-allin/",
+     "url": "/people/ann-allin-2/"
     }
    ]
   },
@@ -8716,6 +8803,20 @@
    "url": "/people/?q=Elisa%20Lerena",
    "bearers": [
     "/people/elisa-lerena/"
+   ]
+  },
+  {
+   "name": "Elizabeth Allin",
+   "url": "/people/?q=Elizabeth%20Allin",
+   "bearers": [
+    "/people/elizabeth-allin-2/",
+    "/people/elizabeth-allin/"
+   ],
+   "resolve": [
+    {
+     "near": "/people/daniel-allin/",
+     "url": "/people/elizabeth-allin-2/"
+    }
    ]
   },
   {
@@ -10553,6 +10654,14 @@
    "url": "/people/?q=Raul%20Lerena",
    "bearers": [
     "/people/raul-lerena/"
+   ]
+  },
+  {
+   "name": "Reuben Meadows",
+   "url": "/people/?q=Reuben%20Meadows",
+   "bearers": [
+    "/people/reuben-meadows-2/",
+    "/people/reuben-meadows/"
    ]
   },
   {
